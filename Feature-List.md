@@ -1,3 +1,11 @@
+### Contents:
+> 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#aetherblade)  
+> 2. [Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#cliffside)  
+> 2.1. [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#speed-skip)  
+> 2.2. [Wind Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#wind-skip)  
+> 2.3. [Chest Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#chest-speed-skip)  
+> 2.4. [Boss Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#boss-skip)
+
 ## Fractals:
 
 ### Aetherblade:
