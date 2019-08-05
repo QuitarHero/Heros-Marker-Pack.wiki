@@ -9,7 +9,7 @@
 #### Wind Skip:
 - [Blish & Tac0]() To make the wind ramps go more smoothly, an individual with porting skills can put a portal down, port up twice, and activate the portal, skipping the entire set of wind ramps without any party struggle.
 #### Chest Speed Skip:
-- [Blish & Tac0]() Similar to the [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/_new#speed-skip), an individual places a portal down around the chest area, stealths, and makes their way up to the arm section, activating the portal when the party has destroyed the chest seal.
+- [Blish & Tac0]() Similar to the [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#speed-skip), an individual places a portal down around the chest area, stealths, and makes their way up to the arm section, activating the portal when the party has destroyed the chest seal.
 #### Boss Skip:
 - [Blish & Tac0]() While similar to the other speed skip variants, this requires extremely precise positioning with a blink-esque skill with a minimum of 1200r. Stand directly on top of the marker, and aim at the marker up above (start looking high up, aiming slightly towards the other arm). The goal is to make sure the skill's AoE can hardly be seen, indicating a successful blink up, allowing a portal for the rest of the party, straight to the boss. Keep in mind this *does* skip a mistlock singularity, so use the arm's singularity accordingly.
 
