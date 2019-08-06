@@ -4,7 +4,12 @@
 > 2.1. [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#speed-skip)  
 > 2.2. [Wind Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#wind-skip)  
 > 2.3. [Chest Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#chest-speed-skip)  
-> 2.4. [Boss Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#boss-skip)
+> 2.4. [Boss Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#boss-skip)  
+> 3. [Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#mistlock-observatory)  
+> 4. [Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#nightmare)  
+> 4.1. [Knight Spawns](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#knight-spawns)  
+> 4.2. [Ensolyss Orbs](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#ensolyss-orbs)  
+> 4.3. [North](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#north)
 
 ## Fractals:
 
@@ -21,8 +26,16 @@
 #### Boss Skip:
 - [Blish & Tac0]() While similar to the other speed skip variants, this requires extremely precise positioning with a blink-esque skill with a minimum of 1200r. Stand directly on top of the marker, and aim at the marker up above (start looking high up, aiming slightly towards the other arm). The goal is to make sure the skill's AoE can hardly be seen, indicating a successful blink up, allowing a portal for the rest of the party, straight to the boss. Keep in mind this *does* skip a mistlock singularity, so use the arm's singularity accordingly.
 
+### Mistlock Observatory:
+- [Blish & Tac0]() There is an alternate way to do the Jumping Puzzle, though it *does* require low gravity. It starts adjacent to the bank/tp area, and the markers available guide individuals as to where to go next.
 
-
+### Nightmare:
+#### Knight Spawns:
+- [Blish & Tac0]() When CM is activated, Watchwork Knights spawn during the MAMA fight at 75%, 50%, and 25%. There are three markers in the arena (1/2/3) that show exactly where these knights spawn.
+#### Ensolyss' Orbs
+- [Blish & Tac0]() During the Ensolyss fight, at 66% and 33%, five capture points spawn that must be captured. Five orb markers are placed around the arena to show where each of these capture points are.
+#### North:
+- [Blish & Tac0]() In the last phase of the Ensolyss fight, at 15%, Ensolyss becomes permanently stunned, and auto-moves to the north-middle section of the arena. There is a marker simply showing where North is to position yourself accordingly.
 
 
 
