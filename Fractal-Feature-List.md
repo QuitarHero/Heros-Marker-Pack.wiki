@@ -13,6 +13,8 @@
 > 5. [Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#shattered-observatory)  
 > 5.1. [Viirastra Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#viirastra-skip)  
 > 5.2. [Arkk Directions](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#arkk-directions)  
+> 6. [Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#siren%27s-reef)
+> 7. [Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#solid-ocean)
 
 ## Fractals:
 
@@ -44,7 +46,17 @@
 #### Viirastra's Skip:
 - It's possible to skip directly to Viirastra without having to fight the cube miniboss; during the ball minigame (post 75% cube fight), one player can put a portal down, and make their way to the top of the mountain. Here's where three markers lie; the first is to know you're in the right place; the second is where you want to jump to; the third is where the special action key needs to be aimed at. The second and third marker work in conjunction; when a player is around the position of the second marker, the reticle will turn green, allowing usage of the special action key. This will bring the player on top of Viirastra's platform, porting the rest of the party up as soon as they finish the ball minigame. [compatibility]()
 #### Arkk Directions:
-- During the Arkk fight, players will need to split up and bring orbs to different pillars. Now while different groups do orbs in different ways, knowing which direction a player faces is important to know they're in the right place, and as such there are four directional markers (n/s/e/w) in place.
+- During the Arkk fight, players will need to split up and bring orbs to different pillars. Now while different groups do orbs in different ways, knowing which direction a player faces is important to know they're in the right place, and as such there are four directional markers (n/s/e/w) in place. [compatibility]()
+
+### Siren's Reef:
+- Not implemented as of yet.
+
+### Solid Ocean:
+- When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn.
+
+
+
+
 
 
 
