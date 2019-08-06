@@ -1,20 +1,23 @@
 ### Contents:
-> 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#aetherblade)  
-> 2. [Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#cliffside)  
-> 2.1. [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#speed-skip)  
-> 2.2. [Wind Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#wind-skip)  
-> 2.3. [Chest Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#chest-speed-skip)  
-> 2.4. [Boss Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#boss-skip)  
-> 3. [Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#mistlock-observatory)  
-> 4. [Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#nightmare)  
-> 4.1. [Knight Spawns](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#knight-spawns)  
-> 4.2. [Ensolyss Orbs](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#ensolyss-orbs)  
-> 4.3. [North](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#north)  
-> 5. [Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#shattered-observatory)  
-> 5.1. [Viirastra Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#viirastra-skip)  
-> 5.2. [Arkk Directions](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#arkk-directions)  
-> 6. [Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#siren%27s-reef)
-> 7. [Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#solid-ocean)
+> 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#aetherblade)  
+> 2. [Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#cliffside)  
+> 2.1. [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#speed-skip)  
+> 2.2. [Wind Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#wind-skip)  
+> 2.3. [Chest Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#chest-speed-skip)  
+> 2.4. [Boss Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#boss-skip)  
+> 3. [Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#mistlock-observatory)  
+> 4. [Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#nightmare)  
+> 4.1. [Knight Spawns](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#knight-spawns)  
+> 4.2. [Ensolyss Orbs](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#ensolyss-orbs)  
+> 4.3. [North](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#north)  
+> 5. [Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#shattered-observatory)  
+> 5.1. [Viirastra Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#viirastra-skip)  
+> 5.2. [Arkk Directions](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#arkk-directions)  
+> 6. [Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#sirens-reef)  
+> 7. [Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#solid-ocean)  
+> 8. [Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#thaumanova-reactor)  
+> 8.1. [Maze](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#maze)  
+> 8.2. [Subject 6 Portal](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#subject-6-portal)  
 
 ## Fractals:
 
@@ -54,7 +57,11 @@
 ### Solid Ocean:
 - When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn.
 
-
+### Thaumanova Reactor:
+#### Maze:
+- There are three panels in the Reactor Maze, and three markers displaying the order to activate them in. [compatibility]()
+#### Subject 6 Portal:
+- How I generally do this fractal is I have the party split up into two groups; one person for heat room, four for the maze. Now yes, it's not optimal, but neither are most players, so having four people at the maze ensures it's completion. After the heat room's done, hopefully the maze group is done and makes their way to the apartments. The heat room individual, however, makes their way to Subject 6, starts the 'cutscene,' and puts a portal down in the room. By the time the portalling individual arrives at apartments, it's about finished, so when it *does* finish, a portal can be placed to remove the run to Subject 6 and immediately begin fighting.
 
 
 
