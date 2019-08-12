@@ -1,5 +1,5 @@
 ### Contents:
-> 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractalst#aetherblade)  
+> 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#aetherblade)  
 > 2. [Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliffside)  
 > 2.1. [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#speed-skip)  
 > 2.2. [Wind Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#wind-skip)  
@@ -11,7 +11,7 @@
 > 4.2. [Ensolyss Orbs](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#ensolyss-orbs)  
 > 4.3. [North](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#north)  
 > 5. [Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#shattered-observatory)  
-> 5.1. [Viirastra Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#viirastra-skip)  
+> 5.1. [Viirastra Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#viirastras-skip)  
 > 5.2. [Arkk Directions](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#arkk-directions)  
 > 6. [Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#sirens-reef)  
 > 7. [Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#solid-ocean)  
