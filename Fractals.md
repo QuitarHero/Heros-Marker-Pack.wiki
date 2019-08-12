@@ -18,6 +18,17 @@
 > 8. [Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#thaumanova-reactor)  
 > 8.1. [Maze](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#maze)  
 > 8.2. [Subject 6 Portal](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#subject-6-portal)  
+> 9. [Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#twilight-oasis)  
+> 10. [Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#uncategorized)  
+> 10.1. [JP Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#jp-skip)  
+> 10.2. [Leap Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#leap-skip)  
+> 11. [Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#underground-facility)  
+> 12. [Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#urban-battlegrounds)  
+> 12.1. [Burning Oil Boundary](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#burning-oil-boundary)  
+> 12.2. [Maze Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#maze-skip)  
+> 13. [Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#volcanic)  
+> 13.1. [Portal Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#portal-speed-skip)  
+> 13.2. [Cliff Fall](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractal-Feature-List#cliff-fall)
 
 ## Fractals:
 
@@ -52,22 +63,38 @@
 - During the Arkk fight, players will need to split up and bring orbs to different pillars. Now while different groups do orbs in different ways, knowing which direction a player faces is important to know they're in the right place, and as such there are four directional markers (n/s/e/w) in place. [compatibility]()
 
 ### Siren's Reef:
-- Not implemented as of yet.
+- Not implemented as of yet. [compatibility]()
 
 ### Solid Ocean:
-- When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn.
+- When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn. [compatibility]()
 
 ### Thaumanova Reactor:
 #### Maze:
 - There are three panels in the Reactor Maze, and three markers displaying the order to activate them in. [compatibility]()
 #### Subject 6 Portal:
-- How I generally do this fractal is I have the party split up into two groups; one person for heat room, four for the maze. Now yes, it's not optimal, but neither are most players, so having four people at the maze ensures it's completion. After the heat room's done, hopefully the maze group is done and makes their way to the apartments. The heat room individual, however, makes their way to Subject 6, starts the 'cutscene,' and puts a portal down in the room. By the time the portalling individual arrives at apartments, it's about finished, so when it *does* finish, a portal can be placed to remove the run to Subject 6 and immediately begin fighting.
+- How I generally do this fractal is I have the party split up into two groups; one person for heat room, four for the maze. Now yes, it's not optimal, but neither are most players, so having four people at the maze ensures it's completion. After the heat room's done, hopefully the maze group is done and makes their way to the apartments. The heat room individual, however, makes their way to Subject 6, starts the 'cutscene,' and puts a portal down in the room. By the time the portalling individual arrives at apartments, it's about finished, so when it *does* finish, a portal can be placed to remove the run to Subject 6 and immediately begin fighting. [compatibility]()
 
+### Twilight Oasis:
+- New variant of the skip has yet to be implemented. [compatibility]()
 
+### Uncategorized:
+- Around the area where Old Tom resides, there are two variants of a skip that allow for immediate checkpoint activation upon Old Tom's death. [compatibility]()
+#### JP Skip:
+- This variant of the skip starts to the right of Old Tom's entrance, and several markers guide players on how to do it. Keep in mind that this isn't easy. [compatibility]()
+#### Leap Skip:
+- This variant of the skip starts to the left of Old Tom's entrance. Stand on top of the marker, and leap past the above cube to land on the very edge of the platform, which leads up and right next to the checkpoint. [compatibility]()
 
+### Underground Facility:
+- From the start, go right, staying against the wall 'till the first large hole (adjacent to where the second plate is). Get high up where the trail begins, and leap to the small section of the platform that sticks out. This allows a player to solely get the second plate (since it opens both gates) without needing to go to the first plate. [compatibility]()
 
+### Urban Battlegrounds:
+#### Burning Oil Boundary:
+- Depending on the group, it's useful to quickly kill the oils in order to charge Dulfy safely. To prevent additional damage through procing Oil dumps, their boundary is shown to know the minimum distance one can get to use 900r+ skills. [compatibility]()
+#### Maze Skip:
+- Currently not implemented. [compatibility]()
 
-
-
-
-
+### Volcanic:
+#### Portal Speed Skip:
+- At the beginning, a player can put a portal down near the singularity's previous position, and run down to the next area. Ideally the party kills all necessary grawl by the time the portalling player gets to the next area, "skipping" the burning boulder run down for the other four party members. [compatibility]()
+#### Cliff Fall:
+- Once the Shaman gets to 25%, the party (or one person) goes to the far right of the shaman's throne, following the markers to safely fall down and run to the final arena; `/gg`ing after arriving to spawn near the activated checkpoint and get the nearby singularity. [compatibility]()
