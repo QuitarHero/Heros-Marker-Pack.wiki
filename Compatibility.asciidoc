@@ -1,0 +1,40 @@
+# TacO and Blish Compatibility
+
+Because TacO and Blish HUD have different features, there are advantages and disadvantages to each variant of my marker pack. If there's a feature you're looking for, whether by personal knowledge or over https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals[here], be sure to reference this page to make sure it works with the version you want.
+
+////
+Note: the word `compatibility` doesn't fit, but I don't know of a better word right now. Change please ty
+////
+
+^1^ No support of a `rotate` attribute equivalent, so markers will simply be floating around.
+
+## Fractals of the Mists:
+
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#aetherblade[Aetherblade:]
+- *TacO:* Partially.^1^ Due to TacO's lack of a `title` attribute equivalent, there is no marker stating to `/gg after` in the hut.
+- *Blish HUD:* Fully compatible.  
+
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#cliffside[Cliffside:]  
+- *TacO:* Fully compatible.^1^
+- *Blish HUD:* Fully compatible.  
+
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#mistlock-observatory[Mistlock Observatory:]
+- *TacO:* Fully compatible.^1^
+- *Blish HUD:* Fully compatible.
+
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#nightmare[Nightmare:]
+#### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#knight-spawns[Knights:]
+- *TacO:* Fully compatible.^1^
+- *Blish HUD:* Fully compatible
+
+#### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#ensolyss-orbs[Orbs/North:]
+- *TacO:* Fully compatible.
+- *Blish HUD:* Fully compatible.
+
+
+
+
+
+
+
+
