@@ -31,9 +31,22 @@ Note: the word `compatibility` doesn't fit, but I don't know of a better word ri
 - *TacO:* Fully compatible.
 - *Blish HUD:* Fully compatible.
 
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#shattered-observatory[Shattered Observatory:]
+- *TacO:* Fully compatible.^1^
+- *Blish HUD:* Fully compatible.
 
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#solid-ocean[Solid Ocean:]
+- *TacO:* Fully compatible.^1^
+- *Blish HUD:* Fully compatible.
 
+### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#thaumanova-reactor[Thaumanova Reactor:]
+#### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#maze[Maze]
+- *TacO:* Fully compatible.
+- *Blish HUD:* Fully compatible.
 
+#### https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#subject-6-portal[Subject 6 Portal:]
+- *TacO:* Fully compatible.^1^
+- *Blish HUD:* Fully compatible.
 
 
 
