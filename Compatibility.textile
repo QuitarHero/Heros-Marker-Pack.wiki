@@ -1,0 +1,29 @@
+Because TacO and Blish HUD have different features, there are advantages and disadvantages to each variant of my marker pack. If there's a feature you're looking for, whether by personal knowledge or over https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals[here], be sure to reference this page to make sure it works with the version you want.
+
+
+h1. *Fractals of the Mists*
+
+| *Fractal* | *Category* | *TacO* | *Blish HUD* |
+| Aetherblade | All | Partially ^*"1,2":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Cliffside | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Mistlock Observatory | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Nightmare | Knight Spawns | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Nightmare | Orbs/North | Yes | Yes |
+| Shattered Observatory | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Siren's Reef | All | N/A | N/A |
+| Solid Ocean | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Thaumanova Reactor | Maze | Yes | Yes |
+| Thaumanova Reactor | Portal | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Twilight Oasis | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Uncategorized | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Underground Facility | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Urban Battlegrounds | Oil Boundary | Yes | Yes |
+| Urban Battlegrounds | Maze Skip | N/A | N/A |
+| Volcanic | Portal | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Volcanic | Cliff Fall| Partially ^*"1,2":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+
+
+h5. Compatibility Issues:
+
+h6. 1. No support of a @rotate@ attribute equivalent, so markers will simply be floating around.
+2. No support of a @title@ attribute equivalent, so marker(s) have been removed.
