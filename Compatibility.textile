@@ -1,4 +1,4 @@
-Because TacO and Blish HUD have different features, there are advantages and disadvantages to each variant of my marker pack. If there's a feature you're looking for, whether by personal knowledge or over https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals[here], be sure to reference this page to make sure it works with the version you want.
+Because TacO and Blish HUD have different features, there are advantages and disadvantages to each variant of my marker pack. If there's a feature you're looking for, whether by personal knowledge or over "here":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals, be sure to reference this page to make sure it works with the version you want.
 
 
 h1. *Fractals of the Mists*
@@ -22,8 +22,60 @@ h1. *Fractals of the Mists*
 | Volcanic | Portal | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 | Volcanic | Cliff Fall| Partially ^*"1,2":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 
+h1. *Raids*
+
+| *Raid* | *Category* | *TacO* | *Blish* |
+| Spirit Vale | Entrance | No | WIP |
+| Spirit Vale | Mushrooms | Yes | No ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Spirit Vale | Spirit Run | Yes | Yes |
+| Spirit Vale | Gorseval | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Spirit Vale | Sabetha, Directions | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Spirit Vale | Sabetha, Timer | Yes | No ^*"4":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Spirit Vale | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Partially ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Salvation Pass | Entrance | No | WIP |
+| Salvation Pass | Slothasor, Mushrooms | Yes | Yes |
+| Salvation Pass | Slothasor, Timer | Yes | No ^*"4":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Salvation Pass | Trio | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Salvation Pass | Matthias, Wells | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Salvation Pass | Matthias, Timer | Yes | No ^*"4":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Salvation Pass | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Partially ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Stronghold of the Faithful | Entrance | No | WIP |
+| Stronghold of the Faithful | KC, All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Stronghold of the Faithful | TC, Skip | Yes | Yes |
+| Stronghold of the Faithful | TC, Buttons | Yes | Yes |
+| Stronghold of the Faithful | TC, Path | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Stronghold of the Faithful | Xera | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Stronghold of the Faithful | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Partially ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Bastion of the Penitent | Entrance | No | WIP |
+| Bastion of the Penitent | Cairn, Markers | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Bastion of the Penitent | Cairn, Timer | Yes | No ^*"4":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Bastion of the Penitent | MO, Timer | Yes | No ^*"4":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Bastion of the Penitent | Door | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Bastion of the Penitent | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Partially ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Hall of Chains | Entrance | No | WIP |
+| Hall of Chains | Soulless Horror | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Hall of Chains | Broken King | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Hall of Chains | Darkness Statue | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Hall of Chains | Dhuum, Reapers | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Hall of Chains | Dhuum, Timer | Yes | No ^*"4":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Hall of Chains | Dhuum, Death Circle | Yes | Yes |
+| Hall of Chains | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Partially ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Mythwright Gambit | Entrance | No | WIP |
+| Mythwright Gambit | CA | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Mythwright Gambit | Largos | No | Partially ^*"5":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Mythwright Gambit | Qadim, Pyres | Yes | Yes |
+| Mythwright Gambit | Qadim, Lamp | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| Mythwright Gambit | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | No ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| The Key of Ahdashim | Entrance | No | WIP |
+| The Key of Ahdashim | Adina, Directions | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| The Key of Ahdashim | Adina, Pillars | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
+| The Key of Ahdashim | Qadim, Pylons | Yes | Yes |
+| The Key of Ahdashim | Qadim, Fire | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 
 h5. Compatibility Issues:
 
 h6. 1. No support of a @rotate@ attribute equivalent, so markers will simply be floating around.
 2. No support of a @title@ attribute equivalent, so marker(s) have been removed.
+3. No support of @behaviors@.
+4. No support of @timers@.
+5. No support of @bounce-distance@ attribute.
