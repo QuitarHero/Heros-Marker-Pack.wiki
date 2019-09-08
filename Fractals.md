@@ -33,20 +33,20 @@
 ## Fractals:
 
 ### Aetherblade:
-- These two markers showcase my variant of the Aetherblade skip, and it goes as such: The fractal starts, and the first group of enemies must be defeated. Afterwards, everyone except the sole individual that performs the skip type, `/gg`. This individual then uses a blink-esque skill (blink, shadowstep, flesh wurm, etc) around where the Green Star Marker is located; this will port the aforementioned individual up to the wooden platform. The individual moves inside the adjacent house (running past the inquest 'guard') with a good amount of condition clear, and activates each of the panels, condition clearing after each interaction. Afterwards, there will be text saying: "/gg after", so after all four panels have been activated, the individual `/gg`'s, and everyone retries from checkpoint. Then it's as simple as having the party run to each of the remaining panels, activate them, and the skip is successful. [compatibility]()
+- These markers shows my variant of the Aetherblade skip, and it's performed as such: Once the initial group of enemies die, everyone except the skipper `/gg`'s. The skipper teleports up, activates all panels in the hut, and `/gg`'s. When the skipper dies, retry from checkpoint, activate the second set of panels, and you're done.
 
 ### Cliffside:
 #### Speed Skip:
-- A lot of what makes Cliffside long is its vertical journey, which can be made faster through coordinated ports. This initial 'skip' is as such: Stealth so the cultists don't aggro, put a portal down somewhere below, make the way up while the rest of the party kills the cultists, and activate the portal when all cultists have been vanquished. [compatibility]()
+- This initial skip is as such: the skipper stealths and places a portal close to the hammer. The skipper then runs up to the marked portal location and places the portal exit when the party finishes killing all the initial cultists.
 #### Wind Skip:
-- To make the wind ramps go more smoothly, an individual with porting skills can put a portal down, port up twice, and activate the portal, skipping the entire set of wind ramps without any party struggle. [compatibility]()
+- The wind skip is performed as such: the skipper places a portal and double teleports up the wind platforms, placing a portal at the top.
 #### Chest Speed Skip:
-- Similar to the [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Feature-List#speed-skip), an individual places a portal down around the chest area, stealths, and makes their way up to the arm section, activating the portal when the party has destroyed the chest seal. [compatibility]()
+- Similar to the Speed Skip, the skipper places a portal around the chest seal, and stealths. The skipper makes their way up to the arms area, and waits for the party to break the seal. When it's done, a portal is placed to instantly bring the party up.
 #### Boss Skip:
-- While similar to the other speed skip variants, this requires extremely precise positioning with a blink-esque skill with a minimum of 1200r. Stand directly on top of the marker, and aim at the marker up above (start looking high up, aiming slightly towards the other arm). The goal is to make sure the skill's AoE can hardly be seen, indicating a successful blink up, allowing a portal for the rest of the party, straight to the boss. Keep in mind this *does* skip a mistlock singularity, so use the arm's singularity accordingly. [compatibility]()
+- The only *real* skip in Cliffside, and it goes as such: when both arms seals are broken, the skipper stands on the marked spot (important!) and teleports up to the boss platform (make sure you see very little of the teleport AoE; less than half), placing a portal for the party to instantly fight the boss.
 
 ### Mistlock Observatory:
-- There is an alternate way to do the Jumping Puzzle, though it *does* require low gravity. It starts adjacent to the bank/tp area, and the markers available guide individuals as to where to go next. [compatibility]()
+- There is an alternative way to do the fractal lobby jumping puzzle, which starts near the bank/tp area and requires low gravity.
 
 ### Nightmare:
 #### Knight Spawns:
