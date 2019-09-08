@@ -1,0 +1,39 @@
+As a side project when I'm bored I decided to just make my own marker and paths documentation because why not.
+
+So the minimum syntax of a marker is as such:
+```XML
+<POIs MapID="1062" xpos="12.34" ypos="56.78" zpos="910.1112" GUID="1234567890987654321234=="/>
+```
+So, in order, here's what all that means:
+
+@<POIs/>@
+Welcome to the XML language, where everything needs @<@ before any text and @>@ after all text.
+@POIs@ is an identifier; it essentially says, "This is a marker!" and must treat everything within @<@ and @>@ using the marker syntax, or how everything's displayed. As far as you're concerned, all markers must end with a backslash; @/>@, which keeps all information inside @<@ and @/>@. Think of the backslash as a door; if you don't shut the door with the backslash, you can't close the room, so a lot of stuff can get in which isn't all that great.
+
+@MapID="####"@
+This is the ID of the map that the marker is placed in. In GW2, every map has an ID; for example, Spirit Vale's ID is 1062; The Solid Ocean Fractal's ID is 958. This is required in order to show a marker, since without an ID, x/y/z coordinates mean nothing.
+
+@xpos="###"@
+This tells the marker at what point on the X coordinate plane the marker should be placed at. All markers (and anything when placing objects in a space) requires an X coordinate, and when one isn't provided, it can't be placed. The X coordinate moves horizontally, and _only_ horizontally.
+
+@ypos="###"@
+This tells the marker at what point on the Y coordinate plane the marker should be placed at. Just like the X coordinate, all markers require a Y coordinate (where it is vertically) and when one isn't provided, it can't be placed.
+
+@zpos="###"@
+This tells the marker at what point on the Z coordinate plane the marker should be placed at. Just like the X and Y coordinates, all markers require a Z coordinate, and when one isn't provided, it can't be placed. The Z coordinate also moves horizontally, but _always_ in the opposite direction of the X coordinate. For example, if X moves west/east, Z moves north/south, and Y moves up/down.
+
+@GUID="####=="@
+A GUID is short for a Globally Unique Identifier. Each marker _must_ have a GUID, or it will not show. The purpose of a GUID is to make a marker special; unique. Every human being has different DNA; every computer has a different IP address; every car has a different license plate; every marker has a different GUID to differentiate one marker from another. If a marker shares the same GUID of another marker, one of them (or both) won't show up. It's usually best to leave this alone.
+
+So there you have it; the basics of what each marker _must_ have. "How do I make the marker _do_ stuff, though?" is what will be answered next.
+
+So in order for a marker to have special features, it needs what's called *attributes*. Attributes allow a marker to behave differently; have it dissapear until next daily reset, bounce when you're in its area of effect, show a picture that you specify, point it to a category, have it display text; without attributes, a marker is _dull_ and uninteresting. Here's an example of a marker with a few attributes:
+
+```XML
+<POIs MapID="1062" xpos="12.34" ypos="56.78" zpos="910.1112" GUID="1234567890==" type="good.great.awesome" iconFile="smileyFace.png" notification-type="inzone" notification="Hello!" bounce-when="inzone" bounce-height="3" bounce-duration="1"/>
+```
+
+Now that's a lot, but because I added those attributes, here's what that marker can now do: It's placed in the world _(mapid, x/y/z, guid)_, and you can toggle the marker's display _(type)_ by going in the marker menu and toggling the @awesome@ category, which is in the @great@ category, which is in the @good@ category; similar to how computer menus work. I then gave it a smiley face picture _(iconFile)_ to display, and when you get near it _(notification-type)_, it says, "Hello!" _(notification)_. Also, when you get near to it _(bounce-when)_, it bounces pretty quick _(bounce-duration)_ and high _(bounce-height)_.
+
+There are *plenty* more attributes than that example showcases, and you can have as many attributes on a single marker as you want, whether it's just one or all of them. Here's a list of all available attributes:
+
