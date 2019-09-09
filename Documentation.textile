@@ -2,24 +2,45 @@ As a side project when I'm bored I decided to just make my own marker and paths 
 
 h2. *Markers:*
 
-The minimum syntax of a marker is as such:
+h4. Minimum Syntax:
+
 ```XML
 <POIs MapID="1062" xpos="12.34" ypos="56.78" zpos="910.1112" GUID="1234567890987654321234=="/>
 ```
+
 So, in order, here's what all that means:
 
-@<POIs/>@ Welcome to the XML language, where everything needs @<@ before any text and @>@ after all text.
-@POIs@ is an identifier; it essentially says, "This is a marker!" and must treat everything within @<@ and @>@ using the marker syntax, or how everything's displayed. As far as you're concerned, all markers must end with a backslash; @/>@, which keeps all information inside @<@ and @/>@. Think of the backslash as a door; if you don't shut the door with the backslash, you can't close the room, so a lot of stuff can get in which isn't all that great.
+h5. @<POIs/>@
 
-@MapID="####"@ This is the ID of the map that the marker is placed in. In GW2, every map has an ID; for example, Spirit Vale's ID is 1062; The Solid Ocean Fractal's ID is 958. This is required in order to show a marker, since without an ID, x/y/z coordinates mean nothing.
+Welcome to the XML language, where everything needs @<@ before any text and @>@ after all text.
 
-@xpos="###"@ This tells the marker at what point on the X coordinate plane the marker should be placed at. All markers (and anything when placing objects in a space) requires an X coordinate, and when one isn't provided, it can't be placed. The X coordinate moves horizontally, and _only_ horizontally.
+h5. @POIs@
 
-@ypos="###"@ This tells the marker at what point on the Y coordinate plane the marker should be placed at. Just like the X coordinate, all markers require a Y coordinate (where it is vertically) and when one isn't provided, it can't be placed.
+@POIs@ is an identifier; it essentially says, "This is a marker!" and must treat everything within @<@ and @>@ using the marker syntax, or how everything's displayed.
 
-@zpos="###"@ This tells the marker at what point on the Z coordinate plane the marker should be placed at. Just like the X and Y coordinates, all markers require a Z coordinate, and when one isn't provided, it can't be placed. The Z coordinate also moves horizontally, but _always_ in the opposite direction of the X coordinate. For example, if X moves west/east, Z moves north/south, and Y moves up/down.
+h5. Backslashes
 
-@GUID="####=="@ A GUID is short for a Globally Unique Identifier. Each marker _must_ have a GUID, or it will not show. The purpose of a GUID is to make a marker special; unique. Every human being has different DNA; every computer has a different IP address; every car has a different license plate; every marker has a different GUID to differentiate one marker from another. If a marker shares the same GUID of another marker, one of them (or both) won't show up. It's usually best to leave this alone.
+As far as you're concerned, all markers must end with a backslash; @/>@, which keeps all information inside @<@ and @/>@. Think of the backslash as a door; if you don't shut the door with the backslash, you can't close the room, so a lot of stuff can get in which isn't all that great.
+
+h5. @MapID="####"@
+
+This is the ID of the map that the marker is placed in. In GW2, every map has an ID; for example, Spirit Vale's ID is 1062; The Solid Ocean Fractal's ID is 958. This is required in order to show a marker, since without an ID, x/y/z coordinates mean nothing.
+
+h5. @xpos="###"@
+
+This tells the marker at what point on the X coordinate plane the marker should be placed at. All markers (and anything when placing objects in a space) requires an X coordinate, and when one isn't provided, it can't be placed. The X coordinate moves horizontally, and _only_ horizontally.
+
+h5. @ypos="###"@
+
+This tells the marker at what point on the Y coordinate plane the marker should be placed at. Just like the X coordinate, all markers require a Y coordinate (where it is vertically) and when one isn't provided, it can't be placed.
+
+h5. @zpos="###"@
+
+This tells the marker at what point on the Z coordinate plane the marker should be placed at. Just like the X and Y coordinates, all markers require a Z coordinate, and when one isn't provided, it can't be placed. The Z coordinate also moves horizontally, but _always_ in the opposite direction of the X coordinate. For example, if X moves west/east, Z moves north/south, and Y moves up/down.
+
+h5. @GUID="####=="@
+
+A GUID is short for a Globally Unique Identifier. Each marker _must_ have a GUID, or it will not show. The purpose of a GUID is to make a marker special; unique. Every human being has different DNA; every computer has a different IP address; every car has a different license plate; every marker has a different GUID to differentiate one marker from another. If a marker shares the same GUID of another marker, one of them (or both) won't show up. It's usually best to leave this alone.
 
 So there you have it; the basics of what each marker _must_ have. "How do I make the marker _do_ stuff, though?" is what will be answered next.
 
@@ -35,24 +56,42 @@ Now that's a lot, but because I added those attributes, here's what that marker 
 
 There are *plenty* more attributes than that example showcases, and you can have as many attributes on a single marker as you want, whether it's just one or all of them. Here's a list of all available attributes:
 
-@type@ A type makes it so you can turn a marker on/off in a category. The syntax, or the way to use it, is the following:
-@<POIs type="categoryOne.categoryTwo.categoryThree"/>@
-Go _here_ for more information on categories.
-Each category has a @name@, and that name must be used exactly as it
-
-
+|*Attribute*|*Compatibility*|*Usage*|*Explanation*|
+|@alpha@|Both|@alpha="#"@|This tells the marker how transparent its icon should be. Default is @1@ (no transparency).|
+|@bounce-when@|Blish|@bounce=when="always/inzone"@| This tells a marker when it should bounce; whether it's always bouncing or only when you're in its area of effect.|
+|@bounce-distance@|Blish|@bounce-distance="#"@| This tells a marker what the maximum distance from a player is in order to start bouncing.|
+|@bounce-duration@|Blish|@bounce-duration="#"@|This tells a marker how long its bounce should last; default is @1@.|
+|@bounce-height@|Blish|@bounce-height="#"@|This tells the marker how high it should bounce; default is @1@.|
+|@DisplayName@|Both|@DisplayName="text"@|This tells a *category* what name to display in the marker menu. Optional, but highly recommended.|
+|@fadeFar@|Both|@fadeFar="#"@|This tells the marker what the maximum distance from the player is before it fully dissapears and starts to reappear. This value should always be lower than @fadeFar@.|
+|@fadeNear@|Both|@fadeNear="#"@|This tells the marker what the minimum distance from the player is before it fully appears and starts to dissapear. This value should always be higher than @fadeNear@.|
+|@heightOffset@|Both|@heightOffset="#"@|This modifies a marker's @Y@ position, and is the equivalent of editing @ypos@ directly. Positive numbers raise a marker, while negative markers lower a marker.|
+|@type@|Both|@type="catName1.catName2.etc"@|This tells a marker what category it should point to; to both be toggled by its corresponding category, and what categorical attributes it should inherit.|
 
 h2. *Categories:*
 
-The minimum syntax of a category is as such:
+h4. Minimum Syntax:
+
 ```XML
 <MarkerCategory name="nameHere"/>
 ```
+
 But what does all that mean? Let me explain:
 
-@<MarkerCategory/>@ Welcome to the XML language, where everything needs @<@ before any text, and @>@ after all text.
+h5. @<MarkerCategory/>@
+
+Welcome to the XML language, where everything needs @<@ before any text, and @>@ after all text.
+
+h5. @MarkerCategory@
+
 @MarkerCategory@ is an identifier; it essentially says, "This is a category!" and must treat everything within @<@ and @>@ using the category syntax, or how everything's displayed.
+
+h5. @name@
+
 Every category also needs a @name@, and that name can be _anything_ you want, so long as there aren't any spaces in it.
+
+h4. Backslashes
+
 Now, sometimes, a category uses a backslash before the @>@, and sometimes not. Here's an example to elaborate on the backslash's usage:
 ```XML
 <MarkerCategory name="raid">
@@ -65,6 +104,8 @@ Now, sometimes, a category uses a backslash before the @>@, and sometimes not. H
 In short, backslashes mark the _end_ of a category; if you want to gain access to the Gorseval category, you need to go into the marker menu, find "Raid", then find "spiritVale" in the raid category, and finally "Gorseval" in the "spiritVale" category.
 The purpose of @</MarkerCategory>@ is to fully end a category; nothing else can get into the "spiritVale" category because of the first @</MarkerCategory>@. All categories must have an end for everything to work properly.  
 
+h4. Multiple Categories
+
 A category can also have multiple categories; here's an example:
 
 ```XML
@@ -75,7 +116,11 @@ A category can also have multiple categories; here's an example:
 </MarkerCategory>
 ```
 
-In the marker menu, you will see a "Raid" category, and upon hovering over it, you will see three separate categories: a spiritVale, a salvationPass, and a hallOfChains category. A single category can have an infinite amount of nested categories (a category within a category), and those nested categories can have an infinite amount of nested categories; so on and so forth. Here's an example of a multi-nested category:
+In the marker menu, you will see a "Raid" category, and upon hovering over it, you will see three separate categories: a spiritVale, a salvationPass, and a hallOfChains category.
+
+h4. Nested Categories
+
+A single category can have an infinite amount of nested categories (a category within a category), and those nested categories can have an infinite amount of nested categories; so on and so forth. Here's an example of a multi-nested category:
 
 ```XML
 <MarkerCategory name="Raid">
@@ -104,7 +149,11 @@ Inside each of the raid wing categories, we created even _more_ categories; Spir
 But Dhuum also has categories inside it, what? Every category can have an infinite amount of nested categories, as long as they follow the category syntax. The Dhuum category has a Reapers and a Circle of Death category.
 When we're done with each category (that has nested categories), we _always_ end it with a @</MarkerCategory>@. Categories that don't have other categories inside them simply need a backslash at the end; @<MarkerCategory name="blah"/>@.
 
+h4. Types
+
 So we learned all this stuff about categories, but what _use_ is it? Markers can be pointed to a category via a @type@ (explained in the markers' attribute section) that allows anyone to toggle a marker on and off by simply clicking that category. Proper categories and types make for a good marker pack, so be sure to know it well!
+
+h4. Attributes
 
 Lastly, all categories can be modified by *attributes*. Just like markers, attributes allow a category to behave differently, and the good thing is: all marker attributes work with categories! The reason marker attributes work with categories is so you can sort your attributes so those that are shared across all markers in a category can go in the category, and those that are marker-specific stay on the marker. Let me explain:
 ```XML
