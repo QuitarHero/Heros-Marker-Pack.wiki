@@ -62,7 +62,7 @@ h1. *Raids*
 | Hall of Chains | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Partially ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
 | Mythwright Gambit | Entrance | No | WIP |
 | Mythwright Gambit | CA | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
-| Mythwright Gambit | Largos | No | Partially ^*"5":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
+| Mythwright Gambit | Largos | No | Yes |
 | Mythwright Gambit | Qadim, Pyres | Yes | Yes |
 | Mythwright Gambit | Qadim, Lamp | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 | Mythwright Gambit | Chests | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | No ^*"3":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ |
@@ -78,4 +78,3 @@ h6. 1. No support of a @rotate@ attribute equivalent, so markers will simply be 
 2. No support of a @title@ attribute equivalent, so marker(s) have been removed.
 3. No support of @behaviors@.
 4. No support of @timers@.
-5. No support of @bounce-distance@ attribute.
