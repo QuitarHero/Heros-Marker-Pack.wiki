@@ -10,7 +10,7 @@ h1. *Fractals of the Mists*
 | Nightmare | Knight Spawns | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 | Nightmare | Orbs/North | Yes | Yes |
 | Shattered Observatory | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
-| Siren's Reef | All | N/A | N/A |
+| Siren's Reef | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 | Solid Ocean | All | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
 | Thaumanova Reactor | Maze | Yes | Yes |
 | Thaumanova Reactor | Portal | Yes ^*"1":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Compatibility/#compatibility-issues*^ | Yes |
