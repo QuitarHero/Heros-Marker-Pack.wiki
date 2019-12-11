@@ -4,14 +4,126 @@ a terrible wip don't actually use right now thanks :>
 
 h3. Contents:
 
-bq.. 1. "What are HP Grids?":http://www.google.com
-2. "Why would I use HP Grids":http://www.google.com
+bq.. 1. "What are HP Grids?":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#what-are-hp-grids
+2. "Why would I use HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#why-would-i-use-hp-grids
+3. "List of HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#list-of-hp-grids
 
 h3. What are HP Grids?
 
 HP Grids are a feature specific to Gw2Taco that inserts lines on a health bar, dividing it up into "grids." These lines tend to mean that something significant happens when an enemy's health bar reaches a health threshold.
-**An example** of where an HP Grid would be applicable is in Bloodstone Fen's Bloodstone Maw meta event; for the final event, you fight the Unbound Guardian - which some consider to be an "introduction" to the Vale Guardian fight in the Spirit Vale raid. The Unbound Guardian runs around, attacking players, spawning seekers, and creating green circles that players should go into for a 200% damage increase. At ~66% Health, CC bars start happening every ~30 seconds. Because it only happens from 66% HP and onwards, a HP Grid could be created at 66% for this event.
+**Example:**
+!https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG!
 
 h3. Why would I use HP Grids?
 
 With my marker pack, I've researched Fractal, Raid, and Strike encounters, inserting as many applicable HP Grids I could find with all relevant information. Now sure, some encounters are fairly straightforward: Vale Guardian simply has HP Grids at 66% and 33%, and Samarog has every 10% and 66%/33%, but there are some that aren't as well know and could be useful, such as the Deepstone Sentinel spawning tornadoes at 80/60/50/40/20, and the Molten Boss Effigy moving around once he reaches 75% Health. HP Grids aren't for everyone, but if you want additional information about some fractal, raid, and strike encounters you're facing, HP Grids can definitely help out.
+
+h3. List of HP Grids
+
+Without further ado, here's a list of all the HP Grids my marker pack currently supports:
+
+FRACTALS OF THE MISTS
+
+- aquatic ruins
+jellyfish
+
+
+- captain mai trin
+mai trin
+
+- chaos isles
+anomaly
+gladiator
+
+- cliffside
+final boss boy
+
+- deepstone
+spider
+spark
+minotaur
+the voice
+
+- molten boss
+effigy
+boss duo
+
+- nightmare
+mama
+siax
+ensolyss
+
+- shattered observatory
+skorvald
+viirastra
+arkk
+
+- siren's reef
+stonehead
+ship bosses
+
+- snowblind
+elemental source
+final boss
+
+- swampland
+mossman
+bloomhunger
+
+- thaumanova reactor
+subject 6
+anomaly
+
+- twilight oasis
+sandblinder 0
+sandblinder 1
+sandblinder 2
+priestess amala v1
+priestess amala v2
+
+- underground facility
+rabsovich
+
+- volcanic
+grawl shaman
+last boss
+
+RAIDS
+- spirit vale
+vale guardian
+gorseval
+sabetha
+
+- salvation pass
+slothasor
+matthias
+
+- stronghold of the faithful
+keep construct
+xera
+
+- bastion of the penitent
+cairn
+mursaat
+samarog
+deimos
+
+- hall of chains
+soulless horror
+dhuum
+
+- mythwright gambit
+twin largos
+qadim1
+
+- the key of ahdashim
+sabir 1
+sabir 2
+sabir 3
+adina
+qadim2
+
+STRIKES
+icebrood construct
+fraenir of jormag
+boneskinner
