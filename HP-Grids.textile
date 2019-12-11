@@ -1,0 +1,17 @@
+h2. HP Grids
+
+a terrible wip don't actually use right now thanks :>
+
+h3. Contents:
+
+bq.. 1. "What are HP Grids?":http://www.google.com
+2. "Why would I use HP Grids":http://www.google.com
+
+h3. What are HP Grids?
+
+HP Grids are a feature specific to Gw2Taco that inserts lines on a health bar, dividing it up into "grids." These lines tend to mean that something significant happens when an enemy's health bar reaches a health threshold.
+**An example** of where an HP Grid would be applicable is in Bloodstone Fen's Bloodstone Maw meta event; for the final event, you fight the Unbound Guardian - which some consider to be an "introduction" to the Vale Guardian fight in the Spirit Vale raid. The Unbound Guardian runs around, attacking players, spawning seekers, and creating green circles that players should go into for a 200% damage increase. At ~66% Health, CC bars start happening every ~30 seconds. Because it only happens from 66% HP and onwards, a HP Grid could be created at 66% for this event.
+
+h3. Why would I use HP Grids?
+
+With my marker pack, I've researched Fractal, Raid, and Strike encounters, inserting as many applicable HP Grids I could find with all relevant information. Now sure, some encounters are fairly straightforward: Vale Guardian simply has HP Grids at 66% and 33%, and Samarog has every 10% and 66%/33%, but there are some that aren't as well know and could be useful, such as the Deepstone Sentinel spawning tornadoes at 80/60/50/40/20, and the Molten Boss Effigy moving around once he reaches 75% Health. HP Grids aren't for everyone, but if you want additional information about some fractal, raid, and strike encounters you're facing, HP Grids can definitely help out.
