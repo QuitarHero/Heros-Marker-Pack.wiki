@@ -56,27 +56,27 @@ h4. Aquatic Ruins
 
 h4. Mai Trin Fractal
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Mai Trin | !https://cdn.discordapp.com/attachments/436614591540232194/654459403323310101/hp_grid_-_mai_trin.PNG! | 75% 50% 25% |
-
-*Description:* Every 25% health, she becomes invulnerable and dissapears from the arena until Horrik reaches his next 25% health threshold.
+| *Boss HP Grids* | *Percentages* | *Description* |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654459403323310101/hp_grid_-_mai_trin.PNG! | 75% 50% 25% | Every 25%, she becomes invulnerable 
+and dissapears from the arena until Horrik 
+reaches his next 25% health threshold. |
 
 h4. Chaos Isles
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Chaos Anomaly | !https://cdn.discordapp.com/attachments/436614591540232194/654505592445992963/hp_grid_-_chaos_anomaly.PNG! | 75% 50% 25% |
-| Brazen Gladiator | !https://cdn.discordapp.com/attachments/436614591540232194/654505714429067306/hp_grid_-_gladiator.PNG! | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654505592445992963/hp_grid_-_chaos_anomaly.PNG! | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654505714429067306/hp_grid_-_gladiator.PNG! | 75% 50% 25% | insert a lovely description here |
 
 h4. Cliffside
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Archdiviner | !https://cdn.discordapp.com/attachments/436614591540232194/654509283999875073/hp_grid_-_archdiviner.PNG! | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654509283999875073/hp_grid_-_archdiviner.PNG! | 75% 50% 25% | insert a lovely description here |
 
 h4. Deepstone
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Brood Queen | !https://cdn.discordapp.com/attachments/436614591540232194/654511685935169562/hp_grid_-_brood_queen.PNG! | 75% 50% 33% 
-25% 15% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654511685935169562/hp_grid_-_brood_queen.PNG! | 75% 50% 33% 
+25% 15% | insert a lovely description here |
 | Deepstone Sentinel | !https://cdn.discordapp.com/attachments/436614591540232194/654514145928151050/hp_grid_-_deepstone_sentinel.PNG! | 80% 60% 50% 
 40% 20% |
 | Shadow Minotaur | !https://cdn.discordapp.com/attachments/436614591540232194/654513579952832513/hp_grid_-_shadow_minotaur.PNG! | 75% 50% 25% |
