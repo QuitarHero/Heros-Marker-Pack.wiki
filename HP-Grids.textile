@@ -190,7 +190,7 @@ h4. Hall of Chains
 
 | *Boss HP Grids* | *Percentages* | *Description* |
 | !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG! | 90% 66% 33% | insert a lovely description here |
-| Dhuum | | 60% 10% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654605445448859659/hp_grid_-_dhuum.PNG! | 60% 10% | insert a lovely description here |
 
 h4. Mythwright Gambit
 
