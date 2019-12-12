@@ -133,7 +133,7 @@ h4. Spirit Vale
 | *Boss* | *Picture* | *HP Grid %* |
 | Vale Guardian | | 66% 33% |
 | Gorseval | | 66% 33% |
-| Sabetha | | 75% 50% 25% |
+| Sabetha | !https://cdn.discordapp.com/attachments/436614591540232194/654486676558708766/hp_grid_-_sab.PNG! | 75% 50% 25% |
 
 h4. Salvation Pass
 
@@ -182,7 +182,7 @@ h4. The Key of Ahdashim
 | Cardinal Sabir v3 | | 50% 40% 30% 
 20% |
 | Cardinal Adina | | 75% 50% 25% |
-| Qadim the Peerless | | 95% 90% 85% 
+| Qadim the Peerless | !https://cdn.discordapp.com/attachments/436614591540232194/654486570656858123/hp_grid_-_qadim2.PNG! | 95% 90% 85% 
 80% 75% 70% 
 65% 60% 55% 
 50% 45% 40% 
