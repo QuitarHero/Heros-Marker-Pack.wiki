@@ -51,8 +51,8 @@ h3. Fractals of the Mists
 
 h4. Aquatic Ruins
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Jellyfish | | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Jellyfish | 75% 50% 25% | insert a lovely description here |
 
 h4. Mai Trin Fractal
 
@@ -77,147 +77,147 @@ h4. Deepstone
 | *Boss HP Grids* | *Percentages* | *Description* |
 | !https://cdn.discordapp.com/attachments/436614591540232194/654511685935169562/hp_grid_-_brood_queen.PNG! | 75% 50% 33% 
 25% 15% | insert a lovely description here |
-| Deepstone Sentinel | !https://cdn.discordapp.com/attachments/436614591540232194/654514145928151050/hp_grid_-_deepstone_sentinel.PNG! | 80% 60% 50% 
-40% 20% |
-| Shadow Minotaur | !https://cdn.discordapp.com/attachments/436614591540232194/654513579952832513/hp_grid_-_shadow_minotaur.PNG! | 75% 50% 25% |
-| The Voice | | 90% 80% 70% 
+| !https://cdn.discordapp.com/attachments/436614591540232194/654514145928151050/hp_grid_-_deepstone_sentinel.PNG! | 80% 60% 50% 
+40% 20% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654513579952832513/hp_grid_-_shadow_minotaur.PNG! | 75% 50% 25% | insert a lovely description here |
+| | 90% 80% 70% 
 60% 50% 40% 
-30% 20% |
+30% 20% | insert a lovely description here |
 
 h4. Molten Boss
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Effigy | | 75% |
-| Boss Duo | | 50% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Effigy | 75% | insert a lovely description here |
+| Boss Duo | 50% | insert a lovely description here |
 
 h4. Nightmare
 
-| *Boss* | *Picture* | *HP Grid %* |
-| MAMA | | 75% 50% 33% 
-25% |
-| Siax | | 75% 66% 33% |
-| Ensolyss | | 66% 33% 15% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654581884054929419/hp_grid_-_MAMA.PNG! | 75% 50% 33% 
+25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654585036280168479/hp_grid_-_siax.PNG! | 75% 66% 33% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654585427281575946/hp_grid_-_ensolyss.PNG! | 66% 33% 15% | insert a lovely description here |
 
 h4. Shattered Observatory
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Skorvald | | 66% 33% |
-| Artsariiv | | 66% 33% |
-| Arkk | | 80% 70% 50% 
-40% 30% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Skorvald | 66% 33% | insert a lovely description here |
+| Artsariiv | 66% 33% | insert a lovely description here |
+| Arkk | 80% 70% 50% 
+40% 30% | insert a lovely description here |
 
 h4. Siren's Reef
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Stonehead | | 25% |
-| Ship Bosses | | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Stonehead | 25% | insert a lovely description here |
+| Ship Bosses | 75% 50% 25% | insert a lovely description here |
 
 h4. Snowblind
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Elemental Source | | 75% 50% 25% |
-| Shaman Lonarr | | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Elemental Source | 75% 50% 25% | insert a lovely description here |
+| Shaman Lonarr | 75% 50% 25% | insert a lovely description here |
 
 h4. Swampland
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Mossman | | 50% |
-| Bloomhunger | | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Mossman | 50% | insert a lovely description here |
+| Bloomhunger | 75% 50% 25% | insert a lovely description here |
 
 h4. Thaumanova Reactor
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Subject 6 | | 75% 50% 25% |
-| Anomaly | | 50% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Subject 6 | 75% 50% 25% | insert a lovely description here |
+| Anomaly | 50% | insert a lovely description here |
 
 h4. Twilight Oasis
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Sandblinder #0 | | 50% |
-| Priestess Amala v1 | | 75% |
-| Sandblinder #1 | | 50% |
-| Sandblinder #2 | | 50% |
-| Priestess Amala v2 | | 85% 65% 45% 
-25% 5% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Sandblinder #0 | 50% | insert a lovely description here |
+| Priestess Amala v1 | 75% | insert a lovely description here |
+| Sandblinder #1 | 50% | insert a lovely description here |
+| Sandblinder #2 | 50% | insert a lovely description here |
+| Priestess Amala v2 | 85% 65% 45% 
+25% 5% | insert a lovely description here |
 
 h4. Underground Facility
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Rabsovich | | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Rabsovich | 75% 50% 25% | insert a lovely description here |
 
 h4. Volcanic
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Grawl Shaman | | 25% |
-| Imbued Shaman | | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Grawl Shaman | 25% | insert a lovely description here |
+| Imbued Shaman | 75% 50% 25% | insert a lovely description here |
 
 h3. Raids
 
 h4. Spirit Vale
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Vale Guardian | | 66% 33% |
-| Gorseval | | 66% 33% |
-| Sabetha | !https://cdn.discordapp.com/attachments/436614591540232194/654486676558708766/hp_grid_-_sab.PNG! | 75% 50% 25% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Vale Guardian | 66% 33% | insert a lovely description here |
+| Gorseval | 66% 33% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654486676558708766/hp_grid_-_sab.PNG! | 75% 50% 25% | insert a lovely description here |
 
 h4. Salvation Pass
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Slothasor | | 80% 60% 50% 
-40% 20% 10% |
-| Matthias | | 80% 60% 40% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Slothasor | 80% 60% 50% 
+40% 20% 10% | insert a lovely description here |
+| Matthias | 80% 60% 40% | insert a lovely description here |
 
 h4. Stronghold of the Faithful
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Keep Construct| | 66% 33% |
-| Xera | | 90% 75% 50% 
-40% 20% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Keep Construct | 66% 33% | insert a lovely description here |
+| Xera | 90% 75% 50% 
+40% 20% | insert a lovely description here |
 
 h4. Bastion of the Penitent
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Cairn | | 75% 50% 25% |
-| Mursaat Overseer | | 75% 50% 25% |
-| Samarog | | 90% 80% 70% 
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Cairn | 75% 50% 25% | insert a lovely description here |
+| Mursaat Overseer | 75% 50% 25% | insert a lovely description here |
+| Samarog | 90% 80% 70% 
 66% 60% 50% 
 40% 33% 30% 
-20% 10% |
-| Deimos | | 75% 60% 50% 
-40% 25% 10% |
+20% 10% | insert a lovely description here |
+| Deimos | 75% 60% 50% 
+40% 25% 10% | insert a lovely description here |
 
 h4. Hall of Chains
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Soulless Horror | !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG! | 90% 66% 33% |
-| Dhuum | | 60% 10% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG! | 90% 66% 33% | insert a lovely description here |
+| Dhuum | | 60% 10% | insert a lovely description here |
 
 h4. Mythwright Gambit
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Twin Largos | | 50% 25% |
-| Qadim | | 66% 33% |
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Twin Largos | 50% 25% | insert a lovely description here |
+| Qadim | 66% 33% | insert a lovely description here |
 
 h4. The Key of Ahdashim
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Cardinal Sabir v1 | | 90% 80% |
-| Cardinal Sabir v2 | | 75% 70% 65% 
-60% |
-| Cardinal Sabir v3 | | 50% 40% 30% 
-20% |
-| Cardinal Adina | | 75% 50% 25% |
-| Qadim the Peerless | !https://cdn.discordapp.com/attachments/436614591540232194/654486570656858123/hp_grid_-_qadim2.PNG! | 95% 90% 85% 
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Cardinal Sabir v1 | 90% 80% | insert a lovely description here |
+| Cardinal Sabir v2 | 75% 70% 65% 
+60% | insert a lovely description here |
+| Cardinal Sabir v3 | 50% 40% 30% 
+20% | insert a lovely description here |
+| Cardinal Adina | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654486570656858123/hp_grid_-_qadim2.PNG! | 95% 90% 85% 
 80% 75% 70% 
 65% 60% 55% 
 50% 45% 40% 
-30% 20% |
+30% 20% | insert a lovely description here |
 
 h3. Strikes
 
-| *Boss* | *Picture* | *HP Grid %* |
-| Icebrood Construct | | 85% 50% |
-| Fraenir of Jormag | | 75% 70% |
-| Boneskinner | | 90% 75% 60% 
+| *Boss HP Grids* | *Percentages* | *Description* |
+| Icebrood Construct | 85% 50% | insert a lovely description here |
+| Fraenir of Jormag | 75% 70% | insert a lovely description here |
+| Boneskinner | 90% 75% 60% 
 50% 40% 25% 
-15% |
+15% | insert a lovely description here |
