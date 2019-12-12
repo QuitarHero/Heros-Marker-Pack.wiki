@@ -1,129 +1,198 @@
-h2. HP Grids
+h1. HP Grids
 
 a terrible wip don't actually use right now thanks :>
 
-h3. Contents:
+h2. Contents:
 
 bq.. 1. "What are HP Grids?":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#what-are-hp-grids
 2. "Why would I use HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#why-would-i-use-hp-grids
 3. "List of HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#list-of-hp-grids
 
-h3. What are HP Grids?
+h2. What are HP Grids?
 
 HP Grids are a feature specific to Gw2Taco that inserts lines on a health bar, dividing it up into "grids." These lines tend to mean that something significant happens when an enemy's health bar reaches a health threshold.
 **Example:**
 !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG!
 
-h3. Why would I use HP Grids?
+h2. Why would I use HP Grids?
 
 With my marker pack, I've researched Fractal, Raid, and Strike encounters, inserting as many applicable HP Grids I could find with all relevant information. Now sure, some encounters are fairly straightforward: Vale Guardian simply has HP Grids at 66% and 33%, and Samarog has every 10% and 66%/33%, but there are some that aren't as well know and could be useful, such as the Deepstone Sentinel spawning tornadoes at 80/60/50/40/20, and the Molten Boss Effigy moving around once he reaches 75% Health. HP Grids aren't for everyone, but if you want additional information about some fractal, raid, and strike encounters you're facing, HP Grids can definitely help out.
 
-h3. List of HP Grids
+h2. List of HP Grids
 
 Without further ado, here's a list of all the HP Grids my marker pack currently supports:
 
-FRACTALS OF THE MISTS
+h3. Fractals of the Mists
 
-- aquatic ruins
-jellyfish
+h4. Aquatic Ruins
 
+| *Boss* | *Picture* | *HP Grid %* |
+| Jellyfish | | 75% 50% 25% |
 
-- captain mai trin
-mai trin
+h4. Mai Trin Fractal
 
-- chaos isles
-anomaly
-gladiator
+| *Boss* | *Picture* | *HP Grid %* |
+| Mai Trin | !https://cdn.discordapp.com/attachments/436614591540232194/654459403323310101/hp_grid_-_mai_trin.PNG! | 75% 50% 25% |
 
-- cliffside
-final boss boy
+*Description:* Every 25% health, she becomes invulnerable and dissapears from the arena until Horrik reaches his next 25% health threshold.
 
-- deepstone
-spider
-spark
-minotaur
-the voice
+h4. Chaos Isles
 
-- molten boss
-effigy
-boss duo
+| *Boss* | *Picture* | *HP Grid %* |
+| Chaos Anomaly | | 75% 50% 25% |
+| Brazen Gladiator | | 75% 50% 25% |
 
-- nightmare
-mama
-siax
-ensolyss
+h4. Cliffside
 
-- shattered observatory
-skorvald
-viirastra
-arkk
+| *Boss* | *Picture* | *HP Grid %* |
+| Last Boss | | 75% 50% 25% |
 
-- siren's reef
-stonehead
-ship bosses
+h4. Deepstone
 
-- snowblind
-elemental source
-final boss
+| *Boss* | *Picture* | *HP Grid %* |
+| Spider | | 75% 50% 33% 
+25% 15% |
+| Spark | | 80% 60% 50% 
+40% 20% |
+| Minotaur | | 75% 50% 25% |
+| The Voice | | 90% 80% 70% 
+60% 50% 40% 
+30% 20% |
 
-- swampland
-mossman
-bloomhunger
+h4. Molten Boss
 
-- thaumanova reactor
-subject 6
-anomaly
+| *Boss* | *Picture* | *HP Grid %* |
+| Effigy | | 75% |
+| Boss Duo | | 50% |
 
-- twilight oasis
-sandblinder 0
-sandblinder 1
-sandblinder 2
-priestess amala v1
-priestess amala v2
+h4. Nightmare
 
-- underground facility
-rabsovich
+| *Boss* | *Picture* | *HP Grid %* |
+| MAMA | | 75% 50% 33% 
+25% |
+| Siax | | 75% 66% 33% |
+| Ensolyss | | 66% 33% 15% |
 
-- volcanic
-grawl shaman
-last boss
+h4. Shattered Observatory
 
-RAIDS
-- spirit vale
-vale guardian
-gorseval
-sabetha
+| *Boss* | *Picture* | *HP Grid %* |
+| Skorvald | | 66% 33% |
+| Artsariiv | | 66% 33% |
+| Arkk | | 80% 70% 50% 
+40% 30% |
 
-- salvation pass
-slothasor
-matthias
+h4. Siren's Reef
 
-- stronghold of the faithful
-keep construct
-xera
+| *Boss* | *Picture* | *HP Grid %* |
+| Stonehead | | 25% |
+| Ship Bosses | | 75% 50% 25% |
 
-- bastion of the penitent
-cairn
-mursaat
-samarog
-deimos
+h4. Snowblind
 
-- hall of chains
-soulless horror
-dhuum
+| *Boss* | *Picture* | *HP Grid %* |
+| Elemental Source | | 75% 50% 25% |
+| Shaman Lonarr | | 75% 50% 25% |
 
-- mythwright gambit
-twin largos
-qadim1
+h4. Swampland
 
-- the key of ahdashim
-sabir 1
-sabir 2
-sabir 3
-adina
-qadim2
+| *Boss* | *Picture* | *HP Grid %* |
+| Mossman | | 50% |
+| Bloomhunger | | 75% 50% 25% |
 
-STRIKES
-icebrood construct
-fraenir of jormag
-boneskinner
+h4. Thaumanova Reactor
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Subject 6 | | 75% 50% 25% |
+| Anomaly | | 50% |
+
+h4. Twilight Oasis
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Sandblinder #0 | | 50% |
+| Priestess Amala v1 | | 75% |
+| Sandblinder #1 | | 50% |
+| Sandblinder #2 | | 50% |
+| Priestess Amala v2 | | 85% 65% 45% 
+25% 5% |
+
+h4. Underground Facility
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Rabsovich | | 75% 50% 25% |
+
+h4. Volcanic
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Grawl Shaman | | 25% |
+| Imbued Shaman | | 75% 50% 25% |
+
+h3. Raids
+
+h4. Spirit Vale
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Vale Guardian | | 66% 33% |
+| Gorseval | | 66% 33% |
+| Sabetha | | 75% 50% 25% |
+
+h4. Salvation Pass
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Slothasor | | 80% 60% 50% 
+40% 20% 10% |
+| Matthias | | 80% 60% 40% |
+
+h4. Stronghold of the Faithful
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Keep Construct| | 66% 33% |
+| Xera | | 90% 75% 50% 
+40% 20% |
+
+h4. Bastion of the Penitent
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Cairn | | 75% 50% 25% |
+| Mursaat Overseer | | 75% 50% 25% |
+| Samarog | | 90% 80% 70% 
+66% 60% 50% 
+40% 33% 30% 
+20% 10% |
+| Deimos | | 75% 60% 50% 
+40% 25% 10% |
+
+h4. Hall of Chains
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Soulless Horror | !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG! | 90% 66% 33% |
+| Dhuum | | 60% 10% |
+
+h4. Mythwright Gambit
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Twin Largos | | 50% 25% |
+| Qadim | | 66% 33% |
+
+h4. The Key of Ahdashim
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Cardinal Sabir v1 | | 90% 80% |
+| Cardinal Sabir v2 | | 75% 70% 65% 
+60% |
+| Cardinal Sabir v3 | | 50% 40% 30% 
+20% |
+| Cardinal Adina | | 75% 50% 25% |
+| Qadim the Peerless | | 95% 90% 85% 
+80% 75% 70% 
+65% 60% 55% 
+50% 45% 40% 
+30% 20% |
+
+h3. Strikes
+
+| *Boss* | *Picture* | *HP Grid %* |
+| Icebrood Construct | | 85% 50% |
+| Fraenir of Jormag | | 75% 70% |
+| Boneskinner | | 90% 75% 60% 
+50% 40% 25% 
+15% |
