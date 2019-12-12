@@ -7,19 +7,31 @@ h2. Contents:
 bq.. 1. "What are HP Grids?":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#what-are-hp-grids
 2. "Why would I use HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#why-would-i-use-hp-grids
 3. "List of HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#list-of-hp-grids
-"Fractals of the Mists":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#fractals-of-the-mists
-• "Aquatic Ruins"
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
-• 
+3a. "Fractals of the Mists":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#fractals-of-the-mists
+• "Aquatic Ruins":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#aquatic-ruins
+• "Mai Trin Fractal":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#mai-trin-fractal
+• "Chaos Isles":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#chaos-isles
+• "Cliffside":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#cliffside
+• "Deepstone":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#deepstone
+• "Molten Boss":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#molten-boss
+• "Nightmare":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#nightmare
+• "Shattered Observatory":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#shattered-observatory
+• "Siren's Reef":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#sirens-reef
+• "Snowblind":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#snowblind
+• "Swampland":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#swampland
+• "Thaumanova Reactor":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#thaumanova-reactor
+• "Twilight Oasis":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#twilight-oasis
+• "Underground Facility":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#underground-facility
+• "Volcanic":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#volcanic
+3b. "Raids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#raids
+• "Spirit Vale":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#spirit-vale
+• "Salvation Pass":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#salvation-pass
+• "Stronghold of the Faithful":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#stronghold-of-the-faithful
+• "Bastion of the Penitent":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#bastion-of-the-penitent
+• "Hall of Chains":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#hall-of-chains
+• "Mythwright Gambit":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#mythwright-gambit
+• "The Key of Ahdashim":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#the-key-of-ahdashim
+3c. "Strikes":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#strikes
 
 h2. What are HP Grids?
 
