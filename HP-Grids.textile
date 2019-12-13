@@ -121,14 +121,14 @@ h4. Snowblind
 h4. Swampland
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Mossman | 50% | insert a lovely description here |
-| Bloomhunger | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654857103726346260/hp_grid_-_mossman.PNG! | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654857377220132865/hp_grid_-_bloomhunger.PNG! | 75% 50% 25% | insert a lovely description here |
 
 h4. Thaumanova Reactor
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Subject 6 | 75% 50% 25% | insert a lovely description here |
-| Anomaly | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654860004280762369/hp_grid_-_subject_6.PNG! | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654860020550205460/hp_grid_-_anomaly.PNG! | 50% | insert a lovely description here |
 
 h4. Twilight Oasis
 
@@ -148,8 +148,8 @@ h4. Underground Facility
 h4. Volcanic
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Grawl Shaman | 25% | insert a lovely description here |
-| Imbued Shaman | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654863210800742410/hp_grid_-_grawl_shaman.PNG! | 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654863224600002561/hp_grid_-_imbued_shaman.PNG! | 75% 50% 25% | insert a lovely description here |
 
 h3. Raids
 
