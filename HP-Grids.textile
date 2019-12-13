@@ -101,7 +101,7 @@ h4. Nightmare
 h4. Shattered Observatory
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Skorvald | 66% 33% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654794946510848001/hp_grid_-_skorvald.PNG! | 66% 33% | insert a lovely description here |
 | Artsariiv | 66% 33% | insert a lovely description here |
 | Arkk | 80% 70% 50% 
 40% 30% | insert a lovely description here |
@@ -133,11 +133,11 @@ h4. Thaumanova Reactor
 h4. Twilight Oasis
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Sandblinder #0 | 50% | insert a lovely description here |
-| Priestess Amala v1 | 75% | insert a lovely description here |
-| Sandblinder #1 | 50% | insert a lovely description here |
-| Sandblinder #2 | 50% | insert a lovely description here |
-| Priestess Amala v2 | 85% 65% 45% 
+| !https://cdn.discordapp.com/attachments/436614591540232194/654815133247471624/hp_grid_-_sunspear0.PNG! | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654815162829897783/hp_grid_-_amala1.PNG! | 75% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654816239905931284/hp_grid_-_sunspear1.PNG! | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654818597960417323/hp_grid_-_sunspear2.PNG! | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654818626913828864/hp_grid_-_amala2.PNG! | 85% 65% 45% 
 25% 5% | insert a lovely description here |
 
 h4. Underground Facility
@@ -216,7 +216,7 @@ h4. The Key of Ahdashim
 h3. Strikes
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Icebrood Construct | 85% 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654812146529468436/hp_grid_-_ic_strike.PNG! | 85% 50% | insert a lovely description here |
 | Fraenir of Jormag | 75% 70% | insert a lovely description here |
 | Boneskinner | 90% 75% 60% 
 50% 40% 25% 
