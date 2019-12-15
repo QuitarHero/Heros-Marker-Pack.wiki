@@ -57,168 +57,210 @@ h4. Aquatic Ruins
 h4. Mai Trin Fractal
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654459403323310101/hp_grid_-_mai_trin.PNG! | 75% 50% 25% | Every 25%, she becomes invulnerable 
-and dissapears from the arena until Horrik 
-reaches his next 25% health threshold. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654459403323310101/hp_grid_-_mai_trin.PNG! | 75% 50% 25% | Hard phases at 75/50/25%. Returns when
+Horrik reaches his next 25% threshold. |
 
 h4. Chaos Isles
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654505592445992963/hp_grid_-_chaos_anomaly.PNG! | 75% 50% 25% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654505714429067306/hp_grid_-_gladiator.PNG! | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654505592445992963/hp_grid_-_chaos_anomaly.PNG! | 75% 50% 25% | Hard phases each 25% threshold, spawning
+kitty golems each time. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654505714429067306/hp_grid_-_gladiator.PNG! | 75% 50% 25% | Harpy Golems spawn every 25%.
+CC begins at 50%. |
 
 h4. Cliffside
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654509283999875073/hp_grid_-_archdiviner.PNG! | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654509283999875073/hp_grid_-_archdiviner.PNG! | 75% 50% 25% | Hard phases each 25% threshold, spawning
+his hammer for the mechanic. |
 
 h4. Deepstone
 
 | *Boss HP Grids* | *Percentages* | *Description* |
 | !https://cdn.discordapp.com/attachments/436614591540232194/654511685935169562/hp_grid_-_brood_queen.PNG! | 75% 50% 33% 
-25% 15% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654514145928151050/hp_grid_-_deepstone_sentinel.PNG! | 80% 60% 50% 
-40% 20% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654513579952832513/hp_grid_-_shadow_minotaur.PNG! | 75% 50% 25% | insert a lovely description here |
-| | 90% 80% 70% 
+25% 15% | Spawns adds each 25% threshold.
+Hard phases at 50%.
+Lore bits at 33/15%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654514145928151050/hp_grid_-_deepstone_sentinel.PNG! | 80% 75% 
+60% 50% 
+40% 25% 
+20% | Tornadoes spawn at 80/60/50/40/20%.
+Lore bits at 75/50/25%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654513579952832513/hp_grid_-_shadow_minotaur.PNG! | 75% 50% 25% | Adds spawn at each 25% threshold. |
+| The Voice | 90% 80% 70% 
 60% 50% 40% 
-30% 20% | insert a lovely description here |
+30% 20% | Moves at 90/80/70/60/50/40/30/20%.
+CC's at 80/40%.
+Hard phases at 60/20%. |
 
 h4. Molten Boss
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Effigy | 75% | insert a lovely description here |
+| Effigy | 75% | Starts moving at 75%. |
 | !https://cdn.discordapp.com/attachments/436614591540232194/655239517606772777/hp_grid_-_boss_duo.PNG!
-!https://cdn.discordapp.com/attachments/436614591540232194/655239851444142081/hp_grid_-_boss_duo2.PNG! | 50% | insert a lovely description here |
+!https://cdn.discordapp.com/attachments/436614591540232194/655239851444142081/hp_grid_-_boss_duo2.PNG! | 50% | In second phase, spawns adds at 50%. |
 
 h4. Nightmare
 
 | *Boss HP Grids* | *Percentages* | *Description* |
 | !https://cdn.discordapp.com/attachments/436614591540232194/654581884054929419/hp_grid_-_MAMA.PNG! | 75% 50% 33% 
-25% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654585036280168479/hp_grid_-_siax.PNG! | 75% 66% 33% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654585427281575946/hp_grid_-_ensolyss.PNG! | 66% 33% 15% | insert a lovely description here |
+25% | For CM: Hard phases at 75/50/25%,
+spawning a Knight that must be dealt with.
+Transforms at 33%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654585036280168479/hp_grid_-_siax.PNG! | 75% 66% 33% | For CM: Suicide adds spawn at 75%.
+For CM: Hard phases at 66/33%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654585427281575946/hp_grid_-_ensolyss.PNG! | 66% 33% 15% | Hard phases at 66/33%.
+Soft phase at 15%. |
 
 h4. Shattered Observatory
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654794946510848001/hp_grid_-_skorvald.PNG! | 66% 33% | insert a lovely description here |
-| Artsariiv | 66% 33% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654794946510848001/hp_grid_-_skorvald.PNG! | 66% 33% | Hard phases at 66/33%. |
+| Artsariiv | 66% 33% | Hard phases at 66/33%. |
 | Arkk | 80% 70% 50% 
-40% 30% | insert a lovely description here |
+40% 30% | Soft phases at 80/50/30%.
+Hard phases at 70/40%. |
 
 h4. Siren's Reef
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Stonehead | 25% | insert a lovely description here |
+| Stonehead | 25% | "Dies" at 25%. |
 | Ship Bosses | 75% 50% 25% | insert a lovely description here |
 
 h4. Snowblind
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Elemental Source | 75% 50% 25% | insert a lovely description here |
-| Shaman Lonarr | 75% 50% 25% | insert a lovely description here |
+| Elemental Source | 75% 50% 25% | Shoots flame-killing 
+projectiles out at 75/50/25%. |
+| Shaman Lonarr | 75% 50% 25% | Hard phases at 75/50%.
+Soft phases at 25%. |
 
 h4. Swampland
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654857103726346260/hp_grid_-_mossman.PNG! | 50% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654857377220132865/hp_grid_-_bloomhunger.PNG! | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654857103726346260/hp_grid_-_mossman.PNG! | 50% | Soft phases at 50%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654857377220132865/hp_grid_-_bloomhunger.PNG! | 75% 50% 25% | Hard phases at 75/50/25%. |
 
 h4. Thaumanova Reactor
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654860004280762369/hp_grid_-_subject_6.PNG! | 75% 50% 25% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654860020550205460/hp_grid_-_anomaly.PNG! | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654860004280762369/hp_grid_-_subject_6.PNG! | 75% 50% 25% | Spawns golden ooze every 25%.
+(heals Subject 6 for 25% HP) |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654860020550205460/hp_grid_-_anomaly.PNG! | 50% | Begins damage bombardment at 50%. |
 
 h4. Twilight Oasis
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654815133247471624/hp_grid_-_sunspear0.PNG! | 50% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654815162829897783/hp_grid_-_amala1.PNG! | 75% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654816239905931284/hp_grid_-_sunspear1.PNG! | 50% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654818597960417323/hp_grid_-_sunspear2.PNG! | 50% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654815133247471624/hp_grid_-_sunspear0.PNG! | 50% | CC begins at 50%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654815162829897783/hp_grid_-_amala1.PNG! | 75% | Phases at 75%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654816239905931284/hp_grid_-_sunspear1.PNG! | 50% | CC begins at 50%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654818597960417323/hp_grid_-_sunspear2.PNG! | 50% | CC begins at 50%. |
 | !https://cdn.discordapp.com/attachments/436614591540232194/654818626913828864/hp_grid_-_amala2.PNG! | 85% 65% 45% 
-25% 5% | insert a lovely description here |
+25% 5% | Hard phases at 85/65/45/25/5%. |
 
 h4. Underground Facility
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Rabsovich | 75% 50% 25% | insert a lovely description here |
+| Rabsovich | 75% 50% 25% | Spawns add each 25% threshold. |
 
 h4. Volcanic
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654863210800742410/hp_grid_-_grawl_shaman.PNG! | 25% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654863224600002561/hp_grid_-_imbued_shaman.PNG! | 75% 50% 25% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654863210800742410/hp_grid_-_grawl_shaman.PNG! | 25% | "Dies" at 25%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654863224600002561/hp_grid_-_imbued_shaman.PNG! | 75% 50% 25% | Shields at 75/50/25%. |
 
 h3. Raids
 
 h4. Spirit Vale
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Vale Guardian | 66% 33% | insert a lovely description here |
-| Gorseval | 66% 33% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654486676558708766/hp_grid_-_sab.PNG! | 75% 50% 25% | insert a lovely description here |
+| Vale Guardian | 66% 33% | Hard phases at 66/33%. |
+| Gorseval | 66% 33% | Hard phases at 66/33%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654486676558708766/hp_grid_-_sab.PNG! | 75% 50% 25% | Spawns miniboss at 75/50/25%. |
 
 h4. Salvation Pass
 
 | *Boss HP Grids* | *Percentages* | *Description* |
 | Slothasor | 80% 60% 50% 
-40% 20% 10% | insert a lovely description here |
-| Matthias | 80% 60% 40% | insert a lovely description here |
+40% 20% 10% | CC's at 80/60/40/20/10%.
+Shake begins at 50%. |
+| Matthias | 80% 60% 40% | Soft phases at 80/60%.
+Hard phases at 40%. |
 
 h4. Stronghold of the Faithful
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Keep Construct | 66% 33% | insert a lovely description here |
+| Keep Construct | 66% 33% | Hard phases at 66/33%. |
 | Xera | 90% 75% 50% 
-40% 20% | insert a lovely description here |
+40% 20% | CC begins at 90%.
+DPS check at 75%.
+Hard phases at 50%.
+Teleports at 40/20%. |
 
 h4. Bastion of the Penitent
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Cairn | 75% 50% 25% | insert a lovely description here |
-| Mursaat Overseer | 75% 50% 25% | insert a lovely description here |
+| Cairn | 75% 50% 25% | Rotation resets at 75/50/25%. |
+| Mursaat Overseer | 75% 50% 25% | Spike pattern changes at 75/50/25%. |
 | Samarog | 90% 80% 70% 
 66% 60% 50% 
 40% 33% 30% 
-20% 10% | insert a lovely description here |
+20% 10% | CC every 10%.
+Hard phases at 66/33%. |
 | Deimos | 75% 60% 50% 
-40% 25% 10% | insert a lovely description here |
+40% 25% 10% | Teleports at 75/50/25%.
+Oils begin at 60%.
+Prides & Greeds begin at 40%.
+Hard phases at 10%. |
 
 h4. Hall of Chains
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG! | 90% 66% 33% | insert a lovely description here |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654605445448859659/hp_grid_-_dhuum.PNG! | 60% 10% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654452939443666974/hpgrid_example.PNG! | 90% 66% 33% | 20s after 90%, TD's spawn.
+Platform shrinks at 90/66/33%.
+CC begins at 66%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654605445448859659/hp_grid_-_dhuum.PNG! | 60% 10% | Shackles begin at 60%.
+Hard phases at 10%. |
 
 h4. Mythwright Gambit
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Twin Largos | 50% 25% | insert a lovely description here |
-| Qadim | 66% 33% | insert a lovely description here |
+| Twin Largos | 50% 25% | Phases at 50/25%. |
+| Qadim | 66% 33% 15% | Hard phases at 66/33%.
+Teleports at 15%. |
 
 h4. The Key of Ahdashim
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Cardinal Sabir v1 | 90% 80% | insert a lovely description here |
+| Cardinal Sabir v1 | 90% 80% | CC at 90%.
+Hard phases at 80%. |
 | Cardinal Sabir v2 | 75% 70% 65% 
-60% | insert a lovely description here |
+60% | Tornado mechanic at 75/65%.
+CC at 70%.
+Hard phase at 60%. |
 | Cardinal Sabir v3 | 50% 40% 30% 
-20% | insert a lovely description here |
-| Cardinal Adina | 75% 50% 25% | insert a lovely description here |
+20% | Big Tornado spawns at 50%.
+Adds spawn at 40/30/20%+.
+Big CC at 30%. |
+| Cardinal Adina | 75% 50% 25% | Hard phases at 75/50/25%. |
 | !https://cdn.discordapp.com/attachments/436614591540232194/654486570656858123/hp_grid_-_qadim2.PNG! | 95% 90% 85% 
 80% 75% 70% 
 65% 60% 55% 
 50% 45% 40% 
-30% 20% | insert a lovely description here |
+30% 20% | Orbs at 95/90/85/75/70/65/55/50/45%.
+Attack swap at 90/70%.
+Hard phase at 80/60%.
+Soft phase at 40/30/20%. |
 
 h3. Strikes
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| !https://cdn.discordapp.com/attachments/436614591540232194/654812146529468436/hp_grid_-_ic_strike.PNG! | 85% 50% | insert a lovely description here |
-| Fraenir of Jormag | 75% 70% | insert a lovely description here |
+| !https://cdn.discordapp.com/attachments/436614591540232194/654812146529468436/hp_grid_-_ic_strike.PNG! | 85% 50% | Arm Swipe begins at 85%.
+Hard phases at 50%. |
+| Fraenir of Jormag | 75% 70% | Hard phases at 70%.
+IC phases at 70%. |
 | Boneskinner | 90% 75% 60% 
 50% 40% 25% 
-15% | insert a lovely description here |
+15% | CC begins at 90%.
+Succ at 75/50/25%.
+Torch destructions at 75/60/50/40/25/15%. |
