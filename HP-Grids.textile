@@ -4,8 +4,8 @@ a terrible wip don't actually use right now thanks :>
 
 h2. Contents:
 
-bq.. 1. "What are HP Grids?":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#what-are-hp-grids
-2. "Why would I use HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#why-use-hp-grids
+bq.. 1. "What are HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#what-are-hp-grids
+2. "Why use HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#why-use-hp-grids
 3. "List of HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#list-of-hp-grids
 3a. "Fractals of the Mists":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#fractals-of-the-mists
 • "Aquatic Ruins":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#aquatic-ruins
@@ -32,6 +32,7 @@ bq.. 1. "What are HP Grids?":https://github.com/QuitarHero/Heros-Marker-Pack/wik
 • "Mythwright Gambit":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#mythwright-gambit
 • "The Key of Ahdashim":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#the-key-of-ahdashim
 3c. "Strikes":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#strikes
+4. "How to make HP Grids":https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids#how-to-make-hp-grids
 
 h2. What are HP Grids?
 
@@ -264,3 +265,43 @@ IC phases at 70%. |
 15% | CC begins at 90%.
 Succ at 75/50/25%.
 Torch destructions at 75/60/50/40/25/15%. |
+
+h2. How to make HP Grids:
+
+**Example:**
+
+```XML
+<hpgrids>
+  <grid mapid="1264" centerx="-269.516" centery="20.762" centerz="21.629" radius="45" name="Soulless Horror">
+    <percentage value="90" color="50000000"/>
+    <percentage value="66" color="99000000"/>
+    <percentage value="33" color="99000000"/>
+  </grid>
+  <grid mapid="1264" centerx="400.948" centery="162.593" centerz="16.892" radius="60" name="Dhuum">
+    <percentage value="60" color="75000000"/>
+    <percentage value="10" color="99000000"/>
+  </grid>
+</hpgrids>
+```
+
+* @<hpgrids>@ This is provided by default and essentially tells Taco, "Hey, this is where you need to look to find HP Grids!" In other words, it groups all HP Grids into a @<hpgrids>@ group that Taco looks at to know what to display.
+
+* @<grid>@ A "grid" is how HP Grids are created when provided with attributes, listed below. As per the XML format, they all need a @</grid>@ at the end, meaning that the HP Grid is complete and you can move to the next one. Another way of saying that is if you have a plastic water bottle and flipped it upside-down and there was no cap on it, the water would all spill out; to fix that you'd want to put the cap on first before you flip the bottle. The @/@ in @</grid>@ is the "cap" in this example.
+
+* @mapid centerx centery centerz radius@ The first four attributes are commonly found in Markers and function similarly; how HP Grids work is when you enter an area (defined by the @radius@), all enemies that you can see while your character is the area have the defined HP Grids on their health bar. In order to create a @radius@, we first need to establish the center point, or where the radius originates from. So what you'd do is create a marker in the center of the area you want to create an HP Grid in; in the example above, I have the Soulless Horror center point in the center of the arena; feel free to see for yourself:
+```XML
+<POI MapID="1264" xpos="-269.516" ypos="20.762" zpos="16.892" GUID="fjoHUfAmEEWl5rfmVeIBEQ=="/>
+```
+Once you create a marker, you then transfer the @mapid@, @xpos@, @ypos@, and @zpos@ to the HP Grid, changing the @x/y/z@ names accordingly.
+As for the @radius@, it is an arbitrary number, creating an area that the soon-to-be-created HP Grid can be displayed. This will require a lot of restarting Taco to make sure you get a good radius for what you want. I'd start with @20@ and increase/decrease from there.
+
+* @name@ A name is an unused attribute that helps identify what the HP Grid is being used for. In the above example, @name="Soulless Horror"@ could easily be named, @"SH"@, @""@, or even @"Terrible RNG Boss that loves to throw dumb walls at you"@. You can also use XML comments to help identify which HP Grids are for which boss; if you take a look in the @hpgrids.xml@ that you get from downloading my marker pack, you can see a lot of comments that I use to identify whether something's used for fractals / raids / strikes, what wing or specific fractal, and the specific boss, since comments tend to stand out more than the @name@ attribute.
+
+* @percentage@ A percentage is a single "grid" that you create from a @value@ and a @color@, seen below. Each percentage is its own percentage, and as such must always be closed off with a @/>@ at the end. You can have as many percentages as you want.
+
+* @value@ A value between 1-99. This determines the position the grid "line" is placed on the health bar.
+
+* @color@ This is split into 2 modifiers: transparency and hex color.
+    1.) _Transparency_ make up the first two of eight numbers in the @color@ attribute. This accepts a value of 1-99, with higher numbers meaning the grid is less transparent while lower numbers means more transparent.
+    2.) _Hex Color_ makes up the last six of eight numbers in the @color@ attribute. This uses color based on a 6 character long hex-code that you can look and find online.
+An example of a @color@ is: @50077100@. The first two numbers, @50@, means that it's only half transparent. The last six numbers, @077100@, is a shade of green.
