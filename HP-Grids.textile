@@ -97,7 +97,7 @@ Hard phases at 60/20%. |
 h4. Molten Boss
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Effigy | 75% | Starts moving at 75%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/655956655644737577/hp_grid_-_effigy.PNG! | 75% | Starts moving at 75%. |
 | !https://cdn.discordapp.com/attachments/436614591540232194/655239517606772777/hp_grid_-_boss_duo.PNG!
 !https://cdn.discordapp.com/attachments/436614591540232194/655239851444142081/hp_grid_-_boss_duo2.PNG! | 50% | In second phase, spawns adds at 50%. |
 
@@ -125,15 +125,13 @@ Hard phases at 70/40%. |
 h4. Siren's Reef
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Stonehead | 25% | "Dies" at 25%. |
+| !https://cdn.discordapp.com/attachments/436614591540232194/655960381159899137/hp_grid_-_stonehead.PNG! | 25% | "Dies" at 25%. |
 | Ship Bosses | 75% 50% 25% | insert a lovely description here |
 
 h4. Snowblind
 
 | *Boss HP Grids* | *Percentages* | *Description* |
-| Elemental Source | 75% 50% 25% | Shoots flame-killing 
-projectiles out at 75/50/25%. |
-| Shaman Lonarr | 75% 50% 25% | Hard phases at 75/50%.
+| !https://cdn.discordapp.com/attachments/436614591540232194/655959277722402827/hp_grid_-_snowblind_shaman.PNG! | 75% 50% 25% | Hard phases at 75/50%.
 Soft phases at 25%. |
 
 h4. Swampland
