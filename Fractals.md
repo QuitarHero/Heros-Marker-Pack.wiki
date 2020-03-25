@@ -32,6 +32,8 @@
 
 ## Fractals:
 
+![](https://gfycat.com/qualifiedradiantgerenuk)
+
 ### Aetherblade:
 - These markers shows my variant of the Aetherblade skip, and it's performed as such: Once the initial group of enemies die, everyone except the skipper `/gg`'s. The skipper teleports up, activates all panels in the hut, and `/gg`'s. When the skipper dies, retry from checkpoint, activate the second set of panels, and you're done.
 
