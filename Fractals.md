@@ -36,7 +36,7 @@
 
 | Description | Showcase |
 | ----------- | -------- |
-| My markers show the variant of the Aetherblade skip that I find to be easily and quickly done with both pugs and coordinated groups, and <u> it works as such: </u> <br/> - Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (shown via marker), and runs into the small hut, deactivating all the panels with some condi clear & add management, `/gg`'ing afterwards. <br/> - This activates the checkpoint further up, where you and your group can run into the laser room (before the lasers actually spawn) and deactivate them, quickly progressing the fractal at little cost to the skipper. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/QualifiedRadiantGerenuk-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/qualifiedradiantgerenuk)|
+| Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up and runs into the hut, deactivate all panels, and `/gg`'s afterwards. <br/> Doing this activates the checkpoint further up, where upon retrying from checkpoint, puts everyone right in front of the laser room. This allows the entire group to run into laser room and deactivate all panels, successfully progressing the fractal. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/QualifiedRadiantGerenuk-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/qualifiedradiantgerenuk)|
 
 
 ### Cliffside:
