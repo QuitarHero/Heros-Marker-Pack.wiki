@@ -123,39 +123,68 @@
 ### Solid Ocean:
 
 | Path Skip | Showcase |
-| 
+| When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn. | Needs Video |
 
-
-### Solid Ocean:
-- When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn. [compatibility]()
+| Colossus Spawns | Showcase |
+| --------------- | -------- |
+| <INSERT DESCRIPTION> | Needs Pic |
 
 ### Thaumanova Reactor:
-#### Maze:
-- There are three panels in the Reactor Maze, and three markers displaying the order to activate them in. [compatibility]()
-#### Subject 6 Portal:
-- How I generally do this fractal is I have the party split up into two groups; one person for heat room, four for the maze. Now yes, it's not optimal, but neither are most players, so having four people at the maze ensures it's completion. After the heat room's done, hopefully the maze group is done and makes their way to the apartments. The heat room individual, however, makes their way to Subject 6, starts the 'cutscene,' and puts a portal down in the room. By the time the portalling individual arrives at apartments, it's about finished, so when it *does* finish, a portal can be placed to remove the run to Subject 6 and immediately begin fighting. [compatibility]()
 
-### Twilight Oasis:
-- New variant of the skip has yet to be implemented. [compatibility]()
+| Maze Panels | Showcase |
+| ----------- | -------- |
+| There are three panels in the Reactor Maze, and three markers displaying the order to activate them in. | Needs Pics |
 
-### Uncategorized:
-- Around the area where Old Tom resides, there are two variants of a skip that allow for immediate checkpoint activation upon Old Tom's death. [compatibility]()
-#### JP Skip:
-- This variant of the skip starts to the right of Old Tom's entrance, and several markers guide players on how to do it. Keep in mind that this isn't easy. [compatibility]()
-#### Leap Skip:
-- This variant of the skip starts to the left of Old Tom's entrance. Stand on top of the marker, and leap past the above cube to land on the very edge of the platform, which leads up and right next to the checkpoint. [compatibility]()
+| Subject 6 Portal | Showcase |
+| ---------------- | -------- |
+| How I generally do this fractal is I have the party split up into two groups; one person for heat room, four for the maze. Now yes, it's not optimal, but neither are most players, so having four people at the maze ensures it's completion. After the heat room's done, hopefully the maze group is done and makes their way to the apartments. The heat room individual, however, makes their way to Subject 6, starts the 'cutscene,' and puts a portal down in the room. By the time the portalling individual arrives at apartments, it's about finished, so when it *does* finish, a portal can be placed to remove the run to Subject 6 and immediately begin fighting. | Needs Video |
+
+### Twilight Oasis
+
+| 2nd Sandblinder Skip | Showcase |
+| -------------------- | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
+
+### Uncategorized
+
+| Harpy Skip (JP) | Showcase |
+| --------------- | -------- |
+| This variant of the skip starts to the right of Old Tom's entrance, and several markers guide players on how to do it. Keep in mind that this isn't easy. | Needs Video |
+
+| Harpy Skip (Leap) | Showcase |
+| ----------------- | -------- |
+| This variant of the skip starts to the left of Old Tom's entrance. Stand on top of the marker, and leap past the above cube to land on the very edge of the platform, which leads up and right next to the checkpoint. | Needs Video |
 
 ### Underground Facility:
-- From the start, go right, staying against the wall 'till the first large hole (adjacent to where the second plate is). Get high up where the trail begins, and leap to the small section of the platform that sticks out. This allows a player to solely get the second plate (since it opens both gates) without needing to go to the first plate. [compatibility]()
 
-### Urban Battlegrounds:
-#### Burning Oil Boundary:
-- Depending on the group, it's useful to quickly kill the oils in order to charge Dulfy safely. To prevent additional damage through procing Oil dumps, their boundary is shown to know the minimum distance one can get to use 900r+ skills. [compatibility]()
-#### Maze Skip:
-- Currently not implemented. [compatibility]()
+| Button Skip | Showcase |
+| ----------- | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
+
+| Bucket Boundaries | Showcase |
+| ----------------- | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
+
+### Urban Battlegrounds
+
+| Burning Oil Boundary | Showcase |
+| -------------------- | -------- |
+| Depending on the group, it's useful to quickly kill the oils in order to charge Dulfy safely. To prevent additional damage through procing Oil dumps, their boundary is shown to know the minimum distance one can get to use 900r+ skills. | Needs Pic |
+
+| Maze Skip (Simple) | Showcase |
+| ------------------ | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
+
+| Maze Skip (Leap) | Showcase |
+| ---------------- | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
 
 ### Volcanic:
-#### Portal Speed Skip:
-- At the beginning, a player can put a portal down near the singularity's previous position, and run down to the next area. Ideally the party kills all necessary grawl by the time the portalling player gets to the next area, "skipping" the burning boulder run down for the other four party members. [compatibility]()
-#### Cliff Fall:
-- Once the Shaman gets to 25%, the party (or one person) goes to the far right of the shaman's throne, following the markers to safely fall down and run to the final arena; `/gg`ing after arriving to spawn near the activated checkpoint and get the nearby singularity. [compatibility]()
+
+| Boulder Skip | Showcase |
+| ------------ | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
+
+| Cliff Fall | Showcase |
+| ---------- | -------- |
+| <INSERT DESCRIPTION> | Needs Video |
