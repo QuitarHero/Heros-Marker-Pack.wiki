@@ -34,23 +34,51 @@
 
 ### Aetherblade:
 
-| Description | Showcase |
+| Electric Skip | Showcase |
 | ----------- | -------- |
 | Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up and runs into the hut, deactivate all panels, and `/gg`'s afterwards. <br/> Doing this activates the checkpoint further up, where upon retrying from checkpoint, puts everyone right in front of the laser room. This allows the entire group to run into laser room and deactivate all panels, successfully progressing the fractal. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/QualifiedRadiantGerenuk-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/qualifiedradiantgerenuk)|
 
-
 ### Cliffside:
-#### Speed Skip:
-- This initial skip is as such: the skipper stealths and places a portal close to the hammer. The skipper then runs up to the marked portal location and places the portal exit when the party finishes killing all the initial cultists.
-#### Wind Skip:
-- The wind skip is performed as such: the skipper places a portal and double teleports up the wind platforms, placing a portal at the top.
-#### Chest Speed Skip:
-- Similar to the Speed Skip, the skipper places a portal around the chest seal, and stealths. The skipper makes their way up to the arms area, and waits for the party to break the seal. When it's done, a portal is placed to instantly bring the party up.
-#### Boss Skip:
-- The only *real* skip in Cliffside, and it goes as such: when both arms seals are broken, the skipper stands on the marked spot (important!) and teleports up to the boss platform (make sure you see very little of the teleport AoE; less than half), placing a portal for the party to instantly fight the boss.
+
+| Speed Skip | Showcase |
+| ---------- | -------- |
+| The skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer to the steal. | Needs Video |
+
+| Wind Skip | Showcase |
+| --------- | -------- |
+| The skipper places a portal and either double teleports or slowly makes their way through the wind platforms, portalling at the top to bring the group through. | Needs Video |
+
+| Chest Speed Skip | Showcase |
+| ---------------- | -------- |
+| Similar to the Speed Skip, the skipper places a portal at the Chest Seal, stealths, and makes their way up to the arm seals while the group finishes breaking the Chest Seal, portalling them up when it's broken. | Needs Video |
+
+| Boss Skip | Showcase |
+| --------- | -------- |
+| Once both arm seals are broken, the skipper stands on the marked spot, teleporting up to the boss platform and portalling the group instantly to the boss, removing the need to go through the bomb section. | Needs Video |
+
+### Deepstone:
+
+| Maze Skip (Leap) | Showcase |
+| ---------------- | -------- |
+| When arriving at the Deepstone Maze, go left and wait for the first checkpoint to spawn. Then, precisely leap towards the wall, hitting a small invisible section where you can quickly use your SAK and activate the second checkpoint. The same is done for the fourth checkpoint, when afterwards you `/gg` and respawn on the opposite side of the wall, allowing you and the group to continue the fractal. | Needs Video |
 
 ### Mistlock Observatory:
-- There is an alternative way to do the fractal lobby jumping puzzle, which starts near the bank/tp area and requires low gravity.
+
+| Low-Gravity JP | Showcase |
+| -------------- | -------- |
+| Starting above the Alchemist, an alternate way to complete the fractal lobby jumping puzzle begins. Enjoy! | Needs Video |
+
+### Molten Boss:
+
+| Teleport Skip | Showcase |
+| ------------- | -------- |
+| Once you enter the fractal, throw a portal down, make your way to the bridge, target a dredge at the final platform, and teleport down to the dredge, placing the portal down so the group can clear the adds and proceed. | Needs Video |
+
+| Teamwork Skip | Showcase |
+| ------------- | -------- |
+| **Tele Skip (Pt 1):** One person throws a portal down at the beginning and ports the party to the second-to-last group. | Needs Video |
+| **Choya Skip (Pt 2):** This is the most intimidating part of three; the skipper must portal down and remain out of combat (in order to use choya skills), placing a portal down by the ramp. Jump up and follow the ramp's railing out of bounds to the marked wooden plank where you jump+dash with quickness or superspeed across the chasm, landing on the fence railing on the other side. Enter the adjacent hole, and make your way to the hole, where the skipper will carefully fall down to the appropriate section, jumping off (and holding left) to put themselves in a position where the skipper will be teleported quite far in the fractal. Run into the stairs and res from downstate, placing a portal at the edge of the kill zone where the first post-effigy group of dredge spawn. This skip must be done within 1 minute of placing the initial portal, and there is not much leeway for mistakes. | Needs Video |
+| **Gate Skip (Pt 3):** Once the adds die, the group makes their way forwards to the next section. A skipper will then use either the Choya tonic or their class-specific skills to jump onto a ledge high up on the wall, and then the gate, portalling the group on top of the gate to continue (and beat) the fractal. | Needs Video |
 
 ### Nightmare:
 #### Knight Spawns:
