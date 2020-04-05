@@ -80,22 +80,51 @@
 | **Choya Skip (Pt 2):** This is the most intimidating part of three; the skipper must portal down and remain out of combat (in order to use choya skills), placing a portal down by the ramp. Jump up and follow the ramp's railing out of bounds to the marked wooden plank where you jump+dash with quickness or superspeed across the chasm, landing on the fence railing on the other side. Enter the adjacent hole, and make your way to the hole, where the skipper will carefully fall down to the appropriate section, jumping off (and holding left) to put themselves in a position where the skipper will be teleported quite far in the fractal. Run into the stairs and res from downstate, placing a portal at the edge of the kill zone where the first post-effigy group of dredge spawn. This skip must be done within 1 minute of placing the initial portal, and there is not much leeway for mistakes. | Needs Video |
 | **Gate Skip (Pt 3):** Once the adds die, the group makes their way forwards to the next section. A skipper will then use either the Choya tonic or their class-specific skills to jump onto a ledge high up on the wall, and then the gate, portalling the group on top of the gate to continue (and beat) the fractal. | Needs Video |
 
+### Molten Furnace:
+
+| Dredge Spawns | Showcase |
+| ------------- | -------- |
+| On higher scales of the fractal, two Dredge spawn during the Weapons Testing section at various points, and being able to stack & bait fixate effectively is important to ensure a smooth run. | Needs Pic |
+
 ### Nightmare:
-#### Knight Spawns:
-- When CM is activated, Watchwork Knights spawn during the MAMA fight at 75%, 50%, and 25%. There are three markers in the arena (1/2/3) that show exactly where these knights spawn. [compatibility]()
-#### Ensolyss' Orbs
-- During the Ensolyss fight, at 66% and 33%, five capture points spawn that must be captured. Five orb markers are placed around the arena to show where each of these capture points are. [compatibility]()
-#### North:
-- In the last phase of the Ensolyss fight, at 15%, Ensolyss becomes permanently stunned, and auto-moves to the north-middle section of the arena. There is a marker simply showing where North is to position yourself accordingly. [compatibility]()
+
+| Knight Spawns | Showcase |
+| ------------- | -------- |
+| When CM is activated, Watchwork Knights spawn during the MAMA fight at 75%/50%/25% at various set locations. | Needs Pic |
+
+| Siax Directions | Showcase |
+| --------------- | -------- |
+| When CM is activated, 4 Echoes spawn during Siax's phases that must be killed to progress the fight, and these markers help orient players to their correct Echo. | Needs Pics |
+
+| Ensolyss' Orbs | Showcase |
+| -------------- | -------- |
+| For regular & CM, capture points spawn at 66%/33% of the Ensolyss fight that must be captured, ideally one person to a point, and these markers show where each of these capture points spawn. | Needs Pic |
+
+| Ensolyss' North | Showcase |
+| --------------- | -------- |
+| North is an important direction for Ensolyss, as that's where he goes at the 15% phase, so being able to aim your AoEs towards that direction during the 33% burn phase will help increase DPS / Boon uptime. | Needs Pic |
 
 ### Shattered Observatory:
-#### Viirastra's Skip:
-- It's possible to skip directly to Viirastra without having to fight the cube miniboss; during the ball minigame (post 75% cube fight), one player can put a portal down, and make their way to the top of the mountain. Here's where three markers lie; the first is to know you're in the right place; the second is where you want to jump to; the third is where the special action key needs to be aimed at. The second and third marker work in conjunction; when a player is around the position of the second marker, the reticle will turn green, allowing usage of the special action key. This will bring the player on top of Viirastra's platform, porting the rest of the party up as soon as they finish the ball minigame. [compatibility]()
-#### Arkk Directions:
-- During the Arkk fight, players will need to split up and bring orbs to different pillars. Now while different groups do orbs in different ways, knowing which direction a player faces is important to know they're in the right place, and as such there are four directional markers (n/s/e/w) in place. [compatibility]()
+
+| Artsariiv's Skip | Showcase |
+| ---------------- | -------- |
+| During the ball mini-game (after cube miniboss gets to 75% HP), the skipper places a portal down, climbs the mountain, and uses their SAK key at the marked spot to teleport straight to Artsariiv's platform, placing the portal after arriving to bring the group over and instantly begin the fight. | Needs Video |
+
+| Arkk Directions | Showcase |
+| --------------- | -------- |
+| During the Arkk fight, players need to split up and brings orbs to different pillars, and knowing what direction you're facing is important to ensure you get the right orb. | Needs Pics |
 
 ### Siren's Reef:
-- Not implemented as of yet. [compatibility]()
+
+| Ship Loot Spawns | Showcase |
+| ---------------- | -------- |
+| For the last section, two chests spawn north and south of the ship, and knowing exactly where they spawn helps minimize the time you're away from the ship (and know where to place a portal for the north chest) | Needs Pics |
+
+### Solid Ocean:
+
+| Path Skip | Showcase |
+| 
+
 
 ### Solid Ocean:
 - When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn. [compatibility]()
