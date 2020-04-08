@@ -46,11 +46,11 @@
 
 | Wind Skip | Showcase |
 | --------- | -------- |
-| The skipper places a portal and either double teleports or slowly makes their way through the wind platforms, portalling at the top to bring the group through. | Needs Video |
+| The skipper places a portal and either double teleports or slowly makes their way through the wind platforms, portalling at the top to bring the group through. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/TenseElegantGalago-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/tenseelegantgalago) |
 
 | Chest Speed Skip | Showcase |
 | ---------------- | -------- |
-| Similar to the Speed Skip, the skipper places a portal at the Chest Seal, stealths, and makes their way up to the arm seals while the group finishes breaking the Chest Seal, portalling them up when it's broken. | Needs Video |
+| Similar to the Speed Skip, the skipper places a portal at the Chest Seal, stealths, and makes their way up to the arm seals while the group finishes breaking the Chest Seal, portalling them up when it's broken. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/FrayedAlertChickadee-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/frayedalertchickadee) |
 
 | Boss Skip | Showcase |
 | --------- | -------- |
