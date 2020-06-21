@@ -5,167 +5,107 @@
 
 ## Spirit Vale
 
-| Chests | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pic or Video |
+❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
 
 ### Vale Guardian:
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A **Boundary** surrounds Vale Guardian to show how close you can get to the boss before you aggro him.
 
-| Speed Mushrooms | Showcase |
-| --------- | -------- |
-| INSERT DESCRIPTION | Needs Video |
+❔ **Speed Mushroom** support is awaiting an improved Blish `behavior="4"` that shows you how much time remains before the mushroom resets.
 
 ### Spirit Woods
 
-| Balcony Skip | Showcase |
-| ------------ | -------- |
-| INSERT DESCRIPTION | Needs Video |
+✔️ I've discovered a way to **skip** sections of **Spirit Woods** and make other sections of it faster. These markers will only show for Thief and Mesmer (since they're the only classes with portals).
 
-| Adrenal Mushrooms | Showcase |
-| ----------------- | -------- |
-| INSERT DESCRIPTION | Needs Video |
+❔ **Adrenal Mushroom** support is awaiting an improved Blish `behavior="4"` that shows you how much time remains before the mushroom resets.
 
-| Trigger Lines | Showcase |
-| ------------- | -------- |
-| INSERT DESCRIPTION | Needs Video |
+✔️ **Trigger Lines** (or trails) show you how far up you can go before you need to teleport past the capture point activation zone. These trails will only show for Thief and Mesmer (since they're the only classes with portals).
 
 ### Gorseval:
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A **Boundary** is displayed (only when you get close to it) to show how far up to the boss you can be before you begin the fight.
 
-| Spirit Spawns | Showcase |
-| ------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ The four **Spirit Spawns** are marked to support zerg/entangle strat, double split, and quad split.
 
 ### Sabetha:
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A **Boundary** is displayed on the bridge (only when you get close to it) to show how far up to the boss you can be before you begin the fight.
 
-| Directions | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ **Directional Markers** are at each cannon platform to help orient players as to which cannon they need to go to next.
 
-| Timer | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ **Timers** are only supported by Taco. The timer displays which cannon(eer) is next with a 30s countdown. This timer is forced.
 
 ## Salvation Pass:
 
-| Chests | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pics or Video |
+❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
 
 ### Slothasor:
 
-| Mushrooms | Showcase |
-| --------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ All four **Mushroom** spawns are marked.
 
-| Timer | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ **Timers** are only supported by Taco. The timer displays mushroom and slubling spawns. This timer is optional (meaning you need to run over a point to start it) and begins when you run over the first mushroom.
 
 ### Bandit Trio:
 
-| Event Markers | Showcase |
-| ------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ **Boss, Beehive, and Oil** stack spots are marked.
 
 ### Matthias:
 
-| Wells | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ A **boundary** surrounds Matthias (only when you get close to it) showing how close to the boss you can be before you begin the fight.
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ All four **Wells** are marked with Arrow/Circle/Heart/Square to help orient people to the next well.
 
-| Timer | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ **Timers** are only supported by Taco. This timer displays the first four Sacrifice timings and all Corruption (well) timings. This timer is optional (meaning you need to run over a point to start it) and begins when you run over the Bloodstone Shard on the ground (middle of room).
 
 ## Stronghold of the Faithful:
 
-| Chests | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
 
 ### Keep Construct:
 
-| Green Circles | Showcase |
-| ------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A boundary surrounds KC (only when you get close to it) to show how close to the boss you can be before you begin the fight.
 
-| Rifts | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ All three **Green Circles** are marked for you to accurately place real squad markers.
 
-| 1-orb Pull | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ All five **Rifts** are marked. While not useful for most groups, it's good to know they exist if you want to theorycraft ways to help make multi-orb pushing faster.
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ One of five **spots** available has been marked for a easy way to **1-orb** KC, or make multi-orb KC faster.
 
 ### Twisted Castle
 
-| 1st Button Skip | Showcase |
-| --------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A trail showcasing where you should be for the **1st Button Skip** is provided.
 
-| Buttons | Showcase |
-| ------- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ All five required **Buttons** have been marked so you may yell at your group when someone forgets a button and know which one it is.
 
-| Button Paths | Showcase |
-| ------------ | -------- |
-| INSERT DESCRIPTION | Needs Pics or Video |
+✔️ The **doors** have been **numbered** to show where in the typical TC cheese each button lies, as well as which button wasn't hit to activate the last two doors to do the final run and complete TC.
 
 ### Xera:
 
-| Tanking Markers | Showcase |
-| --------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ **Tanking Markers** are provided to show where the tank must go for phase 2. These tanking markers assume you can meet the DPS check to stay in middle in phase 1 (else you just go to marker #3).
 
 ## Bastion of the Penitent:
 
-| Chests | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
 
-| Samarog's Door | Showcase |
-| -------------- | -------- |
-| INSERT DESCRIPTION | Needs Video |
+✔️ Markers showing the Rubble Piles to open **Samarog's Door** are provided (if you don't have a thief available to easily open the door).
 
 ### Cairn:
 
-| Agony Markers | Showcase |
-| ------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ Simple markers are provided to show where **Agony** people go when they get it. The markers assume you do a Kiting strategy.
+
+❔ **Timers** are only supported by Taco. This timer shows approximately when Agony is applied to the furthest player away. This timer is optional, and begins when you run over the 'start timer' marker (a bit off stack).
 
 ### Samarog:
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A **Boundary** is displayed around the typical stack spot to show how close to the boss you can be before you begin the fight.
 
 ## Hall of Chains:
 
-| Chests | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
 
 ### Soulless Horror:
+
+
 
 | Directions | Showcase |
 | ---------- | -------- |
@@ -197,9 +137,7 @@
 
 ## Mythwright Gambit:
 
-| Chests | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
 
 ### Conjured Amalgamate:
 
