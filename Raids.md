@@ -105,35 +105,21 @@
 
 ### Soulless Horror:
 
-
-
-| Directions | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ **Directional Markers** are provided to help orient players as to where the walls come from.
 
 ### Statues:
 
-| Broken King | Showcase |
-| ----------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ Eight **Directional Markers** are provided to mark however you want to help call out greens people need to get for Broken King.
 
-| Eyes | Showcase |
-| ---- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ Three **Orb Spawn** Markers are provided, marking where the light orbs spawn for the throwers.
 
 ### Dhuum:
 
-| Reapers | Showcase |
-| ------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ **Greens** are categorized by which green you're doing (you'll have to manually select which one you're doing in the marker category), and are numbered 1/2/3/4/5/6/7 respectively. When pressing "F" near the marker, it will dissapear until you either reload the instance or reload markers. Improved support for greens will come in the future when Blish provides the necessary behaviors and timer functionality.
 
-| Death AoE | Showcase |
-| --------- | -------- |
-| INSERT DESCRIPTION | Needs Video |
+✔️ A **Death AoE** rotates where you collect orbs so you know how close to the center you can get before you die.
 
-| Timer | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+❔ **Timers** are only supported by Taco. This timer displays Green, Soul Split, and Dip timings. This timer is optional, and begins when you run over the fourth reaper that spawns (or g1's second green). A timer for groups that start on the left side is provided, and disabled by default; uncomment it in `locationaltimers.xml` for left side support; this timer starts on the sixth reaper that spawns (or g3's second green).
 
 ## Mythwright Gambit:
 
