@@ -1,7 +1,32 @@
 ## Contents
-> 1. Contents are
-> 2. Listed
-> 3. Here
+> 1. [Spirit Vale](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-vale)    
+> a. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
+> b. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
+> c. [Gorseval](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#gorseval)    
+> d. [Sabetha](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#sabetha)
+> 2. [Salvation Pass](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#salvation-pass)    
+> a. [Slothasor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#slothasor)    
+> b. [Bandit Trio](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bandit-trio)    
+> c. [Matthias](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#matthias)
+> 3. [Stronghold of the Faithful](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#stronghold-of-the-faithful)    
+> a. [Keep Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#keep-construct)    
+> b. [Twisted Castle](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twisted-castle)    
+> c. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
+> 4. [Bastion of the Penitent](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bastion-of-the-penitent)    
+> a. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)    
+> b. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)
+> 5. [Hall of Chains](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#hall-of-chains)    
+> a. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
+> b. [Statues](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues)    
+> c. [Dhuum](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#dhuum)
+> 6. [Mythwright Gambit](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#mythwright-gambit)    
+> a. [Conjured Amalgamate](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#conjured-amalgamate)    
+> b. [Twin Largos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twin-largos)    
+> c. [Qadim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim)
+> 7. [The Key of Ahdashim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#the-key-of-ahdashim)    
+> a. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
+> b. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
+> c. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
 
 ## Spirit Vale
 
