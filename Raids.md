@@ -127,59 +127,34 @@
 
 ### Conjured Amalgamate:
 
-| Swords & Shields | Showcase |
-| ---------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A **Boundary** is displayed on the platform showing how close you can get to the boss before the fight begins.
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ Markers for **Sword** and **Shield** sides of the platform are provided to help orient players for their respective collections.
 
 ### Twin Largos:
 
-| Directions | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ **Directional Markers** are provided that move down with Kenut's platform to help orient players as to which boss they need to go to once Kenut reaches 50%.
 
 ### Qadim:
 
-| Pyre Boons | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ **Directional Markers** are provided to help players orient themselves as to which Pyre they need to go to for phases 1/2.
 
-| Lamp Paths | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Video |
+✔️ Optimal **Lamp Paths** are displayed within the lamp to direct players through the lamp.
 
 ## The Key of Ahdashim:
 
 ### Cardinal Sabir:
 
-| Boundary | Showcase |
-| -------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ A **Boundary** is displayed to show how close you can get to the boss before you begin the fight.
 
 ### Cardinal Adina:
 
-| Directions | Showcase |
-| ---------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ **Directional Markers** are provided to help orient players as to which side of the platform they need to be on for all hand phases.
 
-| Pillar Locations | Showcase |
-| ---------------- | -------- |
-| INSERT DESCRIPTION | Needs Pic |
+✔️ **Pillar Markers** provide a way to place pillars in a static location (close to boss) that works for each phase.
 
 ### Qadim the Peerless
 
-| Pylons | Showcase |
-| ------ | -------- |
-| INSERT DESCRIPTION | Needs Pics |
+✔️ **Pylon Markers** show in which order the Pylons will be destroyed.
 
-| Fires | Showcase |
-| ----- | -------- |
-| INSERT DESCRIPTION | Needs Pics |
-
-
-
-
-
+✔️ The **Fire Markers** provide optimal fire placement spots that makes Anomalies easy to deal with for the entire fight, including sub-20%.
