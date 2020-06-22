@@ -25,9 +25,7 @@ This wiki is WIP, but its purpose is to provide an in-depth overview of everythi
 ❌ Picture and `.gif` showcases (where applicable)    
 
 ### **[Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)**
-❌ Basic Descriptions for everything within the pack.    
-❌ Full breakdown of all unimplemented features.    
-❌ Picture and `.gif` showcases (where applicable)    
+✔️ Descriptions for everything within the pack.     
 
 ### **[HP Grids](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids)**
 ❌ Basic Descriptions for everything within the pack.    
