@@ -1,7 +1,10 @@
-## Content:
-> 1. The Stuff
-> 2. goes
-> 3. here
+## Contents
+> 1. [Icebrood Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-construct)
+> 2. [Fallen Kodan](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fallen-kodan)
+> 3. [Fraenir of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fraenir-of-jormag)
+> 4. [Boneskinner](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#boneskinner)
+> 5. [Whisper of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#whisper-of-jormag)
+> 6. [Cold War](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#cold-war)
 
 ## Icebrood Construct:
 
