@@ -6,7 +6,7 @@ This wiki is WIP, but its purpose is to provide an in-depth overview of everythi
  
 ### **[Raids](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)**    
 ✔️ Basic Descriptions for everything within the pack.    
-❌ Full breakdown of all unimplemented features.    
+✔️ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
 ### **[Strikes](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)**    
