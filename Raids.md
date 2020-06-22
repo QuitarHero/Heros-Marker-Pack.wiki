@@ -1,4 +1,5 @@
 ## Contents
+> 0. [General](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#general)
 > 1. [Spirit Vale](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-vale)    
 > a. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
 > b. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
@@ -14,7 +15,9 @@
 > c. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
 > 4. [Bastion of the Penitent](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bastion-of-the-penitent)    
 > a. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)    
-> b. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)
+> b. [Mursaat Overseer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#mursaat-overseer)    
+> c. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
+> d. [Deimos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#deimos)    
 > 5. [Hall of Chains](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#hall-of-chains)    
 > a. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
 > b. [Statues](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues)    
@@ -165,6 +168,10 @@
 
 ❌ Markers for **Samarog CM's Spears** and the order that they spawn in.    
 *This needs support for markers with ranged circles around them, else they'd look terrible.*
+
+### Deimos:
+
+❌ An **Unnatural Signet Timer**. I currently have one implemented in Taco, but I don't like the implementation, so I haven't bothered to tackle it again until Blish support comes for Timers.
 
 ## Hall of Chains:
 
