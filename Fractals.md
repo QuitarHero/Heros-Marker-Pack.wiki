@@ -20,6 +20,32 @@
 ✔️ The **[Electric Skip](https://gfycat.com/qualifiedradiantgerenuk)** works as such: Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), runs into the hut, deactivates all panels, and `/gg`'s afterwards. Doing this activates the checkpoint further up, which puts everyone right in front of the laser room upon retrying. This allows the entire group to quickly run into the laser room and deactivate all panels, successfully progressing the fractal.    
 *This skip is only available on Elementalist, Mesmer, Necromancer, and Thief (they all have unconditional AoE teleports).*
 
+#### ✔️ Slaying:
+- Pre-last room:
+    - **Potion:** Scarlet Armies
+    - **Sigils:** Force, Impact
+- Last Room:
+    - **Potion:** Inquest
+    - **Sigils:** Force, Mad Scientist
+
+### Aquatic Ruins:
+
+#### ✔️ Slaying:
+- **Potion:** Scarlet Armies
+- **Sigils:** Force, Serpent
+
+### Captain Mai Trin:
+
+#### ✔️ Slaying:
+- **Potion:** Scarlet
+- **Sigils:** Force, Impact
+
+### Chaos Isles:
+
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Force, Impact
+
 ### Cliffside:
 
 ✔️ This initial **Speed Skip** works as such: At the start of the fractal, post-cutscene, the skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer.    
@@ -34,9 +60,15 @@
 ✔️ The **Boss Skip** works as such: Once both arm seals are broken, the skipper stands on the marked spot, teleporting up to the boss platform, portalling the group instantly to the boss, removing the need to go through the bomb section.    
 *My version of this skip supports Mesmer, Necromancer, and Thief. I will support variant #2 at a later date.*
 
+#### ✔️ Slaying:
+- **Potion:** Outlaw
+- **Sigils:** Force, Justice
+
 ### Deepstone:
 
-
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Force, Impact
 
 ### Mistlock Observatory:
 
@@ -58,9 +90,21 @@
 - **Part Three:** Once the adds die (you may need to range the last add that didn't spawn to death to remove the steam vent barriers), the skipper (may be the same or another) will then use either a Choya Tonic or their class-specific skills, follow the marked path, and make their way to a ledge high up on the wall. This ledge will lead to an easy jump on top of the gate, where the skipper can portal the group past the gate and can proceed to complete the fractal normally from that point onwards.    
 *This part of the skip can be done by anyone with the appropirate tonic / skills. Portals for Mesmer, Thief, and White Mantle Portal Devices are supported.*
 
+#### ✔️ Slaying:
+- **Potion:** Scarlet Armies
+- **Sigils:** Force, Impact
+
 ### Molten Furnace:
 
 ✔️ The **Dredge Spawns** for 100%/60%/0% are marked to appropirately stack and kill them ASAP.
+
+#### ✔️ Slaying:
+- Pre-Weapon Testing:
+    - **Potion:** Scarlet Armies
+    - **Sigils:** Force, Impact
+- Weapons Testing:
+    - **Potion:** Dredge
+    - **Sigils:** Force, Sorrow
 
 ### Nightmare:
 
@@ -72,6 +116,14 @@
 
 ✔️ **North** is marked because that's where he goes at 15%, which helps those with either lots of AoEs or who require proper positioning to position what they do accordingly.
 
+#### ✔️ Slaying:
+- MAMA:
+    - **Potion:** Scarlet Armies
+    - **Sigils:** Force, Impact
+- **Others:**
+    - **Potion:** Scarlet Armies
+    - **Sigils:** Force, Serpent
+
 ### Shattered Observatory:
 
 ✔️ **Artsariiv's Skip** works as such: During the ball mini-game (post-miniboss 75%), the skipper places a portal down, climbs the mountain, and uses their SAK at the marked spot to teleport straight to Artsariiv's platform, placing a portal after arriving to instantly start the fight.    
@@ -79,9 +131,27 @@
 
 ✔️ **Directional Markers** are provided to help orient players at Arkk as to which orb they're getting at 80%/50%/30%.
 
+#### ✔️ Slaying:
+- Pre-Arkk:
+    - **Potion:** N/A (default)
+    - **Sigils:** Force, Impact
+- Arkk:
+    - **Potion:** Scarlet Armies
+    - **Sigils:** Force, Impact
+
 ### Siren's Reef:
 
 ✔️ Two **Chest Spawn** north and south of the ship, and knowing where they spawn helps maximize portal effectiveness and minimize the time you're away from the group.
+
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Force, Impact
+
+### Snowblind:
+
+#### ✔️ Slaying:
+- **Potion:** Svanir
+- **Sigils:** Night, Wrath
 
 ### Solid Ocean:
 
@@ -90,6 +160,16 @@
 
 ✔️ All ten **Colossus Spawns** have been marked to assist in killing them ASAP.
 
+#### ✔️ Slaying:
+- **Potion:** Elemental
+- **Sigils:** Night, Elemental
+
+### Swampland:
+
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Night, Impact
+
 ### Thaumanova Reactor:
 
 ✔️ The **Maze Panels** are marked to show the order of activation.
@@ -97,10 +177,18 @@
 ✔️ A **Subject 6 Portal** marker is provided to quickly teleport the group from the Apartments to Subject 6.    
 *This supports Mesmer and White Mantle Portal Devices.*
 
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Force, Impact
+
 ### Twilight Oasis
 
 ✔️ The **2nd Sandblinder Skip** is marked to better guide individuals as to where to go and what to do.    
 *I've discovered a second way to do this skip that is potentially just as fast that I've yet to implement.*
+
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Force, Night
 
 ### Uncategorized
 
@@ -112,6 +200,14 @@
 - **Leap Variant:** This variant begins to the left of Old Tom's entrance; stand on the marker, and leap past the above cube to land on the very edge of the marked platform, which leads right to the next checkpoint.    
 *This skip supports Mirage, Dragonhunter, Reaper, Soulbeast, Engineer, and Warrior.*
 
+#### ✔️ Slaying:
+- Pre-Tom:
+    - **Potion:** N/A (default)
+    - **Sigils:** Force, Impact
+- Tom & Asura:
+    - **Potion:** Inquest
+    - **Sigils:** Force, Mad Scientist
+
 ### Underground Facility:
 
 ✔️ The **Button Skip** works as such: the skipper puts a portal down at the start, makes their way right and leaps to the ramp (for the second button). Once they're at the top, they target a dredge in the big cage, go to the second button, and teleport to that dredge, portalling the group directly inside.    
@@ -119,6 +215,14 @@
 *There are other ways to complete this initial section of Facility, but there aren't good ways to translate those skips into markers, so currently this is the best you'll get.*
 
 ✔️ **Bucket Boundaries** are provided to help aid groups in knowing when it's safe to dump a bucket on the boss.
+
+#### ✔️ Slaying:
+- Start + Dredge Boss:
+    - **Potion:** Dredge
+    - **Sigils:** Night, Sorrow
+- Ice Boss:
+    - **Potion:** Elemental
+    - **Sigils:** Night, Elemental
 
 ### Urban Battlegrounds
 
@@ -131,9 +235,21 @@
 - **Leap Variant:** This variant requires you to follow the majority of the simple variant, but instead of making the final jump onto a roof, you continue across the bridge and make more precise jumps that ultimately allows you to leap over the gate and bring the group directly inside the courtyard.    
 *This variant only supports Mirage, Reaper, Engineer, Guardian, Ranger, and Warrior.*
 
+#### ✔️ Slaying:
+- **Potion:** N/A (default)
+- **Sigils:** Force, Impact
+
 ### Volcanic:
 
 ✔️ This **Boulder** (speed) **Skip** works as such: At the beginning of the fractal, the skipper places a portal towards the edge of the cliff, and makes their way down to the next area, portalling the group down when the group kills enough grawl to progress the fractal.    
 *This skip supports Mesmer and White Mantle Portal Devices.*
 
 ✔️ The **Cliff Fall** works as such: Once the shaman phases at 25%, one person falls down the cliff at the far right, jumping on the lava until they reach the final boss platform, activating the final checkpoint where it's safe to `/gg` and fight the boss.
+
+#### ✔️ Slaying:
+- Start + Shaman:
+    - **Potion:** Grawl
+    - **Sigils:** Night, Grawl
+- Imbued Shaman:
+    - **Potion:** Elemental
+    - **Sigils:** Night, Elemental
