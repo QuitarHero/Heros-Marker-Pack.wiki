@@ -1,17 +1,45 @@
 ### Contents:
-> 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#aetherblade)  
-> 2. [Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliffside)  
-> 3. [Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#mistlock-observatory)  
-> 4. [Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#nightmare)  
-> 5. [Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#shattered-observatory)  
-> 6. [Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#sirens-reef)  
-> 7. [Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#solid-ocean)  
-> 8. [Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#thaumanova-reactor)  
-> 9. [Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#twilight-oasis)  
-> 10. [Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#uncategorized)  
-> 11. [Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#underground-facility)  
-> 12. [Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#urban-battlegrounds)  
-> 13. [Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#volcanic)  
+> 1. **[Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#aetherblade)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying)   
+> 2. **[Aquatic Ruins](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#aquatic-ruins)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-1)
+> 3. **[Captain Mai Trin](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#captain-mai-trin)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-2)
+> 4. **[Chaos Isles](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#chaos-isles)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-3)
+> 5. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliffside)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-4)
+> 6. **[Deepstone](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#deepstone)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-5)
+> 7. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#mistlock-observatory)**  
+> 8. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#molten-boss)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-6)
+> 9. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#molten-furnace)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-7)
+> 10. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#nightmare)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-8)
+> 11. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#shattered-observatory)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-9)
+> 12. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#sirens-reef)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-10)
+> 13. **[Snowblind](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#snowblind)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-11)
+> 14. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#solid-ocean)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-12)
+> 15. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#swampland)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-13)
+> 16. **[Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#thaumanova-reactor)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-14)
+> 17. **[Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#twilight-oasis)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-15)
+> 18. **[Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#uncategorized)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-16)
+> 19. **[Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#underground-facility)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-17)
+> 20. **[Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#urban-battlegrounds)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-18)
+> 21. **[Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#volcanic)**  
+> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-19)
 
 ## Fractals:
 
