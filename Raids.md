@@ -28,6 +28,20 @@
 > b. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
 > c. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
 
+## General:
+
+❌ Something I've been wanting to do is a **Boss Tracker** for your weekly kills, and how it'd work is as such: Boss pictures would be above each door with either a ✔️ or a ❌ on the picture showing whether you've killed it or not, with a potential feature of a border around the instance of the boss you have. If you've full cleared a wing, a ⭐ would show up above the wing with each boss's picture having a ✔️ .    
+*In short, Blish doesn't have anywhere near the amount of support that'd be needed to make something like this happen. It requires advanced behaviors (i.e. cross-marker compatibility) in conjunction with API attributes.*
+
+❌ I also want to do a **CM Tracker** for each applicable encounter, with a ⭐ (or something like it) on a different corner of a boss's picture (above explanation) so you can easily see what you've done.    
+*This needs the same requirements as the Boss Tracker before it can be done.*
+
+❌ **Wing Names** above each wing's door in the Aerodome is a little feature I'd like to have.    
+*What makes this feature not comfortable for me to add to the pack is the lack of title `fade` and `rotate` support.*
+
+❌ A **Chest Tracker** in the Aerodome so you can see what chests you've opened in W1-6.    
+*This requires cross-marker communication & compatibility; advanced behaviors*
+
 ## Spirit Vale
 
 ❔ Full **Chest** support is awaiting at *minimum* a Blish behavior that resets at weekly reset.
@@ -44,7 +58,8 @@
 
 ❔ **Adrenal Mushroom** support is awaiting an improved Blish `behavior="4"` that shows you how much time remains before the mushroom resets.
 
-✔️ **Trigger Lines** (or trails) show you how far up you can go before you need to teleport past the capture point activation zone. These trails will only show for Thief and Mesmer (since they're the only classes with portals).
+✔️ **Trigger Lines** (or trails) show you how far up you can go before you need to teleport past the capture point activation zone. These trails will only show for Thief and Mesmer (since they're the only classes with portals).    
+*There are more Trigger Lines I'd like to implement, but what exists tend to be what's relevant.*
 
 ### Gorseval:
 
@@ -69,6 +84,9 @@
 ✔️ All four **Mushroom** spawns are marked.
 
 ❔ **Timers** are only supported by Taco. The timer displays mushroom and slubling spawns. This timer is optional (meaning you need to run over a point to start it) and begins when you run over the first mushroom.
+
+❌ **Poison Mushroom** markers for each and every individual green mushroom in Slothasor's arena. The purpose of this is to clearly communicate what mushrooms an eater must eat. It would be flexible for *any* strategy any group can have.    
+*I just haven't put the time to re-implement them.*
 
 ### Bandit Trio:
 
@@ -98,7 +116,8 @@
 
 ### Twisted Castle
 
-✔️ A trail showcasing where you should be for the **1st Button Skip** is provided.
+✔️ A trail showcasing where you should be for the **1st Button Skip** is provided.    
+*I'd like to add profession & specialization support so a build can know exactly what's required to do this skip.*
 
 ✔️ All five required **Buttons** have been marked so you may yell at your group when someone forgets a button and know which one it is.
 
@@ -107,6 +126,9 @@
 ### Xera:
 
 ✔️ **Tanking Markers** are provided to show where the tank must go for phase 2. These tanking markers assume you can meet the DPS check to stay in middle in phase 1 (else you just go to marker #3).
+
+❌ A **Timer** for tanking xera effectively in phase 2?    
+*Unsure whether I want to implement this. It'd be an optional timer.*
 
 ## Bastion of the Penitent:
 
@@ -120,9 +142,29 @@
 
 ❔ **Timers** are only supported by Taco. This timer shows approximately when Agony is applied to the furthest player away. This timer is optional, and begins when you run over the 'start timer' marker (a bit off stack).
 
+❌ So something I've put some work into in my spare time are the **locations of cairn greens** for all four phases. Right now I have all of phase 1 noted down, but the format that I'm doing it in is poor.    
+*I'm waiting for a Blish behavior / feature that allows markers to have the equivalent of Taco's ranged circles around them.*
+
+### Mursaat Overseer:
+
+❌ A **Dispel Timer:** for regular and CM mode.     
+*Right now it's currently implemented in Taco, but I'm just not a fan of how you activate it, and I'm just waiting for Blish support to tackle this again.*
+
+❌ A **CM Timer:** for Blues.    
+*I'm not sold on whether this would actually be useful, so I haven't put in the time to re-implement it.*
+
 ### Samarog:
 
 ✔️ A **Boundary** is displayed around the typical stack spot to show how close to the boss you can be before you begin the fight.
+
+❌ A **Regular Timer** for Samarog.    
+*While I have it completely done and implemented for Taco, I don't have a good spot to put it, and I'd prefer to have Blish support before I tackle it again.*
+
+❌ A **CM Timer** for Samarog.    
+*While I have it completely done, I don't have a good spot to put it, and I'd prefer to have Blish support before I tackle it again.*
+
+❌ Markers for **Samarog CM's Spears** and the order that they spawn in.    
+*This needs support for markers with ranged circles around them, else they'd look terrible.*
 
 ## Hall of Chains:
 
@@ -140,7 +182,8 @@
 
 ### Dhuum:
 
-✔️ **Greens** are categorized by which green you're doing (you'll have to manually select which one you're doing in the marker category), and are numbered 1/2/3/4/5/6/7 respectively. When pressing "F" near the marker, it will dissapear until you either reload the instance or reload markers. Improved support for greens will come in the future when Blish provides the necessary behaviors and timer functionality.
+✔️ **Greens** are categorized by which green you're doing (you'll have to manually select which one you're doing in the marker category), and are numbered 1/2/3/4/5/6/7 respectively. When pressing "F" near the marker, it will dissapear until you either reload the instance or reload markers.    
+*Improved support for greens will come in the future when Blish provides the necessary behaviors and timer functionality.*
 
 ✔️ A **Death AoE** rotates where you collect orbs so you know how close to the center you can get before you die.
 
@@ -160,11 +203,15 @@
 
 ✔️ **Directional Markers** are provided that move down with Kenut's platform to help orient players as to which boss they need to go to once Kenut reaches 50%.
 
+❌ I've been playing around with a **Timer** for each platform/boss, but I need to do more research before I consider any implementation.
+
 ### Qadim:
 
 ✔️ **Directional Markers** are provided to help players orient themselves as to which Pyre they need to go to for phases 1/2.
 
 ✔️ Optimal **Lamp Paths** are displayed within the lamp to direct players through the lamp.
+
+❌ **Portal Locations** for roleplay phase.
 
 ## The Key of Ahdashim:
 
