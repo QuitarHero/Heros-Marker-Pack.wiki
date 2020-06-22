@@ -4,32 +4,32 @@ This wiki is WIP, but its purpose is to provide an in-depth overview of everythi
 
 ## **Wiki Status:**   
  
-### **Raids**    
+### **[Raids](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)**    
 ✔️ Basic Descriptions for everything within the pack.    
 ❌ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
-### **Strikes**    
+### **[Strikes](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)**    
 ✔️ Basic Descriptions for everything within the pack.    
 ❌ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
-### **Fractals**    
+### **[Fractals](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)**    
 ❌ Basic Descriptions for everything within the pack.    
 ❌ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
-### **SFTA**    
+### **[SFTA](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA)**    
 ❌ Basic Descriptions for everything within the pack.    
 ❌ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
-### **Slaying**
+### **[Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)**
 ❌ Basic Descriptions for everything within the pack.    
 ❌ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
-### **HP Grids**
+### **[HP Grids](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/HP-Grids)**
 ❌ Basic Descriptions for everything within the pack.    
 ❌ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
