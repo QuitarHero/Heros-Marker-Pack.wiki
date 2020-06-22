@@ -1,7 +1,30 @@
 ## Contents
-> one    
-> two    
-> three    
+> 1. [Elementalist](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#elementalist)    
+> a. [Tempest](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#tempest)    
+> b. [Weaver](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#weaver)
+> 2. [Engineer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#engineer)    
+> a. [Holosmith](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#holosmith)
+> 3. [Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#guardian)    
+> a. [Core](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#core)    
+> b. [Dragonhunter](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#dragonhunter)    
+> c. [Firebrand](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#firebrand)
+> 4. [Mesmer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#mesmer)    
+> a. [Chronomancer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#chronomancer)    
+> b. [Mirage](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#mirage)
+> 5. [Necromancer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#necromancer)    
+> a. [Reaper](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#reaper)    
+> b. [Scourge](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#scourge)
+> 6. [Ranger](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#ranger)    
+> a. [Soulbeast](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#soulbeast)
+> 7. [Revenant](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#revenant)    
+> a. [Renegade](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#renegade)
+> 8. [Thief](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#thief)    
+> a. [General](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#general)    
+> b. [Daredevil](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#daredevil)    
+> c. [Deadeye](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#deadeye)
+> 9. [Warrior](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#warrior)    
+> a. [Berserker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#berserker)    
+> b. [Spellbreaker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#spellbreaker)
 
 ## Elementalist:
 
