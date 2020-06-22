@@ -1,60 +1,38 @@
 ### Contents:
 > 1. [Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#aetherblade)  
 > 2. [Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliffside)  
-> 2.1. [Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#speed-skip)  
-> 2.2. [Wind Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#wind-skip)  
-> 2.3. [Chest Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#chest-speed-skip)  
-> 2.4. [Boss Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#boss-skip)  
 > 3. [Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#mistlock-observatory)  
 > 4. [Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#nightmare)  
-> 4.1. [Knight Spawns](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#knight-spawns)  
-> 4.2. [Ensolyss Orbs](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#ensolyss-orbs)  
-> 4.3. [North](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#north)  
 > 5. [Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#shattered-observatory)  
-> 5.1. [Viirastra Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#viirastras-skip)  
-> 5.2. [Arkk Directions](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#arkk-directions)  
 > 6. [Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#sirens-reef)  
 > 7. [Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#solid-ocean)  
 > 8. [Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#thaumanova-reactor)  
-> 8.1. [Maze](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#maze)  
-> 8.2. [Subject 6 Portal](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#subject-6-portal)  
 > 9. [Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#twilight-oasis)  
 > 10. [Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#uncategorized)  
-> 10.1. [JP Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#jp-skip)  
-> 10.2. [Leap Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#leap-skip)  
 > 11. [Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#underground-facility)  
 > 12. [Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#urban-battlegrounds)  
-> 12.1. [Burning Oil Boundary](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#burning-oil-boundary)  
-> 12.2. [Maze Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#maze-skip)  
 > 13. [Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#volcanic)  
-> 13.1. [Portal Speed Skip](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#portal-speed-skip)  
-> 13.2. [Cliff Fall](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliff-fall)
 
 ## Fractals:
 
 ### Aetherblade:
 
-| Electric Skip | Showcase |
-| ----------- | -------- |
-| Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up and runs into the hut, deactivate all panels, and `/gg`'s afterwards. <br/> Doing this activates the checkpoint further up, where upon retrying from checkpoint, puts everyone right in front of the laser room. This allows the entire group to run into laser room and deactivate all panels, successfully progressing the fractal. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/QualifiedRadiantGerenuk-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/qualifiedradiantgerenuk)|
+✔️ The **[Electric Skip](https://gfycat.com/qualifiedradiantgerenuk)** works as such: Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), runs into the hut, deactivates all panels, and `/gg`'s afterwards. Doing this activates the checkpoint further up, which puts everyone right in front of the laser room upon retrying. This allows the entire group to quickly run into the laser room and deactivate all panels, successfully progressing the fractal.    
+*This skip is only available on Elementalist, Mesmer, Necromancer, and Thief (they all have unconditional AoE teleports).*
 
 ### Cliffside:
 
-| Speed Skip | Showcase |
-| ---------- | -------- |
-| The skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer to the steal. | Needs Video |
+✔️ This initial **Speed Skip** works as such: At the start of the fractal, post-cutscene, the skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer.    
+*This skip supports Mesmer, Thief, and White Mantle Portal Devices for each respective class.*
 
-| Wind Skip | Showcase |
-| --------- | -------- |
-| The skipper places a portal and either double teleports or slowly makes their way through the wind platforms, portalling at the top to bring the group through. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/TenseElegantGalago-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/tenseelegantgalago) |
+✔️ The **[Wind Skip](https://gfycat.com/tenseelegantgalago)** works as such: Once the Leg Seal's broken, the skipper places a portal at the next wooden path and using whatever means at their disposal, makes their way to the top and places a portal, making life a lot easier for the group.    
+*This skip supports Elementalist, Mesmer, Necromancer, Thief, and White Mantle Portal Devices for each respective class.*
 
-| Chest Speed Skip | Showcase |
-| ---------------- | -------- |
-| Similar to the Speed Skip, the skipper places a portal at the Chest Seal, stealths, and makes their way up to the arm seals while the group finishes breaking the Chest Seal, portalling them up when it's broken. | <img align="right" style="float" width="2000" src="https://thumbs.gfycat.com/FrayedAlertChickadee-size_restricted.gif"> <br/> [Full `.gif` here](https://gfycat.com/frayedalertchickadee) |
+✔️ The **[Chest Speed Skip](https://gfycat.com/frayedalertchickadee)** works as such: Similar to the initial Speed Skip, the skipper places a portal at the Chest Seal, stealths, and makes their way up to the Arm Seals while the group finishes breaking the Chest Seal, portalling them up when it's broken.    
+*This skip supports Mesmer, Thief, and White Mantle Portal Devices for each respective class.*
 
-| Boss Skip | Showcase |
-| --------- | -------- |
-| Once both arm seals are broken, the skipper stands on the marked spot, teleporting up to the boss platform and portalling the group instantly to the boss, removing the need to go through the bomb section. | Needs Video |
+✔️ The **Boss Skip** works as such: Once both arm seals are broken, the skipper stands on the marked spot, teleporting up to the boss platform, portalling the group instantly to the boss, removing the need to go through the bomb section.    
+*My version of this skip supports Mesmer, Necromancer, and Thief. I will support variant #2 at a later date.*
 
 ### Deepstone:
 
