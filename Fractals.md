@@ -92,60 +92,48 @@
 
 ### Thaumanova Reactor:
 
-| Maze Panels | Showcase |
-| ----------- | -------- |
-| There are three panels in the Reactor Maze, and three markers displaying the order to activate them in. | Needs Pics |
+✔️ The **Maze Panels** are marked to show the order of activation.
 
-| Subject 6 Portal | Showcase |
-| ---------------- | -------- |
-| How I generally do this fractal is I have the party split up into two groups; one person for heat room, four for the maze. Now yes, it's not optimal, but neither are most players, so having four people at the maze ensures it's completion. After the heat room's done, hopefully the maze group is done and makes their way to the apartments. The heat room individual, however, makes their way to Subject 6, starts the 'cutscene,' and puts a portal down in the room. By the time the portalling individual arrives at apartments, it's about finished, so when it *does* finish, a portal can be placed to remove the run to Subject 6 and immediately begin fighting. | Needs Video |
+✔️ A **Subject 6 Portal** marker is provided to quickly teleport the group from the Apartments to Subject 6.    
+*This supports Mesmer and White Mantle Portal Devices.*
 
 ### Twilight Oasis
 
-| 2nd Sandblinder Skip | Showcase |
-| -------------------- | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+✔️ The **2nd Sandblinder Skip** is marked to better guide individuals as to where to go and what to do.    
+*I've discovered a second way to do this skip that is potentially just as fast that I've yet to implement.*
 
 ### Uncategorized
 
-| Harpy Skip (JP) | Showcase |
-| --------------- | -------- |
-| This variant of the skip starts to the right of Old Tom's entrance, and several markers guide players on how to do it. Keep in mind that this isn't easy. | Needs Video |
+✔️ The **Harpy Skip** works as such:
 
-| Harpy Skip (Leap) | Showcase |
-| ----------------- | -------- |
-| This variant of the skip starts to the left of Old Tom's entrance. Stand on top of the marker, and leap past the above cube to land on the very edge of the platform, which leads up and right next to the checkpoint. | Needs Video |
+- **Jumping Puzzle Variant:** This variant begins to the right of Old Tom's entrance, and several markers are provided to guide players on how to do it.    
+*This variant supports class-specific skips within this variant, though all classes are supported.*
+
+- **Leap Variant:** This variant begins to the left of Old Tom's entrance; stand on the marker, and leap past the above cube to land on the very edge of the marked platform, which leads right to the next checkpoint.    
+*This skip supports Mirage, Dragonhunter, Reaper, Soulbeast, Engineer, and Warrior.*
 
 ### Underground Facility:
 
-| Button Skip | Showcase |
-| ----------- | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+✔️ The **Button Skip** works as such: the skipper puts a portal down at the start, makes their way right and leaps to the ramp (for the second button). Once they're at the top, they target a dredge in the big cage, go to the second button, and teleport to that dredge, portalling the group directly inside.    
+*The full skip only supports Guardian and Thief. Partial completions (instant second button) can be completed by every class if they have the Feline Tonic (or very precise leaps).*    
+*There are other ways to complete this initial section of Facility, but there aren't good ways to translate those skips into markers, so currently this is the best you'll get.*
 
-| Bucket Boundaries | Showcase |
-| ----------------- | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+✔️ **Bucket Boundaries** are provided to help aid groups in knowing when it's safe to dump a bucket on the boss.
 
 ### Urban Battlegrounds
 
-| Burning Oil Boundary | Showcase |
-| -------------------- | -------- |
-| Depending on the group, it's useful to quickly kill the oils in order to charge Dulfy safely. To prevent additional damage through procing Oil dumps, their boundary is shown to know the minimum distance one can get to use 900r+ skills. | Needs Pic |
+✔️ A **Burning Oil Boundary** is provided to aid groups in killing the oils safely before they proceed to kill Dulfy.
 
-| Maze Skip (Simple) | Showcase |
-| ------------------ | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+✔️ The **Maze Skip** works as such:
 
-| Maze Skip (Leap) | Showcase |
-| ---------------- | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+- **Simple Variant:** This variant requires you to place a portal and follow the markers, completing a relatively short jumping puzzle that brings the party to the closest gate.
+
+- **Leap Variant:** This variant requires you to follow the majority of the simple variant, but instead of making the final jump onto a roof, you continue across the bridge and make more precise jumps that ultimately allows you to leap over the gate and bring the group directly inside the courtyard.    
+*This variant only supports Mirage, Reaper, Engineer, Guardian, Ranger, and Warrior.*
 
 ### Volcanic:
 
-| Boulder Skip | Showcase |
-| ------------ | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+✔️ This **Boulder** (speed) **Skip** works as such: At the beginning of the fractal, the skipper places a portal towards the edge of the cliff, and makes their way down to the next area, portalling the group down when the group kills enough grawl to progress the fractal.    
+*This skip supports Mesmer and White Mantle Portal Devices.*
 
-| Cliff Fall | Showcase |
-| ---------- | -------- |
-| <INSERT DESCRIPTION> | Needs Video |
+✔️ The **Cliff Fall** works as such: Once the shaman phases at 25%, one person falls down the cliff at the far right, jumping on the lava until they reach the final boss platform, activating the final checkpoint where it's safe to `/gg` and fight the boss.
