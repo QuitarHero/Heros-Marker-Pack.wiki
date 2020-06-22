@@ -36,76 +36,59 @@
 
 ### Deepstone:
 
-| Maze Skip (Leap) | Showcase |
-| ---------------- | -------- |
-| When arriving at the Deepstone Maze, go left and wait for the first checkpoint to spawn. Then, precisely leap towards the wall, hitting a small invisible section where you can quickly use your SAK and activate the second checkpoint. The same is done for the fourth checkpoint, when afterwards you `/gg` and respawn on the opposite side of the wall, allowing you and the group to continue the fractal. | Needs Video |
+
 
 ### Mistlock Observatory:
 
-| Low-Gravity JP | Showcase |
-| -------------- | -------- |
-| Starting above the Alchemist, an alternate way to complete the fractal lobby jumping puzzle begins. Enjoy! | Needs Video |
+✔️ An **alternate way** to do the **Jumping Puzzle** is to use Low Gravity, and it begins right above the Alchemist. Enjoy!
 
 ### Molten Boss:
 
-| Teleport Skip | Showcase |
-| ------------- | -------- |
-| Once you enter the fractal, throw a portal down, make your way to the bridge, target a dredge at the final platform, and teleport down to the dredge, placing the portal down so the group can clear the adds and proceed. | Needs Video |
+✔️ The **Teleport Skip** works as such: Once you enter the fractal, throw a portal down by the fence, make your way to the bridge, target a dredge at the final platform, and teleport down (from the marked spot) to the dredge, placing a portal so the group can clear the adds and proceed.
+*This skip supports Guardian and Thief with White Mantle Portal Devices.*
 
-| Teamwork Skip | Showcase |
-| ------------- | -------- |
-| **Tele Skip (Pt 1):** One person throws a portal down at the beginning and ports the party to the second-to-last group. | Needs Video |
-| **Choya Skip (Pt 2):** This is the most intimidating part of three; the skipper must portal down and remain out of combat (in order to use choya skills), placing a portal down by the ramp. Jump up and follow the ramp's railing out of bounds to the marked wooden plank where you jump+dash with quickness or superspeed across the chasm, landing on the fence railing on the other side. Enter the adjacent hole, and make your way to the hole, where the skipper will carefully fall down to the appropriate section, jumping off (and holding left) to put themselves in a position where the skipper will be teleported quite far in the fractal. Run into the stairs and res from downstate, placing a portal at the edge of the kill zone where the first post-effigy group of dredge spawn. This skip must be done within 1 minute of placing the initial portal, and there is not much leeway for mistakes. | Needs Video |
-| **Gate Skip (Pt 3):** Once the adds die, the group makes their way forwards to the next section. A skipper will then use either the Choya tonic or their class-specific skills to jump onto a ledge high up on the wall, and then the gate, portalling the group on top of the gate to continue (and beat) the fractal. | Needs Video |
+✔️ The **Teamwork Skip:** works as such:
+
+- **Part One:** One person throws a portal down at the beginning, teleports down (from the marked spot) to the second-to-last group, and ports the group down.    
+*This part of the skip supports Guardian, Revenant, and Thief with White Mantle Portal Devices.*
+
+- **Part Two:** The skipper must portal down and *remain out of combat* (in order to use choya skills), placing a portal down underneath the ramp. Follow the markers and the ramp's railing until they get to a marked wooden plank, where they'll jump+dash with quickness or superspeed across the chasm, landing on the fence railing on the other side. Entering the adjacent hole, the skipper'll make their way out of bounds to a hole where they'll carefully fall down to the appropriate section, jumping off (and holding left) to put themselves in a position where the skipper will be teleported quite far ahead in the fractal. Run into the stairs, rally from downstate, and place a portal towards the edge of the kill plane on the ramp (where the first post-effigy group of dredge spawn). This skip must be done within 1 minute of placing the initial portal, and there isn't much leeway for mistakes.    
+*This part of the skip can be done by anyone with the appropirate tonic and have a White Mantle Portal Device.*
+
+- **Part Three:** Once the adds die (you may need to range the last add that didn't spawn to death to remove the steam vent barriers), the skipper (may be the same or another) will then use either a Choya Tonic or their class-specific skills, follow the marked path, and make their way to a ledge high up on the wall. This ledge will lead to an easy jump on top of the gate, where the skipper can portal the group past the gate and can proceed to complete the fractal normally from that point onwards.    
+*This part of the skip can be done by anyone with the appropirate tonic / skills. Portals for Mesmer, Thief, and White Mantle Portal Devices are supported.*
 
 ### Molten Furnace:
 
-| Dredge Spawns | Showcase |
-| ------------- | -------- |
-| On higher scales of the fractal, two Dredge spawn during the Weapons Testing section at various points, and being able to stack & bait fixate effectively is important to ensure a smooth run. | Needs Pic |
+✔️ The **Dredge Spawns** for 100%/60%/0% are marked to appropirately stack and kill them ASAP.
 
 ### Nightmare:
 
-| Knight Spawns | Showcase |
-| ------------- | -------- |
-| When CM is activated, Watchwork Knights spawn during the MAMA fight at 75%/50%/25% at various set locations. | Needs Pic |
+✔️ The **Watchwork Knight Spawns** for 75%/50%/25% of MAMA are marked to appropirately stack and kill them ASAP.
 
-| Siax Directions | Showcase |
-| --------------- | -------- |
-| When CM is activated, 4 Echoes spawn during Siax's phases that must be killed to progress the fight, and these markers help orient players to their correct Echo. | Needs Pics |
+✔️ **Directional Markers** for Siax are provided to orient players as to which Echo they must kill at 66%/33%.
 
-| Ensolyss' Orbs | Showcase |
-| -------------- | -------- |
-| For regular & CM, capture points spawn at 66%/33% of the Ensolyss fight that must be captured, ideally one person to a point, and these markers show where each of these capture points spawn. | Needs Pic |
+✔️ **Ensolyss' Orbs** are marked to help orient players as to where orbs spawn at 66%/33% to cap as quickly (and with the least amount of confusion) as possible.
 
-| Ensolyss' North | Showcase |
-| --------------- | -------- |
-| North is an important direction for Ensolyss, as that's where he goes at the 15% phase, so being able to aim your AoEs towards that direction during the 33% burn phase will help increase DPS / Boon uptime. | Needs Pic |
+✔️ **North** is marked because that's where he goes at 15%, which helps those with either lots of AoEs or who require proper positioning to position what they do accordingly.
 
 ### Shattered Observatory:
 
-| Artsariiv's Skip | Showcase |
-| ---------------- | -------- |
-| During the ball mini-game (after cube miniboss gets to 75% HP), the skipper places a portal down, climbs the mountain, and uses their SAK key at the marked spot to teleport straight to Artsariiv's platform, placing the portal after arriving to bring the group over and instantly begin the fight. | Needs Video |
+✔️ **Artsariiv's Skip** works as such: During the ball mini-game (post-miniboss 75%), the skipper places a portal down, climbs the mountain, and uses their SAK at the marked spot to teleport straight to Artsariiv's platform, placing a portal after arriving to instantly start the fight.    
+*I am working on a variant that allows the group to precast at singularity in addition to skipping the miniboss.*
 
-| Arkk Directions | Showcase |
-| --------------- | -------- |
-| During the Arkk fight, players need to split up and brings orbs to different pillars, and knowing what direction you're facing is important to ensure you get the right orb. | Needs Pics |
+✔️ **Directional Markers** are provided to help orient players at Arkk as to which orb they're getting at 80%/50%/30%.
 
 ### Siren's Reef:
 
-| Ship Loot Spawns | Showcase |
-| ---------------- | -------- |
-| For the last section, two chests spawn north and south of the ship, and knowing exactly where they spawn helps minimize the time you're away from the ship (and know where to place a portal for the north chest) | Needs Pics |
+✔️ Two **Chest Spawn** north and south of the ship, and knowing where they spawn helps maximize portal effectiveness and minimize the time you're away from the group.
 
 ### Solid Ocean:
 
-| Path Skip | Showcase |
-| When fighting the Jade Maw, the Jade Colossus spawn in fixed positions. The ten markers present show exactly where the Jade Colossus spawn and the order in which they spawn. | Needs Video |
+✔️ The **Path Skip** works as such: using either a tonic or class-specific abilities, from the beginning of the fractal you can skip the entire run down to the boss and simply port the group to the boss instead.    
+*This skip supports non-tonic ways to complete the skip, and as such only supports Elementalist, Engineer, Guardian, Mirage, Base Ranger, Soulbeast, Daredevil, and Warrior.*
 
-| Colossus Spawns | Showcase |
-| --------------- | -------- |
-| <INSERT DESCRIPTION> | Needs Pic |
+✔️ All ten **Colossus Spawns** have been marked to assist in killing them ASAP.
 
 ### Thaumanova Reactor:
 
