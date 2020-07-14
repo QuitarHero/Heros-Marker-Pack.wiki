@@ -48,13 +48,42 @@
 ✔️ The **[Electric Skip](https://gfycat.com/qualifiedradiantgerenuk)** works as such: Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), runs into the hut, deactivates all panels, and `/gg`'s afterwards. Doing this activates the checkpoint further up, which puts everyone right in front of the laser room upon retrying. This allows the entire group to quickly run into the laser room and deactivate all panels, successfully progressing the fractal.    
 *This skip is only available on Elementalist, Mesmer, Necromancer, and Thief (they all have unconditional AoE teleports).*
 
-#### ✔️ Slaying:
-- Pre-last room:
-    - **Potion:** Scarlet Armies
-    - **Sigils:** Force, Impact
-- Last Room:
-    - **Potion:** Inquest
-    - **Sigils:** Force, Mad Scientist
+<details>
+<summary>Profession Support</summary>
+<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash">Lightning Flash</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Sword_of_Justice">Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Shadowstep">Shadowstep</a>
+</details>
+
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Pre-last room:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" alt="Impact" width="25" height="25">
+</a>
+<br><u><b>Last Room:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Inquest_Slaying">
+<img src="https://wiki.guildwars2.com/images/f/fb/Powerful_Potion_of_Inquest_Slaying.png" alt="Inquest" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Mad_Scientists">
+<img src="https://wiki.guildwars2.com/images/a/a1/Superior_Sigil_of_Mad_Scientists.png" alt="Mad Scientist" width="25" height="25">
+</a>
+</details>
 
 ### Aquatic Ruins:
 
