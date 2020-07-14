@@ -1,55 +1,34 @@
 ### Contents:
 > 1. **[Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#aetherblade)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying)   
 > 2. **[Aquatic Ruins](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#aquatic-ruins)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-1)
 > 3. **[Captain Mai Trin](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#captain-mai-trin)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-2)
 > 4. **[Chaos Isles](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#chaos-isles)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-3)
 > 5. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliffside)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-4)
 > 6. **[Deepstone](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#deepstone)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-5)
 > 7. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#mistlock-observatory)**  
 > 8. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#molten-boss)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-6)
 > 9. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#molten-furnace)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-7)
 > 10. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#nightmare)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-8)
 > 11. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#shattered-observatory)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-9)
 > 12. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#sirens-reef)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-10)
 > 13. **[Snowblind](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#snowblind)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-11)
 > 14. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#solid-ocean)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-12)
 > 15. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#swampland)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-13)
 > 16. **[Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#thaumanova-reactor)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-14)
 > 17. **[Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#twilight-oasis)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-15)
 > 18. **[Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#uncategorized)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-16)
 > 19. **[Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#underground-facility)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-17)
 > 20. **[Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#urban-battlegrounds)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-18)
 > 21. **[Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#volcanic)**  
-> a. [Slaying](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#%EF%B8%8F-slaying-19)
 
 ## Fractals:
 
 ### Aetherblade:
 
 ✔️ The **[Electric Skip](https://gfycat.com/qualifiedradiantgerenuk)** works as such: Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), runs into the hut, deactivates all panels, and `/gg`'s afterwards. Doing this activates the checkpoint further up, which puts everyone right in front of the laser room upon retrying. This allows the entire group to quickly run into the laser room and deactivate all panels, successfully progressing the fractal.    
-*This skip is only available on Elementalist, Mesmer, Necromancer, and Thief (they all have unconditional AoE teleports).*
 
 <details>
-<summary>Profession Support</summary>
+<summary><b>Profession Support</b></summary>
 <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash">Lightning Flash</a>
 <br>
 <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Sword_of_Justice">Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a>
@@ -87,35 +66,93 @@
 
 ### Aquatic Ruins:
 
-#### ✔️ Slaying:
-- **Potion:** Scarlet Armies
-- **Sigils:** Force, Serpent
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Serpent_Slaying">
+<img src="https://wiki.guildwars2.com/images/7/7b/Superior_Sigil_of_Serpent_Slaying.png" alt="Serpent" width="25" height="25">
+</a>
+</details>
 
 ### Captain Mai Trin:
 
-#### ✔️ Slaying:
-- **Potion:** Scarlet
-- **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Chaos Isles:
 
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Cliffside:
 
-✔️ This initial **Speed Skip** works as such: At the start of the fractal, post-cutscene, the skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer.    
-*This skip supports Mesmer, Thief, and White Mantle Portal Devices for each respective class.*
+✔️ This initial **Speed Skip** works as such: At the start of the fractal, post-cutscene, the skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer.
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Portal_Entre">Portal</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
+Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.
+</details>
 
 ✔️ The **[Wind Skip](https://gfycat.com/tenseelegantgalago)** works as such: Once the Leg Seal's broken, the skipper places a portal at the next wooden path and using whatever means at their disposal, makes their way to the top and places a portal, making life a lot easier for the group.    
-*This skip supports Elementalist, Mesmer, Necromancer, Thief, and White Mantle Portal Devices for each respective class.*
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash">Lightning Flash</a>. Ele only has one port, so decide which section is easiest for you to navigate.<br>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Sword_of_Justice">Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a>. Guardian only has one port, so decide which section is easiest for you to navigate.<br>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Mimic">Mimic</a> + <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>.<br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>. Necro only has one port, so decide which section is easiest for you to navigate.<br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a>.<br>
+All applicable professions have the <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a> shown, with Mesmer and Thief having their profession-specific portals shown.
+</details>
 
 ✔️ The **[Chest Speed Skip](https://gfycat.com/frayedalertchickadee)** works as such: Similar to the initial Speed Skip, the skipper places a portal at the Chest Seal, stealths, and makes their way up to the Arm Seals while the group finishes breaking the Chest Seal, portalling them up when it's broken.    
-*This skip supports Mesmer, Thief, and White Mantle Portal Devices for each respective class.*
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Portal_Entre">Portal</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
+Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.
+</details>
 
 ✔️ The **Boss Skip** works as such: Once both arm seals are broken, the skipper stands on the marked spot, teleporting up to the boss platform, portalling the group instantly to the boss, removing the need to go through the bomb section.    
-*My version of this skip supports Mesmer, Necromancer, and Thief. I will support variant #2 at a later date.*
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a>. Target one of the cultists at the boss, go to the Mistlock Singularity, port up and drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.<br>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>. Stand on the marked spot, blink up to the boss's platform (there's a spot where your blink AoE is more than halfway gone; find it and teleport), and drop your <a href="https://wiki.guildwars2.com/wiki/Portal_Entre">Portal</a>.<br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>. Stand on the marked spot, spawn your flesh wurm by the boss (there's a spot where your wurm AoE is more than halfway gone; find it and summon), kill it and teleport, then drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.<br>
+<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal">Phase Traversal</a>. Target one of the cultists at the boss, go to the Mistlock Singularity, port up and drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.<br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>. Target one of the cultists at the boss, go to the Mistlock Singularity, port up and drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.
+</details>
 
 #### ✔️ Slaying:
 - **Potion:** Outlaw
