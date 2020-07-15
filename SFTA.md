@@ -1,139 +1,102 @@
 ## Contents
-> 1. [Elementalist](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#elementalist)    
-> a. [Tempest](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#tempest)    
-> b. [Weaver](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#weaver)
-> 2. [Engineer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#engineer)    
-> a. [Holosmith](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#holosmith)
-> 3. [Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#guardian)    
-> a. [Core](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#core)    
-> b. [Dragonhunter](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#dragonhunter)    
-> c. [Firebrand](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#firebrand)
-> 4. [Mesmer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#mesmer)    
-> a. [Chronomancer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#chronomancer)    
-> b. [Mirage](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#mirage)
-> 5. [Necromancer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#necromancer)    
-> a. [Reaper](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#reaper)    
-> b. [Scourge](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#scourge)
-> 6. [Ranger](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#ranger)    
-> a. [Soulbeast](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#soulbeast)
-> 7. [Revenant](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#revenant)    
-> a. [Renegade](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#renegade)
-> 8. [Thief](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#thief)    
-> a. [General](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#general)    
-> b. [Daredevil](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#daredevil)    
-> c. [Deadeye](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#deadeye)
-> 9. [Warrior](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#warrior)    
-> a. [Berserker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#berserker)    
-> b. [Spellbreaker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#spellbreaker)
+> 1. [**Elementalist**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#elementalist)    
+> 2. [**Engineer**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#engineer)    
+> 3. [**Guardian**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#guardian)    
+> 4. [**Mesmer**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#mesmer)    
+> 5. [**Necromancer**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#necromancer)    
+> 6. [**Ranger**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#ranger)    
+> 7. [**Revenant**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#revenant)    
+> 8. [**Thief**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#thief)    
+> 9. [**Warrior**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#warrior)    
+
+## General:
+
+**Benchmarks may be out of date due to the 07/07/2020 Balance Patch!**    
+*The marker pack will update when SC updates their site with all applicable benchmark numbers.*
+
+<details>
+<summary><b>Future Builds</b></summary>
+<img src="https://wiki.guildwars2.com/images/2/2f/Weaver_tango_icon_48px.png" width="15" height="15"> Power BTTH Weaver
+<br>
+<img src="https://wiki.guildwars2.com/images/a/ae/Holosmith_tango_icon_200px.png" width="15" height="15"> Power Sword Holosmith
+<br>
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Power Radiance Sword Dragonhunter
+<br>
+<img src="https://wiki.guildwars2.com/images/7/73/Firebrand_tango_icon_200px.png" width=15" height="15"> Condi Quickbrand
+<br>
+<img src="https://wiki.guildwars2.com/images/7/73/Firebrand_tango_icon_200px.png" width="15" height="15"> Power Quickbrand
+<br>
+<img src="https://wiki.guildwars2.com/images/f/f2/Chronomancer_tango_icon_48px.png" width="15" height="15"> Power DPS Greatsword Chronomancer
+<br>
+<img src="https://wiki.guildwars2.com/images/f/f2/Chronomancer_tango_icon_48px.png" width="15" height="15"> Power Boon Chronomancer
+<br>
+<img src="https://wiki.guildwars2.com/images/f/f2/Chronomancer_tango_icon_48px.png" width="15" height="15"> Condi Boon Chronomancer
+<br>
+<img src="https://wiki.guildwars2.com/images/4/4f/Soulbeast_tango_icon_48px.png" width="15" height="15"> Condi (SB & SB) Soulbeast
+<br>
+<img src="https://wiki.guildwars2.com/images/4/4f/Soulbeast_tango_icon_48px.png" width="15" height="15"> Hybrid Soulbeast
+<br>
+<img src="https://wiki.guildwars2.com/images/b/bc/Renegade_tango_icon_200px.png" width="15" height="15"> Power Alacgade
+<br>
+<img src="https://wiki.guildwars2.com/images/b/bc/Renegade_tango_icon_200px.png" width="15" height="15"> Power Renegade
+<br>
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Boon Daredevil
+<br>
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Condi Daredevil
+<br>
+<img src="https://wiki.guildwars2.com/images/8/81/Deadeye_tango_icon_48px.png" width="15" height="15"> Condi (p/d) Deadeye
+</details>
 
 ## Elementalist:
 
-### Tempest:
-
-✔️ Power Tempest    
-✔️ Condi Tempest    
-
-### Weaver:
-
-✔️ Power FA Weaver    
-❌ Power BTTH Weaver    
-✔️ Condi Weaver    
+<img src="https://wiki.guildwars2.com/images/4/40/Tempest_tango_icon_48px.png" width="15" height="15"> Power Tempest    
+<img src="https://wiki.guildwars2.com/images/4/40/Tempest_tango_icon_48px.png" width="15" height="15"> Condi Tempest    
+<img src="https://wiki.guildwars2.com/images/2/2f/Weaver_tango_icon_48px.png" width="15" height="15"> Power FA Weaver    
+<img src="https://wiki.guildwars2.com/images/2/2f/Weaver_tango_icon_48px.png" width="15" height="15"> Condi Weaver
 
 ## Engineer:
 
-### Holosmith:
-
-✔️ Power Rifle Holosmith    
-❌ Power Sword Holosmith    
-✔️ Condi Holosmith    
+<img src="https://wiki.guildwars2.com/images/a/ae/Holosmith_tango_icon_200px.png" width="15" height="15"> Power Rifle Holosmith    
+<img src="https://wiki.guildwars2.com/images/a/ae/Holosmith_tango_icon_200px.png" width="15" height="15"> Condi Holosmith    
 
 ## Guardian:
 
-### Core:
-
-✔️ Base Guardian    
-
-### Dragonhunter:
-
-✔️ Power Radiance Scepter Dragonhunter    
-❌ Power Radiance Sword Dragonhunter    
-✔️ Power Virtues Dragonhunter    
-
-### Firebrand:
-
-✔️ Condi DPS Firebrand    
-❌ Condi Quickbrand    
-❌ Power Quickbrand    
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Base Guardian    
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Power Radiance Scepter Dragonhunter    
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Power Virtues Dragonhunter    
+<img src="https://wiki.guildwars2.com/images/7/73/Firebrand_tango_icon_200px.png" width="15" height="15"> Condi DPS Firebrand    
 
 ## Mesmer:
 
-### Chronomancer:
-
-✔️ Power DPS Focus Chronomancer    
-❌ Power DPS Greatsword Chronomancer    
-❌ Power Boon Chronomancer    
-✔️ Condi DPS Chronomancer    
-❌ Condi Boon Chronomancer    
-
-### Mirage:
-
-✔️ Condi Mirage    
+<img src="https://wiki.guildwars2.com/images/f/f2/Chronomancer_tango_icon_48px.png" width="15" height="15"> Power DPS Focus Chronomancer    
+<img src="https://wiki.guildwars2.com/images/f/f2/Chronomancer_tango_icon_48px.png" width="15" height="15"> Condi DPS Chronomancer    
+<img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png" width="15" height="15"> Condi Mirage    
 
 ## Necromancer:
 
-### Reaper:
-
-✔️ Power Reaper    
-
-### Scourge:
-
-✔️ Condi Scourge
+<img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png" width="15" height="15"> Power Reaper    
+<img src="https://wiki.guildwars2.com/images/4/49/Scourge_tango_icon_48px.png" width="15" height="15"> Condi Scourge
 
 ## Ranger:
 
-### Soulbeast:
-
-✔️ Power Soulbeast    
-✔️ Condi (d/t & a/d) Soulbeast    
-❌ Condi (SB & SB) Soulbeast    
-❌ Hybrid Soulbeast
-
+<img src="https://wiki.guildwars2.com/images/4/4f/Soulbeast_tango_icon_48px.png" width="15" height="15"> Power Soulbeast    
+<img src="https://wiki.guildwars2.com/images/4/4f/Soulbeast_tango_icon_48px.png" width="15" height="15"> Condi (d/t & a/d) Soulbeast    
 
 ## Revenant:
 
-### Renegade:
-
-✔️ Condi Invocation Renegade   
-✔️ Condi Devastation Renegade    
-❌ Power Alacgade    
-❌ Power Renegade
+<img src="https://wiki.guildwars2.com/images/b/bc/Renegade_tango_icon_200px.png" width="15" height="15"> Condi Invocation Renegade   
+<img src="https://wiki.guildwars2.com/images/b/bc/Renegade_tango_icon_200px.png" width="15" height="15"> Condi Devastation Renegade    
 
 ## Thief:
 
-### General:
-
-✔️ Thief Golem Markers    
-
-### Daredevil:
-
-✔️ Power Daredevil    
-❌ Boon Daredevil    
-❌ Condi Daredevil    
-
-### Deadeye:
-
-✔️ Power Rifle Deadeye    
-❌ Condi (p/d) Deadeye    
+• Thief Golem Markers    
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Power Daredevil    
+<img src="https://wiki.guildwars2.com/images/8/81/Deadeye_tango_icon_48px.png" width="15" height="15"> Power Rifle Deadeye    
 
 ## Warrior:
 
-### Berserker:
-
-✔️ Power Banner Berserker    
-✔️ Power DPS Berserker    
-✔️ Power Tactics Berserker    
-✔️ Condi Berserker    
-
-### Spellbreaker:
-
-✔️ Power Spellbreaker    
+<img src="https://wiki.guildwars2.com/images/7/70/Berserker_tango_icon_48px.png" width="15" height="15"> Power Banner Berserker    
+<img src="https://wiki.guildwars2.com/images/7/70/Berserker_tango_icon_48px.png" width="15" height="15"> Power DPS Berserker    
+<img src="https://wiki.guildwars2.com/images/7/70/Berserker_tango_icon_48px.png" width="15" height="15"> Power Tactics Berserker    
+<img src="https://wiki.guildwars2.com/images/7/70/Berserker_tango_icon_48px.png" width="15" height="15"> Condi Berserker    
+<img src="https://wiki.guildwars2.com/images/7/78/Spellbreaker_tango_icon_200px.png" width="15" height="15"> Power Spellbreaker    
