@@ -44,23 +44,23 @@
 <summary><b>Slaying</b></summary>
 <u><b>Pre-last room:</b></u><br>
 <a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
-<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" alt="Slaying Scarlet's Armies" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
-<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" alt="Impact" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
 </a>
 <br><u><b>Last Room:</b></u><br>
 <a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Inquest_Slaying">
-<img src="https://wiki.guildwars2.com/images/f/fb/Powerful_Potion_of_Inquest_Slaying.png" alt="Inquest" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/f/fb/Powerful_Potion_of_Inquest_Slaying.png" title="Powerful Potion of Inquest Slaying" alt="Inquest" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" title="Superior Sigil of Force" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Mad_Scientists">
-<img src="https://wiki.guildwars2.com/images/a/a1/Superior_Sigil_of_Mad_Scientists.png" alt="Mad Scientist" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/a/a1/Superior_Sigil_of_Mad_Scientists.png" title="Superior Sigil of Mad Scientists" alt="Mad Scientist" width="25" height="25">
 </a>
 </details>
 
@@ -70,13 +70,13 @@
 <summary><b>Slaying</b></summary>
 <u><b>Entire Fractal:</b></u><br>
 <a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
-<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" alt="Slaying Scarlet's Armies" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Serpent_Slaying">
-<img src="https://wiki.guildwars2.com/images/7/7b/Superior_Sigil_of_Serpent_Slaying.png" alt="Serpent" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/7/7b/Superior_Sigil_of_Serpent_Slaying.png" title="Superior Sigil of Serpent Slaying" alt="Serpent" width="25" height="25">
 </a>
 </details>
 
@@ -86,13 +86,13 @@
 <summary><b>Slaying</b></summary>
 <u><b>Entire Fractal:</b></u><br>
 <a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
-<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" alt="Slaying Scarlet's Armies" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
-<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" alt="Impact" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
 </a>
 </details>
 
@@ -102,13 +102,13 @@
 <summary><b>Slaying</b></summary>
 <u><b>Entire Fractal:</b></u><br>
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
-<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" alt="N/A" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" alt="Force" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
 </a> 
 <a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
-<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" alt="Impact" width="25" height="25">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
 </a>
 </details>
 
@@ -143,26 +143,48 @@ All applicable professions have the <a href="https://wiki.guildwars2.com/wiki/Wh
 Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.
 </details>
 
-✔️ The **Boss Skip** works as such: Once both arm seals are broken, the skipper stands on the marked spot, teleporting up to the boss platform, portalling the group instantly to the boss, removing the need to go through the bomb section.    
+✔️ The **Boss Skip** has two variants: 
+- Variant one is standing on the marked, wooden spot and aim your teleport AoE to a spot on the boss platform (generally, when your AoE is more than halfway gone, you can safely port), portalling the group up once you're there.
+- Variant two is targeting any of the five enemies on the boss platform, going to the Mistlock Singularity and teleporting up, portalling your group when you arrive.  
 
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a>. Target one of the cultists at the boss, go to the Mistlock Singularity, port up and drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.<br>
-<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>. Stand on the marked spot, blink up to the boss's platform (there's a spot where your blink AoE is more than halfway gone; find it and teleport), and drop your <a href="https://wiki.guildwars2.com/wiki/Portal_Entre">Portal</a>.<br>
-<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>. Stand on the marked spot, spawn your flesh wurm by the boss (there's a spot where your wurm AoE is more than halfway gone; find it and summon), kill it and teleport, then drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.<br>
-<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal">Phase Traversal</a>. Target one of the cultists at the boss, go to the Mistlock Singularity, port up and drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.<br>
-<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>. Target one of the cultists at the boss, go to the Mistlock Singularity, port up and drop your <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a>. Variant two.<br>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>. Variant one.<br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>. Variant one.<br>
+<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal">Phase Traversal</a>. Variant two.<br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>. Variant two.
 </details>
 
-#### ✔️ Slaying:
-- **Potion:** Outlaw
-- **Sigils:** Force, Justice
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Outlaw_Slaying">
+<img src="https://wiki.guildwars2.com/images/e/ec/Powerful_Potion_of_Outlaw_Slaying.png" title="Powerful Potion of Outlaw Slaying" alt="Outlaw" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Justice">
+<img src="https://wiki.guildwars2.com/images/2/24/Superior_Sigil_of_Justice.png" title="Superior Sigil of Justice" alt="Justice" width="25" height="25">
+</a>
+</details>
 
 ### Deepstone:
 
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Mistlock Observatory:
 
@@ -171,34 +193,80 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 ### Molten Boss:
 
 ✔️ The **Teleport Skip** works as such: Once you enter the fractal, throw a portal down by the fence, make your way to the bridge, target a dredge at the final platform, and teleport down (from the marked spot) to the dredge, placing a portal so the group can clear the adds and proceed.
-*This skip supports Guardian and Thief with White Mantle Portal Devices.*
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+</details>
 
 ✔️ The **Teamwork Skip:** works as such:
 
 - **Part One:** One person throws a portal down at the beginning, teleports down (from the marked spot) to the second-to-last group, and ports the group down.    
-*This part of the skip supports Guardian, Revenant, and Thief with White Mantle Portal Devices.*
+
+    <details>
+    <summary><b>Profession Support</b></summary>
+    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+    <img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal">Phase Traversal</a><br>
+    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+</details>
 
 - **Part Two:** The skipper must portal down and *remain out of combat* (in order to use choya skills), placing a portal down underneath the ramp. Follow the markers and the ramp's railing until they get to a marked wooden plank, where they'll jump+dash with quickness or superspeed across the chasm, landing on the fence railing on the other side. Entering the adjacent hole, the skipper'll make their way out of bounds to a hole where they'll carefully fall down to the appropriate section, jumping off (and holding left) to put themselves in a position where the skipper will be teleported quite far ahead in the fractal. Run into the stairs, rally from downstate, and place a portal towards the edge of the kill plane on the ramp (where the first post-effigy group of dredge spawn). This skip must be done within 1 minute of placing the initial portal, and there isn't much leeway for mistakes.    
-*This part of the skip can be done by anyone with the appropirate tonic and have a White Mantle Portal Device.*
+
+    <details>
+    <summary><b>Profession Support</b></summary>
+    This part of the skip can be done by anyone with a <a href="https://wiki.guildwars2.com/wiki/Endless_Choya_Pinata_Tonic">Choya Tonic</a> and a <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Device</a>.
+</details>
 
 - **Part Three:** Once the adds die (you may need to range the last add that didn't spawn to death to remove the steam vent barriers), the skipper (may be the same or another) will then use either a Choya Tonic or their class-specific skills, follow the marked path, and make their way to a ledge high up on the wall. This ledge will lead to an easy jump on top of the gate, where the skipper can portal the group past the gate and can proceed to complete the fractal normally from that point onwards.    
 *This part of the skip can be done by anyone with the appropirate tonic / skills. Portals for Mesmer, Thief, and White Mantle Portal Devices are supported.*
 
-#### ✔️ Slaying:
-- **Potion:** Scarlet Armies
-- **Sigils:** Force, Impact
+    <details>
+    <summary><b>Profession Support</b></summary>
+    This part of the skip can be done by anyone with the appropirate tonic / skills. Portals for Mesmer and Thief are supported, in addition to <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Devices</a> for all other professions.
+</details>
+
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Molten Furnace:
 
 ✔️ The **Dredge Spawns** for 100%/60%/0% are marked to appropirately stack and kill them ASAP.
 
-#### ✔️ Slaying:
-- Pre-Weapon Testing:
-    - **Potion:** Scarlet Armies
-    - **Sigils:** Force, Impact
-- Weapons Testing:
-    - **Potion:** Dredge
-    - **Sigils:** Force, Sorrow
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Pre-Weapons Testing:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a><br>
+<u><b>Weapons Testing:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Dredge_Slaying">
+<img src="https://wiki.guildwars2.com/images/9/9a/Powerful_Potion_of_Dredge_Slaying.png" title="Powerful Potion of Dredge Slaying" alt="Dredge" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Sorrow">
+<img src="https://wiki.guildwars2.com/images/5/55/Superior_Sigil_of_Sorrow.png" title="Superior Sigil of Sorrow" alt="Sorrow" width="25" height="25">
+</a>
+</details>
 
 ### Nightmare:
 
@@ -210,13 +278,29 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 
 ✔️ **North** is marked because that's where he goes at 15%, which helps those with either lots of AoEs or who require proper positioning to position what they do accordingly.
 
-#### ✔️ Slaying:
-- MAMA:
-    - **Potion:** Scarlet Armies
-    - **Sigils:** Force, Impact
-- **Others:**
-    - **Potion:** Scarlet Armies
-    - **Sigils:** Force, Serpent
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>MAMA:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a><br>
+<u><b>Others:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Serpent_Slaying">
+<img src="https://wiki.guildwars2.com/images/7/7b/Superior_Sigil_of_Serpent_Slaying.png" title="Superior Sigil of Serpent Slaying" alt="Serpent" width="25" height="25">
+</a>
+</details>
 
 ### Shattered Observatory:
 
@@ -225,38 +309,92 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 
 ✔️ **Directional Markers** are provided to help orient players at Arkk as to which orb they're getting at 80%/50%/30%.
 
-#### ✔️ Slaying:
-- Pre-Arkk:
-    - **Potion:** N/A (default)
-    - **Sigils:** Force, Impact
-- Arkk:
-    - **Potion:** Scarlet Armies
-    - **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Pre-Arkk:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a><br>
+<u><b>Arkk:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Siren's Reef:
 
 ✔️ Two **Chest Spawn** north and south of the ship, and knowing where they spawn helps maximize portal effectiveness and minimize the time you're away from the group.
 
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Snowblind:
 
-#### ✔️ Slaying:
-- **Potion:** Svanir
-- **Sigils:** Night, Wrath
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Sons_of_Svanir_Slaying">
+<img src="https://wiki.guildwars2.com/images/3/33/Powerful_Potion_of_Sons_of_Svanir_Slaying.png" title="Powerful Potion of Sons of Svanir Slaying" alt="Svanir" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of the Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Wrath">
+<img src="https://wiki.guildwars2.com/images/e/e4/Superior_Sigil_of_Wrath.png" title="Superior Sigil of Wrath" alt="Wrath" width="25" height="25">
+</a>
+</details>
 
 ### Solid Ocean:
 
 ✔️ The **Path Skip** works as such: using either a tonic or class-specific abilities, from the beginning of the fractal you can skip the entire run down to the boss and simply port the group to the boss instead.    
-*This skip supports non-tonic ways to complete the skip, and as such only supports Elementalist, Engineer, Guardian, Mirage, Base Ranger, Soulbeast, Daredevil, and Warrior.*
+
+<details>
+<summary><b>Profession Support</b></summary>
+<i>This skip currently only supports non-tonic ways to complete the skip, and as such only supports the following classes:</i><br>
+<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl">Fiery Greatsword</a>.<br>
+<img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png" width="15" height="15"> Engineer - <a href="https://wiki.guildwars2.com/wiki/Slick_Shoes">Slick Shoes</a>.<br>
+<img src="https://wiki.guildwars2.com/images/4/4f/Soulbeast_tango_icon_48px.png" width="15" height="15"> Soulbeast - <a href="https://wiki.guildwars2.com/wiki/Swoop">Swoop</a> + <a href="https://wiki.guildwars2.com/wiki/Eternal_Bond">Eternal Bond</a>.<br>
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Unhindered_Combatant">Unhindered Combatant</a> (dodge jumps) + <a href="https://wiki.guildwars2.com/wiki/Merciful_Ambush">Merciful Ambush</a> + <a href="https://wiki.guildwars2.com/wiki/Shadow_Refuge">Shadow Refuge</a>.<br>
+<img src="https://wiki.guildwars2.com/images/7/70/Berserker_tango_icon_48px.png" width="15" height="15"> Berserker - <a href="https://wiki.guildwars2.com/wiki/Savage_Leap">Savage Leap</a> + <a href="https://wiki.guildwars2.com/wiki/Dead_or_Alive">Dead or Alive</a>.
+</details>
 
 ✔️ All ten **Colossus Spawns** have been marked to assist in killing them ASAP.
 
-#### ✔️ Slaying:
-- **Potion:** Elemental
-- **Sigils:** Night, Elemental
+<details>
+<summary><b>Slaying</b></summary>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/5/5f/Powerful_Potion_of_Elemental_Slaying.png" title="Powerful Potion of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/c/c1/Superior_Sigil_of_Elemental_Slaying.png" title="Superior Sigil of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a>
+</details>
 
 ### Swampland:
 
