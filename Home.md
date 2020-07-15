@@ -16,7 +16,7 @@ This wiki is WIP, but its purpose is to provide an in-depth overview of everythi
 
 ### **[Fractals](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)**    
 ✔️ Basic Descriptions for everything within the pack.    
-❌ Full breakdown of all unimplemented features.    
+✔️ Full breakdown of all unimplemented features.    
 ❌ Picture and `.gif` showcases (where applicable)    
 
 ### **[SFTA](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA)**    
