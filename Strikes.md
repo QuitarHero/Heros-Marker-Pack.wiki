@@ -1,14 +1,16 @@
 ## Contents
-> 1. [Icebrood Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-construct)
-> 2. [Fallen Kodan](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fallen-kodan)
-> 3. [Fraenir of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fraenir-of-jormag)
-> 4. [Boneskinner](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#boneskinner)
-> 5. [Whisper of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#whisper-of-jormag)
-> 6. [Cold War](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#cold-war)
+> 1. [**Icebrood Construct**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-construct)
+> 2. [**Fallen Kodan**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fallen-kodan)
+> 3. [**Fraenir of Jormag**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fraenir-of-jormag)
+> 4. [**Boneskinner**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#boneskinner)
+> 5. [**Whisper of Jormag**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#whisper-of-jormag)
+> 6. [**Cold War**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#cold-war)
 
 ## Icebrood Construct:
 
-✔️ **Stack Markers** are provided for each phase; for **Phase 1**, you start at the **1** dot that's closest to the west, and rotate counter-clockwise. Reason being these spots provide the highest flank and scholar uptime. For **Phase 2**, it entirely depends where in his animation chain he phases, but the rule is you want to be on the **2** marker that's behind him when he phases at 50%, then rotate clockwise each "rotation". This spot ensures nobody is hit by any of his half-arena AoEs, as well as minimizing damage to the group.
+✔️ **Stack Markers** are provided for each phase:
+ - For **Phase 1**, you start at the **1** dot that's closest to the west, and rotate counter-clockwise. Reason being these spots provide the highest flank and scholar uptime.    
+ - For **Phase 2**, it entirely depends where in his animation chain he phases, but the rule is you want to be on the **2** marker that's behind him when he phases at 50%, then rotate clockwise each "rotation". This spot ensures nobody is hit by any of his half-arena AoEs, as well as minimizing damage to the group.
 
 ## Fallen Kodan:
 
