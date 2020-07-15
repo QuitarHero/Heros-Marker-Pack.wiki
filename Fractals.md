@@ -23,22 +23,7 @@
 
 ## Fractals:
 
-### Aetherblade:
-
-✔️ The **[Electric Skip](https://gfycat.com/qualifiedradiantgerenuk)** works as such: Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), runs into the hut, deactivates all panels, and `/gg`'s afterwards. Doing this activates the checkpoint further up, which puts everyone right in front of the laser room upon retrying. This allows the entire group to quickly run into the laser room and deactivate all panels, successfully progressing the fractal.    
-
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash">Lightning Flash</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Sword_of_Justice">Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Shadowstep">Shadowstep</a>
-</details>
+### Aetherblade
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -64,7 +49,22 @@
 </a>
 </details>
 
-### Aquatic Ruins:
+✔️ The **[Electric Skip](https://gfycat.com/qualifiedradiantgerenuk)** works as such: Once the initial group of enemies die and the door opens, everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), runs into the hut, deactivates all panels, and `/gg`'s afterwards. Doing this activates the checkpoint further up, which puts everyone right in front of the laser room upon retrying. This allows the entire group to quickly run into the laser room and deactivate all panels, successfully progressing the fractal.    
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash">Lightning Flash</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Sword_of_Justice">Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png" width="15" height="15"> Mesmer - <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a>
+<br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Shadowstep">Shadowstep</a>
+</details>
+
+### Aquatic Ruins
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -80,7 +80,7 @@
 </a>
 </details>
 
-### Captain Mai Trin:
+### Captain Mai Trin
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -96,7 +96,7 @@
 </a>
 </details>
 
-### Chaos Isles:
+### Chaos Isles
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -112,7 +112,21 @@
 </a>
 </details>
 
-### Cliffside:
+### Cliffside
+
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Outlaw_Slaying">
+<img src="https://wiki.guildwars2.com/images/e/ec/Powerful_Potion_of_Outlaw_Slaying.png" title="Powerful Potion of Outlaw Slaying" alt="Outlaw" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Justice">
+<img src="https://wiki.guildwars2.com/images/2/24/Superior_Sigil_of_Justice.png" title="Superior Sigil of Justice" alt="Justice" width="25" height="25">
+</a>
+</details>
 
 ✔️ This initial **Speed Skip** works as such: At the start of the fractal, post-cutscene, the skipper stealths and places a portal close to the cultists, running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer.
 <details>
@@ -156,21 +170,7 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png" width="15" height="15"> Thief - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>. Variant two.
 </details>
 
-<details>
-<summary><b>Slaying</b></summary>
-<u><b>Entire Fractal:</b></u><br>
-<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Outlaw_Slaying">
-<img src="https://wiki.guildwars2.com/images/e/ec/Powerful_Potion_of_Outlaw_Slaying.png" title="Powerful Potion of Outlaw Slaying" alt="Outlaw" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Justice">
-<img src="https://wiki.guildwars2.com/images/2/24/Superior_Sigil_of_Justice.png" title="Superior Sigil of Justice" alt="Justice" width="25" height="25">
-</a>
-</details>
-
-### Deepstone:
+### Deepstone
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -186,11 +186,11 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Mistlock Observatory:
+### Mistlock Observatory
 
 ✔️ An **alternate way** to do the **Jumping Puzzle** is to use Low Gravity, and it begins right above the Alchemist. Enjoy!
 
-### Molten Boss:
+### Molten Boss
 
 ✔️ The **Teleport Skip** works as such: Once you enter the fractal, throw a portal down by the fence, make your way to the bridge, target a dredge at the final platform, and teleport down (from the marked spot) to the dredge, placing a portal so the group can clear the adds and proceed.
 
@@ -201,6 +201,20 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </details>
 
 ✔️ The **Teamwork Skip:** works as such:
+
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
+<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 - **Part One:** One person throws a portal down at the beginning, teleports down (from the marked spot) to the second-to-last group, and ports the group down.    
 
@@ -226,23 +240,7 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
     This part of the skip can be done by anyone with the appropirate tonic / skills. Portals for Mesmer and Thief are supported, in addition to <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device">White Mantle Portal Devices</a> for all other professions.
 </details>
 
-<details>
-<summary><b>Slaying</b></summary>
-<u><b>Entire Fractal:</b></u><br>
-<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies">
-<img src="https://wiki.guildwars2.com/images/e/ee/Powerful_Potion_of_Demon_Slaying.png" title="Powerful Potion of Slaying Scarlet's Armies" alt="Slaying Scarlet's Armies" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
-<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
-</a>
-</details>
-
-### Molten Furnace:
-
-✔️ The **Dredge Spawns** for 100%/60%/0% are marked to appropirately stack and kill them ASAP.
+### Molten Furnace
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -268,15 +266,9 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Nightmare:
+✔️ The **Dredge Spawns** for 100%/60%/0% are marked to appropirately stack and kill them ASAP.
 
-✔️ The **Watchwork Knight Spawns** for 75%/50%/25% of MAMA are marked to appropirately stack and kill them ASAP.
-
-✔️ **Directional Markers** for Siax are provided to orient players as to which Echo they must kill at 66%/33%.
-
-✔️ **Ensolyss' Orbs** are marked to help orient players as to where orbs spawn at 66%/33% to cap as quickly (and with the least amount of confusion) as possible.
-
-✔️ **North** is marked because that's where he goes at 15%, which helps those with either lots of AoEs or who require proper positioning to position what they do accordingly.
+### Nightmare
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -302,12 +294,15 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Shattered Observatory:
+✔️ The **Watchwork Knight Spawns** for 75%/50%/25% of MAMA are marked to appropirately stack and kill them ASAP.
 
-✔️ **Artsariiv's Skip** works as such: During the ball mini-game (post-miniboss 75%), the skipper places a portal down, climbs the mountain, and uses their SAK at the marked spot to teleport straight to Artsariiv's platform, placing a portal after arriving to instantly start the fight.    
-*I am working on a variant that allows the group to precast at singularity in addition to skipping the miniboss.*
+✔️ **Directional Markers** for Siax are provided to orient players as to which Echo they must kill at 66%/33%.
 
-✔️ **Directional Markers** are provided to help orient players at Arkk as to which orb they're getting at 80%/50%/30%.
+✔️ **Ensolyss' Orbs** are marked to help orient players as to where orbs spawn at 66%/33% to cap as quickly (and with the least amount of confusion) as possible.
+
+✔️ **North** is marked because that's where he goes at 15%, which helps those with either lots of AoEs or who require proper positioning to position what they do accordingly.
+
+### Shattered Observatory
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -333,9 +328,12 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Siren's Reef:
+✔️ **Artsariiv's Skip** works as such: During the ball mini-game (post-miniboss 75%), the skipper places a portal down, climbs the mountain, and uses their SAK at the marked spot to teleport straight to Artsariiv's platform, placing a portal after arriving to instantly start the fight.    
+*I am working on a variant that allows the group to precast at singularity in addition to skipping the miniboss.*
 
-✔️ Two **Chest Spawn** north and south of the ship, and knowing where they spawn helps maximize portal effectiveness and minimize the time you're away from the group.
+✔️ **Directional Markers** are provided to help orient players at Arkk as to which orb they're getting at 80%/50%/30%.
+
+### Siren's Reef
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -351,7 +349,9 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Snowblind:
+✔️ Two **Chest Spawn** north and south of the ship, and knowing where they spawn helps maximize portal effectiveness and minimize the time you're away from the group.
+
+### Snowblind
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -367,7 +367,20 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Solid Ocean:
+### Solid Ocean
+
+<details>
+<summary><b>Slaying</b></summary>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/5/5f/Powerful_Potion_of_Elemental_Slaying.png" title="Powerful Potion of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/c/c1/Superior_Sigil_of_Elemental_Slaying.png" title="Superior Sigil of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a>
+</details>
 
 ✔️ The **Path Skip** works as such: using either a tonic or class-specific abilities, from the beginning of the fractal you can skip the entire run down to the boss and simply port the group to the boss instead.    
 
@@ -383,20 +396,7 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 
 ✔️ All ten **Colossus Spawns** have been marked to assist in killing them ASAP.
 
-<details>
-<summary><b>Slaying</b></summary>
-<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying">
-<img src="https://wiki.guildwars2.com/images/5/5f/Powerful_Potion_of_Elemental_Slaying.png" title="Powerful Potion of Elemental Slaying" alt="Elemental" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
-<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of Night" alt="Night" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying">
-<img src="https://wiki.guildwars2.com/images/c/c1/Superior_Sigil_of_Elemental_Slaying.png" title="Superior Sigil of Elemental Slaying" alt="Elemental" width="25" height="25">
-</a>
-</details>
-
-### Swampland:
+### Swampland
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -412,30 +412,27 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Thaumanova Reactor:
+### Thaumanova Reactor
+
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ✔️ The **Maze Panels** are marked to show the order of activation.
 
 ✔️ A **Subject 6 Portal** marker is provided to quickly teleport the group from the Apartments to Subject 6.    
 
-<details>
-<summary><b>Slaying</b></summary>
-<u><b>Entire Fractal:</b></u><br>
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
-<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
-<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
-</a> 
-<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
-<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
-</a>
-</details>
-
 ### Twilight Oasis
-
-✔️ The **2nd Sandblinder Skip** is marked to better guide individuals as to where to go and what to do.    
-*I've discovered a second way to do this skip that is potentially just as fast that I've yet to implement.*
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -451,30 +448,12 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
+✔️ The **2nd Sandblinder Skip** is marked to better guide individuals as to where to go and what to do.    
+*I've discovered a second way to do this skip that is potentially just as fast that I've yet to implement.*
+
 ### Uncategorized
 
 ✔️ The **Harpy Skip** works as such:
-
-- **Jumping Puzzle Variant:** This variant begins to the right of Old Tom's entrance, and several markers are provided to guide players on how to do it.    
-*This variant supports class-specific skips within this variant, though all classes are supported.*
-
-    <details>
-    <summary><b>Profession Support</b></summary>
-    This variant supports some class-specific, minor optimizations for the skip, but all classes are supported.
-</details>
-
-- **Leap Variant:** This variant begins to the left of Old Tom's entrance; stand on the marker, and leap past the above cube to land on the very edge of the marked platform, which leads right to the next checkpoint.    
-*This skip supports Warrior.*
-
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png" width="15" height="15"> Engineer - <a href="https://wiki.guildwars2.com/wiki/Jump_Shot">Jump Shot</a><br>
-    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png" width="15" height="15"> Mirage - <a href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a><br>
-    <img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png" width="15" height="15"> Reaper - <a href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a> (jump + skill use)<br>
-    <img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png" width="15" height="15"> Ranger - <a href="https://wiki.guildwars2.com/wiki/Swoop">Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
-    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png" width="15" height="15"> Warrior - <a href="https://wiki.guildwars2.com/wiki/Savage_Leap">Savage Leap</a>
-</details>
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -500,18 +479,28 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 </a>
 </details>
 
-### Underground Facility:
+- **Jumping Puzzle Variant:** This variant begins to the right of Old Tom's entrance, and several markers are provided to guide players on how to do it.    
+*This variant supports class-specific skips within this variant, though all classes are supported.*
 
-✔️ The **Button Skip** works as such: the skipper puts a portal down at the start, makes their way right and leaps to the ramp (for the second button). Once they're at the top, they target a dredge in the big cage, go to the second button, and teleport to that dredge, portalling the group directly inside.    
-
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault">Vault</a><br>
-Partial completions (easy second button) can be completed by classes with reliable leaps, and by every class if the player has the Feline Tonic.
+    <details>
+    <summary><b>Profession Support</b></summary>
+    This variant supports some class-specific, minor optimizations for the skip, but all classes are supported.
 </details>
 
-✔️ **Bucket Boundaries** are provided to help aid groups in knowing when it's safe to dump a bucket on the boss.
+- **Leap Variant:** This variant begins to the left of Old Tom's entrance; stand on the marker, and leap past the above cube to land on the very edge of the marked platform, which leads right to the next checkpoint.    
+*This skip supports Warrior.*
+
+    <details>
+    <summary><b>Profession Support</b></summary>
+    <img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png" width="15" height="15"> Engineer - <a href="https://wiki.guildwars2.com/wiki/Jump_Shot">Jump Shot</a><br>
+    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png" width="15" height="15"> Mirage - <a href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a><br>
+    <img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png" width="15" height="15"> Reaper - <a href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a> (jump + skill use)<br>
+    <img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png" width="15" height="15"> Ranger - <a href="https://wiki.guildwars2.com/wiki/Swoop">Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
+    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png" width="15" height="15"> Warrior - <a href="https://wiki.guildwars2.com/wiki/Savage_Leap">Savage Leap</a>
+</details>
+
+### Underground Facility
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -537,11 +526,18 @@ Partial completions (easy second button) can be completed by classes with reliab
 </a>
 </details>
 
+✔️ The **Button Skip** works as such: the skipper puts a portal down at the start, makes their way right and leaps to the ramp (for the second button). Once they're at the top, they target a dredge in the big cage, go to the second button, and teleport to that dredge, portalling the group directly inside.    
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault">Vault</a><br>
+Partial completions (easy second button) can be completed by classes with reliable leaps, and by every class if the player has the Feline Tonic.
+</details>
+
+✔️ **Bucket Boundaries** are provided to help aid groups in knowing when it's safe to dump a bucket on the boss.
+
 ### Urban Battlegrounds
-
-✔️ A **Burning Oil Boundary** is provided to aid groups in killing the oils safely before they proceed to kill Dulfy.
-
-✔️ The **Maze Skip** works as such: once you defeat Dulfy and the gate opens, jump on the terrain around the Mistlock Singularity and follow the markers to get to the closest gate and portal your group there.
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -557,11 +553,11 @@ Partial completions (easy second button) can be completed by classes with reliab
 </a>
 </details>
 
-### Volcanic:
+✔️ A **Burning Oil Boundary** is provided to aid groups in killing the oils safely before they proceed to kill Dulfy.
 
-✔️ This **Boulder** (speed) **Skip** works as such: At the beginning of the fractal, the skipper places a portal towards the edge of the cliff, and makes their way down to the next area, portalling the group down when the group kills enough grawl to progress the fractal.    
+✔️ The **Maze Skip** works as such: once you defeat Dulfy and the gate opens, jump on the terrain around the Mistlock Singularity and follow the markers to get to the closest gate and portal your group there.
 
-✔️ The **Cliff Fall** works as such: Once the shaman phases at 25%, one person falls down the cliff at the far right, jumping on the lava until they reach the final boss platform, activating the final checkpoint where it's safe to `/gg` and fight the boss.
+### Volcanic
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -587,3 +583,7 @@ Partial completions (easy second button) can be completed by classes with reliab
 <img src="https://wiki.guildwars2.com/images/c/c1/Superior_Sigil_of_Elemental_Slaying.png" title="Superior Sigil of Elemental Slaying" alt="Elemental" width="25" height="25">
 </a>
 </details>
+
+✔️ This **Boulder** (speed) **Skip** works as such: At the beginning of the fractal, the skipper places a portal towards the edge of the cliff, and makes their way down to the next area, portalling the group down when the group kills enough grawl to progress the fractal.    
+
+✔️ The **Cliff Fall** works as such: Once the shaman phases at 25%, one person falls down the cliff at the far right, jumping on the lava until they reach the final boss platform, activating the final checkpoint where it's safe to `/gg` and fight the boss.
