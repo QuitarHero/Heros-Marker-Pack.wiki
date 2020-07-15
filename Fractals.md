@@ -398,29 +398,58 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 
 ### Swampland:
 
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Night, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of the Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Thaumanova Reactor:
 
 ✔️ The **Maze Panels** are marked to show the order of activation.
 
 ✔️ A **Subject 6 Portal** marker is provided to quickly teleport the group from the Apartments to Subject 6.    
-*This supports Mesmer and White Mantle Portal Devices.*
 
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Twilight Oasis
 
 ✔️ The **2nd Sandblinder Skip** is marked to better guide individuals as to where to go and what to do.    
 *I've discovered a second way to do this skip that is potentially just as fast that I've yet to implement.*
 
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Force, Night
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of the Night" alt="Night" width="25" height="25">
+</a>
+</details>
 
 ### Uncategorized
 
@@ -429,59 +458,132 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 - **Jumping Puzzle Variant:** This variant begins to the right of Old Tom's entrance, and several markers are provided to guide players on how to do it.    
 *This variant supports class-specific skips within this variant, though all classes are supported.*
 
-- **Leap Variant:** This variant begins to the left of Old Tom's entrance; stand on the marker, and leap past the above cube to land on the very edge of the marked platform, which leads right to the next checkpoint.    
-*This skip supports Mirage, Dragonhunter, Reaper, Soulbeast, Engineer, and Warrior.*
+    <details>
+    <summary><b>Profession Support</b></summary>
+    This variant supports some class-specific, minor optimizations for the skip, but all classes are supported.
+</details>
 
-#### ✔️ Slaying:
-- Pre-Tom:
-    - **Potion:** N/A (default)
-    - **Sigils:** Force, Impact
-- Tom & Asura:
-    - **Potion:** Inquest
-    - **Sigils:** Force, Mad Scientist
+- **Leap Variant:** This variant begins to the left of Old Tom's entrance; stand on the marker, and leap past the above cube to land on the very edge of the marked platform, which leads right to the next checkpoint.    
+*This skip supports Warrior.*
+
+    <details>
+    <summary><b>Profession Support</b></summary>
+    <img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png" width="15" height="15"> Engineer - <a href="https://wiki.guildwars2.com/wiki/Jump_Shot">Jump Shot</a><br>
+    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png" width="15" height="15"> Mirage - <a href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a><br>
+    <img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png" width="15" height="15"> Reaper - <a href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a> (jump + skill use)<br>
+    <img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png" width="15" height="15"> Ranger - <a href="https://wiki.guildwars2.com/wiki/Swoop">Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
+    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png" width="15" height="15"> Warrior - <a href="https://wiki.guildwars2.com/wiki/Savage_Leap">Savage Leap</a>
+</details>
+
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Pre-Tom:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a><br>
+<u><b>Tom & Asura:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Inquest_Slaying">
+<img src="https://wiki.guildwars2.com/images/f/fb/Powerful_Potion_of_Inquest_Slaying.png" title="Powerful Potion of Inquest Slaying" alt="Inquest" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Mad_Scientists">
+<img src="https://wiki.guildwars2.com/images/a/a1/Superior_Sigil_of_Mad_Scientists.png" title="Superior Sigil of Mad Scientists" alt="Mad Scientist" width="25" height="25">
+</a>
+</details>
 
 ### Underground Facility:
 
 ✔️ The **Button Skip** works as such: the skipper puts a portal down at the start, makes their way right and leaps to the ramp (for the second button). Once they're at the top, they target a dredge in the big cage, go to the second button, and teleport to that dredge, portalling the group directly inside.    
-*The full skip only supports Guardian and Thief. Partial completions (instant second button) can be completed by every class if they have the Feline Tonic (or very precise leaps).*    
-*There are other ways to complete this initial section of Facility, but there aren't good ways to translate those skips into markers, so currently this is the best you'll get.*
+
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault">Vault</a><br>
+Partial completions (easy second button) can be completed by classes with reliable leaps, and by every class if the player has the Feline Tonic.
+</details>
 
 ✔️ **Bucket Boundaries** are provided to help aid groups in knowing when it's safe to dump a bucket on the boss.
 
-#### ✔️ Slaying:
-- Start + Dredge Boss:
-    - **Potion:** Dredge
-    - **Sigils:** Night, Sorrow
-- Ice Boss:
-    - **Potion:** Elemental
-    - **Sigils:** Night, Elemental
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Start + Dredge Boss</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Dredge_Slaying">
+<img src="https://wiki.guildwars2.com/images/9/9a/Powerful_Potion_of_Dredge_Slaying.png" title="Powerful Potion of Dredge Slaying" alt="Dredge" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of the Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Sorrow">
+<img src="https://wiki.guildwars2.com/images/5/55/Superior_Sigil_of_Sorrow.png" title="Superior Sigil of Sorrow" alt="Sorrow" width="25" height="25">
+</a><br>
+<u><b>Ice Boss:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/5/5f/Powerful_Potion_of_Elemental_Slaying.png" title="Powerful Potion of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/c/c1/Superior_Sigil_of_Elemental_Slaying.png" title="Superior Sigil of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a>
+</details>
 
 ### Urban Battlegrounds
 
 ✔️ A **Burning Oil Boundary** is provided to aid groups in killing the oils safely before they proceed to kill Dulfy.
 
-✔️ The **Maze Skip** works as such:
+✔️ The **Maze Skip** works as such: once you defeat Dulfy and the gate opens, jump on the terrain around the Mistlock Singularity and follow the markers to get to the closest gate and portal your group there.
 
-- **Simple Variant:** This variant requires you to place a portal and follow the markers, completing a relatively short jumping puzzle that brings the party to the closest gate.
-
-- **Leap Variant:** This variant requires you to follow the majority of the simple variant, but instead of making the final jump onto a roof, you continue across the bridge and make more precise jumps that ultimately allows you to leap over the gate and bring the group directly inside the courtyard.    
-*This variant only supports Mirage, Reaper, Engineer, Guardian, Ranger, and Warrior.*
-
-#### ✔️ Slaying:
-- **Potion:** N/A (default)
-- **Sigils:** Force, Impact
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Entire Fractal:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone">
+<img src="https://wiki.guildwars2.com/images/7/78/Superior_Sharpening_Stone.png" title="Superior Sharpening Stone" alt="N/A" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force">
+<img src="https://wiki.guildwars2.com/images/9/97/Superior_Sigil_of_Force.png" title="Superior Sigil of Force" alt="Force" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact">
+<img src="https://wiki.guildwars2.com/images/a/ab/Superior_Sigil_of_Impact.png" title="Superior Sigil of Impact" alt="Impact" width="25" height="25">
+</a>
+</details>
 
 ### Volcanic:
 
 ✔️ This **Boulder** (speed) **Skip** works as such: At the beginning of the fractal, the skipper places a portal towards the edge of the cliff, and makes their way down to the next area, portalling the group down when the group kills enough grawl to progress the fractal.    
-*This skip supports Mesmer and White Mantle Portal Devices.*
 
 ✔️ The **Cliff Fall** works as such: Once the shaman phases at 25%, one person falls down the cliff at the far right, jumping on the lava until they reach the final boss platform, activating the final checkpoint where it's safe to `/gg` and fight the boss.
 
-#### ✔️ Slaying:
-- Start + Shaman:
-    - **Potion:** Grawl
-    - **Sigils:** Night, Grawl
-- Imbued Shaman:
-    - **Potion:** Elemental
-    - **Sigils:** Night, Elemental
+<details>
+<summary><b>Slaying</b></summary>
+<u><b>Start + Shaman:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Grawl_Slaying">
+<img src="https://wiki.guildwars2.com/images/1/15/Powerful_Potion_of_Grawl_Slaying.png" title="Powerful Potion of Grawl Slaying" alt="Grawl" width="25" height="25">
+</a> 
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Grawl_Slaying">
+<img src="https://wiki.guildwars2.com/images/1/14/Superior_Sigil_of_Grawl_Slaying.png" title="Superior Sigil of Grawl Slaying" alt="Grawl" width="25" height="25">
+</a><br>
+<u><b>Imbued Shaman:</b></u><br>
+<a href="https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/5/5f/Powerful_Potion_of_Elemental_Slaying.png" title="Powerful Potion of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night">
+<img src="https://wiki.guildwars2.com/images/b/b9/Superior_Sigil_of_the_Night.png" title="Superior Sigil of Night" alt="Night" width="25" height="25">
+</a> 
+<a href="https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying">
+<img src="https://wiki.guildwars2.com/images/c/c1/Superior_Sigil_of_Elemental_Slaying.png" title="Superior Sigil of Elemental Slaying" alt="Elemental" width="25" height="25">
+</a>
+</details>
