@@ -453,7 +453,7 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 
 ### Uncategorized
 
-✔️ The **Harpy Skip** works as such:
+✔️ The **Old Tom** skip works as such: once all four champions are defeated, the group runs up to the bottom of the stairs and one person teleports to the specified marker, portalling their group up to prepare to kill Old Tom.
 
 <details>
 <summary><b>Slaying</b></summary>
@@ -478,6 +478,8 @@ Other professions are supported via <a href="https://wiki.guildwars2.com/wiki/Wh
 <img src="https://wiki.guildwars2.com/images/a/a1/Superior_Sigil_of_Mad_Scientists.png" title="Superior Sigil of Mad Scientists" alt="Mad Scientist" width="25" height="25">
 </a>
 </details>
+
+✔️ The **Harpy Skip** works as such:
 
 - **Jumping Puzzle Variant:** This variant begins to the right of Old Tom's entrance, and several markers are provided to guide players on how to do it.    
 *This variant supports class-specific skips within this variant, though all classes are supported.*
