@@ -105,12 +105,13 @@
 <summary><b>Future Features</b></summary>
 - Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
 <br>
-- <b>Poison Mushroom</b> markers for each and every individual green mushroom in Slothasor's arena. The purpose of this is to clearly communicate what mushrooms an eater must eat. It would be flexible for <i>any</i> strategy any group can have.
 </details>
 
 ### Slothasor:
 
 ✔️ All four **Mushroom** spawns are marked.
+
+✔️ **Poison Mushrooms** are marked for various strategies to show what each mushroom-eater needs to eat (and when they respawn).
 
 ❔ **Timers** are only supported by Taco. The timer displays mushroom and slubling spawns. This timer is optional (meaning you need to run over a point to start it) and begins when you run over the first mushroom.
 
@@ -203,7 +204,7 @@
 
 ### Cairn:
 
-✔️ Simple markers are provided to show where **Agony** people go when they get it. The markers assume you do a Kiting strategy.
+✔️ Simple markers are provided to show where **Agony** people go when they get it. Non-Kite and Kite strategies are supported.
 
 ❔ **Timers** are only supported by Taco. This timer shows approximately when Agony is applied to the furthest player away. This timer is optional, and begins when you run over the 'start timer' marker (a bit off stack).
 
