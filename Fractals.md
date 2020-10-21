@@ -1,22 +1,22 @@
 <h1>Fractals of the Mists</h1>
 
-> 1. **[Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#aetherblade)**  
-> 2. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#cliffside)**  
-> 3. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#mistlock-observatory)**  
-> 4. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#molten-boss)**  
-> 5. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#molten-furnace)**  
-> 6. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#nightmare)**  
-> 7. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#shattered-observatory)**  
-> 8. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#sirens-reef)**  
-> 9. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#solid-ocean)**  
-> 10. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#swampland)**  
-> 11. **[Sunqua Peak](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#sunqua-peak)**
-> 12. **[Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#thaumanova-reactor)**  
-> 13. **[Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#twilight-oasis)**  
-> 14. **[Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#uncategorized)**  
-> 15. **[Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#underground-facility)**  
-> 16. **[Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#urban-battlegrounds)**  
-> 17. **[Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#volcanic)**  
+> 1. **[Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-aetherblade)**  
+> 2. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-cliffside)**  
+> 3. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-mistlock-observatory)**  
+> 4. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-boss)**  
+> 5. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-furnace)**  
+> 6. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-nightmare)**  
+> 7. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-shattered-observatory)**  
+> 8. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-sirens-reef)**  
+> 9. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-solid-ocean)**  
+> 10. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-swampland)**  
+> 11. **[Sunqua Peak](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-sunqua-peak)**
+> 12. **[Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-thaumanova-reactor)**  
+> 13. **[Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-twilight-oasis)**  
+> 14. **[Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-uncategorized)**  
+> 15. **[Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-underground-facility)**  
+> 16. **[Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-urban-battlegrounds)**  
+> 17. **[Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-volcanic)**  
 
 
 ----
