@@ -1,5 +1,5 @@
-## Contents
-> 0. [**General**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#general)
+<h1>Raids</h1>
+
 > 1. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-vale)    
 > a. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
 > b. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
@@ -15,270 +15,413 @@
 > c. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
 > 4. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bastion-of-the-penitent)    
 > a. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)      
-> b. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
+> b. [Mursaat Overseer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#mursaat-overseer)    
+> c. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
 > 5. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#hall-of-chains)    
 > a. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
-> b. [Statues](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues)    
+> b. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)    
 > c. [Dhuum](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#dhuum)
 > 6. [**Mythwright Gambit**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#mythwright-gambit)    
 > a. [Conjured Amalgamate](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#conjured-amalgamate)    
 > b. [Twin Largos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twin-largos)    
 > c. [Qadim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim)
 > 7. [**The Key of Ahdashim**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#the-key-of-ahdashim)    
-> a. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
-> b. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
+> a. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
+> b. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
 > c. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
 
-## General:
+---
 
-<details>
-<summary><b>Future Features</b></summary>
-- Something I've been wanting to do is a <b>Boss Tracker</b> for your weekly kills, and how it'd work is as such: Boss pictures would be above each door with either a ✔️ or a ❌ on the picture showing whether you've killed it or not, with a potential feature of a border around the instance of the boss you have. If you've full cleared a wing, a ⭐ would show up above the wing with each boss's picture having a ✔️ .
+<!-- ==================== SPIRIT VALE ================================================================= -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Spirit Vale</h2>
+
+<!-- ========== Vale Guardian ========== -->
+<h3>Vale Guardian</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- ========== Spirit Woods ========== -->
+<h3>Spirit Woods</h3>
+
+<!-- Spirit Run Skip -->
+<h4>Spirit Run Skip</h4>
+
+- Markers showing how to skip the post-capture point enemies, and optimize the river run.
+
+    <!-- Profession Support -->
     <details>
-    <summary>Limitation</summary>
-    <i>In short, Blish doesn't have anywhere near the amount of support that'd be needed to make something like this happen. It requires advanced behaviors (i.e. cross-marker compatibility) in conjunction with API attributes.</i>
+    <summary><b>Profession Support</b></summary>
+    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"   width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a> + <a href="https://wiki.guildwars2.com/wiki/Portal_Entre" >Portal</a><br>
+    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"        >Vault</a> + <a         href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
     </details>
-- I also want to do a <b>CM Tracker</b> for each applicable encounter, with a ⭐ (or something like it) on a different corner of a boss's picture (above explanation) so you can easily see what you've done.
+
+<!-- Spirit Run Trigger Lines -->
+<h4>Spirit Run Trigger Lines</h4>
+
+- Trails showing how close you can get and the distance needed to port to not trigger a capture point in the last section.
+
+    <!-- Profession Support -->
     <details>
-    <summary>Limitation</summary>
-    <i>This needs the same requirements as the Boss Tracker before it can be done.</i>
+    <summary><b>Profession Support</b></summary>
+    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"   width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Blink"     >Blink</a> + <a      href="https://wiki.guildwars2.com/wiki/Portal_Entre" >Portal</a><br>
+    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Shadowstep">Shadowstep</a> + <a href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
     </details>
-- <b>Wing Names</b> above each wing's door in the Aerodome is a little feature I'd like to have.
+
+<!-- ========== Gorseval ========== -->
+<h3>Gorseval</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- Spirit Spawns -->
+<h4>Spirit Spawns</h4>
+
+- Markers for each spirit spawn location during his phases.
+
+<!-- ========== Sabetha ========== -->
+<h3>Sabetha</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how far along the bridge you can go until you start the fight.
+
+<!-- Directions -->
+<h4>Directional Markers</h4>
+
+- N/S/E/W are marked to help orient players for cannons and other mechanics.
+
+<!-- Timer -->
+<h4>Timer</h4>
+
+*Note: Timers are only supported in Taco.*<br>
+- Displays which cannon is next (via direction; "SOUTH (1)") with a 30s countdown.<br>
+- Displays which cannoneer needs to go to which cannon.<br>
+- This timer is forced (no run-over necessary).
+
+
+
+
+<!-- ==================== SALVATION PASS ============================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Salvation Pass</h2>
+
+<!-- ========== Slothasor ========== -->
+<h3>Slothasor</h3>
+
+<!-- Mushrooms -->
+<h4>Mushroom Spawns</h4>
+
+- Each mushroom spawn is marked.
+
+<!-- Poison Mushrooms -->
+<h4>Poison Mushrooms</h4>
+
+- All relevant poison mushrooms are marked for each mushroom eater so they know what they should be eating.<br>
+- Four strategies are supported: Outer, Inner, Center, and Minimal Eating.<br>
+- These mushroom markers respawn a bit before 1m (press "F" when eating) so you can let your group know to move.<br>
+- By default, Inner strategy is the only one enabled, with the first shroom being the only one enabled.
+
+<!-- Timer -->
+<h4>Timer</h4>
+
+*Note: Timers are only supported in Taco.*<br>
+- Displays Mushroom spawns with a 50s countdown.<br>
+- Displays Slubling Spawns with a variable countdown, based on how long the fight goes.<br>
+- This is an optional timer (run-over is necessary), and is located on the first mushroom.
+
+<!-- ========== Bandit Trio ========== -->
+<h3>Bandit Trio</h3>
+
+- Each boss is marked by a numerical marker.<br>
+- Beehive and Oil stack spots have been marked.
+
+<!-- ========== Matthias ========== -->
+<h3>Matthias</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- Wells -->
+<h4>Wells</h4>
+
+- Markers (Arrow/Circle/Heart/Square) for each respective well.
+
+<!-- Timer -->
+<h4>Timer</h4>
+
+*Note: Timers are only supported in Taco.*<br>
+- Displays where corruption should go next based on well markers, with a 25s countdown.<br>
+- Displays the first four sacrifices with a 45s countdown.<br>
+- This is an optional timer (run-over is necessary), and is located in the middle of the arena.
+
+
+
+
+<!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Stronghold of the Faithful</h2>
+
+<!-- ========== Keep Construct ========== -->
+<h3>Keep Construct</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- Green Circles -->
+<h4>Green Circles</h4>
+
+- Markers for each green circle after CC.
+
+<!-- Rifts -->
+<h4>Rifts</h4>
+
+- Markers for each rift during the orb pushing phase.<br>
+- Toggled off by default.
+
+<!-- 1-orb Pull -->
+<h4>1-Orb Pull</h4>
+
+- A single marker for one of the various spots to instantly pull the orb to in order to get an instant rift.
+
+<!-- ========== Twisted Castle ========== -->
+<h3>Twisted Castle</h3>
+
+<!-- First Button Skip -->
+
+- Markers showing how to perform the skip to the first button.
+
+    <!-- Profession Support -->
     <details>
-    <summary>Limitation</summary>
-    <i>What makes this feature not comfortable for me to add to the pack is the lack of title `fade` and `rotate` support.</i>
+    <summary><b>Profession Support</b></summary>
+    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl"         >Fiery Greatsword</a><br>
+    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"        >Rocket Boots</a><br>
+    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"       >Leap of Faith</a><br>
+    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"       >Mirage Thrust</a><br>
+    <img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge"    >Death's Charge</a><br>
+    <img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap"    >Monarch's Leap</a><br>
+    <img src="https://wiki.guildwars2.com/images/9/91/Druid_tango_icon_48px.png"        width="15" height="15"> Druid - <a        href="https://wiki.guildwars2.com/wiki/Ancestral_Grace"     >Ancestral Grace</a><br>
+    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Unhindered_Combatant">Unhindered Combatant</a><br>
+    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"         >Savage Leap</a>
     </details>
-- A <b>Chest Tracker</b> in the Aerodome so you can see what chests you've opened in W1-6.
-    <details>
-    <summary>Limitation</summary>
-    <i>This requires cross-marker communication & compatibility; advanced behaviors.</i>
-    </details>
-</details>
 
-## Spirit Vale
+<!-- Buttons -->
+<h4>Buttons</h4>
 
-<details>
-<summary><b>Future Features</b></summary>
-- Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
-<br>
-- <b>Speed Mushroom</b> support is awaiting an improved Blish <code>behavior="4"</code> that shows you how much time remains before the mushroom resets.
-<br>
-- There are more <b>Trigger Lines</b> I'd like to implement, but what exists tend to be what's relevant.
-</details>
+- Markers for each button noting the general order of acquisition.
 
-### Vale Guardian:
+<!-- Button Paths -->
+<h4>Button Paths</h4>
 
-✔️ A **Boundary** surrounds Vale Guardian to show how close you can get to the boss before you aggro him.
+- All relevant doors have numbers next to them, 
+noting which button is through which door, and what buttons are required for the final two doors.
 
-### Spirit Woods
+<!-- ========== Xera ========== -->
+<h3>Xera</h3>
 
-✔️ I've discovered a way to **skip** sections of **Spirit Woods** and make other sections of it faster.
+<!-- Tanking Markers -->
+<h4>Tanking Markers</h4>
 
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png" width="15" height="15"> Mirage - <a href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a> + <a href="https://wiki.guildwars2.com/wiki/Portal_Entre">Portal</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault">Vault</a> + <a href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a>
-<br>
-<i>Other classes have the ability to perform this skip, but they don't have portals, so it'd solely be used to run ahead to the last wall.</i>
-</details>
+- Markers noting where the tank should be going when moving to an edge. 
+This assumes enough DPS for no edge tank P1, 
+and not terrible enough DPS to require edge moving more than 3 times.
 
-✔️ **Trigger Lines** (or trails) show you how far up you can go before you need to teleport past the capture point activation zone. These trails will only show for Thief and Mesmer (since they're the only classes with portals).
 
-### Gorseval:
 
-✔️ A **Boundary** is displayed (only when you get close to it) to show how far up to the boss you can be before you begin the fight.
 
-✔️ The four **Spirit Spawns** are marked to support zerg/entangle strat, double split, and quad split.
+<!-- ==================== BASTION OF THE PENITENT ====================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Bastion of the Penitent</h2>
 
-### Sabetha:
+<!-- ========== Cairn ========== -->
+<h3>Cairn</h3>
 
-✔️ A **Boundary** is displayed on the bridge (only when you get close to it) to show how far up to the boss you can be before you begin the fight.
+<!-- Agony Markers -->
+<h4>Agony Spots</h4>
 
-✔️ **Directional Markers** are at each cannon platform to help orient players as to which cannon they need to go to next.
+- Markers for where agonized players should go for Kite & No-Kite strategies.<br>
+- No-Kite is toggled off by default.
 
-❔ **Timers** are only supported by Taco. The timer displays which cannon(eer) is next with a 30s countdown. This timer is forced.
+<!-- Timer -->
+<h4>Timer</h4>
 
-## Salvation Pass:
+*Note: Timers are only supported in Taco.*<br>
+- Displays when agony will be applied to the next applicable, farthest player, with a 20s countdown.<br>
+- This is an optional timer (run-over is required), and is located somewhat close to the boss.
 
-<details>
-<summary><b>Future Features</b></summary>
-- Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
-<br>
-</details>
+<!-- ========== Mursaat Overseer ========== -->
+<h3>Mursaat Overseer</h3>
 
-### Slothasor:
+<!-- Timer -->
+<h4>Timer</h4>
 
-✔️ All four **Mushroom** spawns are marked.
+*Note: Timers are only supported in Taco.*<br>
+- Displays when the next shield spawns that needs to be dispelled, with a 25s countdown.<br>
+- This is an optional timer (run-over is required), and is located right behind the Dispel orb.
 
-✔️ **Poison Mushrooms** are marked for various strategies to show what each mushroom-eater needs to eat (and when they respawn).
+<!-- ========== Samarog ========== -->
+<h3>Samarog</h3>
 
-❔ **Timers** are only supported by Taco. The timer displays mushroom and slubling spawns. This timer is optional (meaning you need to run over a point to start it) and begins when you run over the first mushroom.
+<!-- Rubble Piles -->
+<h4>Rubble Piles</h4>
 
-### Bandit Trio:
+- Markers showing where the four rubble piles are to open Samarog's Door.
 
-✔️ **Boss, Beehive, and Oil** stack spots are marked.
+<!-- Boundary -->
+<h4>Boundary</h4>
 
-### Matthias:
+- A boundary showing how close you can get to the boss without starting the fight.
 
-✔️ A **boundary** surrounds Matthias (only when you get close to it) showing how close to the boss you can be before you begin the fight.
+<!-- Timer -->
+<h4>Timer</h4>
 
-✔️ All four **Wells** are marked with Arrow/Circle/Heart/Square to help orient people to the next well.
+*Note: Timers are only supported in Taco.*<br>
+- Displays when the next set of spears spawn, with a 20s countdown.<br>
+- This is an optional timer (run-over is required), and is located close to the boundary.
 
-❔ **Timers** are only supported by Taco. This timer displays the first four Sacrifice timings and all Corruption (well) timings. This timer is optional (meaning you need to run over a point to start it) and begins when you run over the Bloodstone Shard on the ground (middle of room).
 
-## Stronghold of the Faithful:
 
-<details>
-<summary><b>Future Features</b></summary>
-- Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
-<br>
-- A <b>Timer</b> for tanking Xera effectively in phase 2? <i>Unsure whether I want to implement this. It'd be an optional timer.</i>
-</details>
 
-### Keep Construct:
+<!-- ==================== HALL OF CHAINS =============================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Hall of Chains</h2>
 
-✔️ A boundary surrounds KC (only when you get close to it) to show how close to the boss you can be before you begin the fight.
+<!-- ========== Soulless Horror ========== -->
+<h3>Soulless Horror</h3>
 
-✔️ All three **Green Circles** are marked for you to accurately place real squad markers.
+<!-- Directions -->
+<h4>Directions</h4>
 
-✔️ All five **Rifts** are marked. While not useful for most groups, it's good to know they exist if you want to theorycraft ways to help make multi-orb pushing faster.
+- N/S/E/W Markers to help players call walls and navigate around them.
 
-✔️ One of five **spots** available has been marked for a easy way to **1-orb** KC, or make multi-orb KC faster.
+<!-- ========== Statues of Grenth ========== -->
+<h3>Statues of Grenth</h3>
 
-### Twisted Castle
+<!-- Broken King's Directional Markers -->
+<h4>BK Directions</h4>
 
-✔️ A trail showcasing where you should be for the **1st Button Skip** is provided.    
+- Markers for a commander or lieutenant to mark sections of the arena to help green circle call-outs.
 
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl">Fiery Greatsword</a> or <a href="https://wiki.guildwars2.com/wiki/Ride_the_Lightning">Ride the Lightning</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png" width="15" height="15"> Engineer - <a href="https://wiki.guildwars2.com/wiki/Rocket_Boots">Rocket Boots</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Leap_of_Faith">Leap of Faith</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png" width="15" height="15"> Mirage - <a href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png" width="15" height="15"> Reaper - <a href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png" width="15" height="15"> Ranger - <a href="https://wiki.guildwars2.com/wiki/Swoop">Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/9/91/Druid_tango_icon_48px.png" width="15" height="15"> Druid - <a href="https://wiki.guildwars2.com/wiki/Ancestral_Grace">Ancestral Grace</a>
-<br>
-<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Unhindered_Combatant">Unhindered Combatant</a> (dodge jump)
-<br>
-<img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png" width="15" height="15"> Warrior - <a href="https://wiki.guildwars2.com/wiki/Savage_Leap">Savage Leap</a>
-</details>
+<!-- Darkness Orbs -->
+<h4>Darkness Orbs</h4>
 
-✔️ All five required **Buttons** have been marked so you may yell at your group when someone forgets a button and know which one it is.
+- Markers for each orb, so the throwers know exactly where to be when waiting for one.
 
-✔️ The **doors** have been **numbered** to show where in the typical TC cheese each button lies, as well as which button wasn't hit to activate the last two doors to do the final run and complete TC.
+<!-- ========== Dhuum ========== -->
+<h3>Dhuum</h3>
 
-### Xera:
+<!-- Greens -->
+<h4>Green Circles</h4>
 
-✔️ **Tanking Markers** are provided to show where the tank must go for phase 2. These tanking markers assume you can meet the DPS check to stay in middle in phase 1 (else you just go to marker #3).
+- Markers for each green, categorized by whether you're green 1/2/3.<br>
+- Pressing "F" on a marker will make it dissapear (so you can focus on the next one).<br>
+- Reload the marker pack to re-show the markers.
 
-## Bastion of the Penitent:
+<!-- Death AoE -->
+<h4>Death AoE</h4>
 
-<details>
-<summary><b>Future Features</b></summary>
-- Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
-<br>
-- So something I've put some work into in my spare time are the <b>locations of cairn greens</b> for all four phases. Right now I have all of phase 1 noted down, but the format that I'm doing it in is poor. <i>I'm waiting for a Blish behavior / feature that allows markers to have the equivalent of Taco's ranged circles around them.</i>
-<br>
-- A <b>Dispel Timer:</b> for regular and CM mode for Mursaat Overseer. <i>Right now it's currently implemented in Taco, but I'm just not a fan of how you activate it, and I'm just waiting for Blish support to tackle this again.</i>
-<br>
-- A <b>CM Timer:</b> for Blues for MO CM. <i>I'm not sold on whether this would actually be useful, so I haven't put in the time to re-implement it.</i>
-<br>
-- A <b>Regular Timer</b> for Samarog. <i>While I have it completely done and implemented for Taco, I don't have a good spot to put it, and I'd prefer to have Blish support before I tackle it again.</i>
-<br>
-- A <b>CM Timer</b> for Samarog. <i>While I have it completely done, I don't have a good spot to put it, and I'd prefer to have Blish support before I tackle it again.</i>
-<br>
-- Markers for <b>Samarog CM's Spears</b> and the order that they spawn in. <i>This needs support for markers with ranged circles around them, else they'd look terrible.</i>
-<br>
-- An <b>Unnatural Signet Timer</b> for Deimos. <i>I currently have one implemented in Taco, but I don't like the implementation, so I haven't bothered to tackle it again until Blish support comes for Timers.</i>
-</details>
+- A boundary of death rotates by the orbs showing 
+how close you can get to the center without dying.
 
-✔️ Markers showing the Rubble Piles to open **Samarog's Door** are provided (if you don't have a thief available to easily open the door).
+<!-- Timer -->
+<h4>Timer</h4>
 
-### Cairn:
+*Note: Timers are only supported in Taco.*<br>
+- Displays which green is next, based on the typical squad markers, with a 30s countdown.<br>
+- Displays whether green 1/2/3 is next.<br>
+- Displays Golem spawns starting after Dhuum becomes attackable, with a 10s countdown.<br>
+- Displays Dips, with a 45s countdown.<br>
+- Displays Soul Split, with a 40s countdown.<br>
+- This is an optional timer (run-over is required), located on the usual 'square' reaper circle.<br>
+- By default Right is enabled, but starting from the Left is also supported:<br>
+    1.) Swap comment status of Dhuum right & left versions in `locationaltimers.xml`.<br>
+    2.) Swap comment status of Dhuum right & left timer markers in `2_Raids.xml`.<br>
+    3.) Reload Taco/Blish, and it'll work. Left timer starts on the usual 'swirl' reaper circle.
 
-✔️ Simple markers are provided to show where **Agony** people go when they get it. Non-Kite and Kite strategies are supported.
 
-❔ **Timers** are only supported by Taco. This timer shows approximately when Agony is applied to the furthest player away. This timer is optional, and begins when you run over the 'start timer' marker (a bit off stack).
 
-### Samarog:
 
-✔️ A **Boundary** is displayed around the typical stack spot to show how close to the boss you can be before you begin the fight.
+<!-- ==================== MYTHWRIGHT GAMBIT ============================================================ -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Mythwright Gambit</h2>
 
-## Hall of Chains:
+<!-- ========== Conjured Amalgamate ========== -->
+<h3>Conjured Amalgamate</h3>
 
-<details>
-<summary><b>Future Features</b></summary>
-- Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
-</details>
+<!-- Sword/Shield -->
+<h4>Sword/Shield</h4>
 
-### Soulless Horror:
+- Markers showing which side the Greatsword and Shield orbs begin spawning at.
 
-✔️ **Directional Markers** are provided to help orient players as to where the walls come from.
+<!-- Boundary -->
+<h4>Boundary</h4>
 
-### Statues:
+- A boundary showing how close you can get to the boss without starting the fight.
 
-✔️ Eight **Directional Markers** are provided to mark however you want to help call out greens people need to get for Broken King.
+<!-- ========== Twin Largos ========== -->
+<h3>Twin Largos</h3>
 
-✔️ Three **Orb Spawn** Markers are provided, marking where the light orbs spawn for the throwers.
+<!-- Directional Markers -->
+<h4>Directions</h4>
 
-### Dhuum:
+- Markers on Kenut P1 platform that help guide players as to which side is Nikare & Kenut after phase end. 
+The markers shrink with the platform, have their mini's icons, and the boss's name below it.
 
-✔️ **Greens** are categorized by which green you're doing (you'll have to manually select which one you're doing in the marker category), and are numbered 1/2/3/4/5/6/7 respectively. When pressing "F" near the marker, it will dissapear until you either reload the instance or reload markers.    
-*Improved support for greens will come in the future when Blish provides the necessary behaviors and timer functionality.*
+<!-- ========== Qadim ========== -->
+<h3>Qadim</h3>
 
-✔️ A **Death AoE** rotates where you collect orbs so you know how close to the center you can get before you die.
+<!-- Pyre Markers -->
+<h4>Pyre Markers</h4>
 
-❔ **Timers** are only supported by Taco. This timer displays Green, Soul Split, and Dip timings. This timer is optional, and begins when you run over the fourth reaper that spawns (or g1's second green). A timer for groups that start on the left side is provided, and disabled by default; uncomment it in `locationaltimers.xml` for left side support; this timer starts on the sixth reaper that spawns (or g3's second green).
+- Markers for Retaliation & Protection Pyres to orient players for P1/2 phases.
 
-## Mythwright Gambit:
+<!-- Lamp Markers -->
+<h4>Lamp Path</h4>
 
-<details>
-<summary><b>Future Features</b></summary>
-- Full <b>Chest</b> support is awaiting at <i>minimum</i> a Blish behavior that resets at weekly reset.
-<br>
-- I've been playing around with a <b>Twin Largos Timer</b> for each platform/boss, but I need to do more research before I consider any implementation.
-<br>
-- Qadim <b>Portal Locations</b> for roleplay phase.
-</details>
+- Markers for the best path to take for each phase.
 
-### Conjured Amalgamate:
 
-✔️ A **Boundary** is displayed on the platform showing how close you can get to the boss before the fight begins.
 
-✔️ Markers for **Sword** and **Shield** sides of the platform are provided to help orient players for their respective collections.
 
-### Twin Largos:
+<!-- ==================== THE KEY OF AHDASHIM ========================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> The Key of Ahdashim</h2>
 
-✔️ **Directional Markers** are provided that move down with Kenut's platform to help orient players as to which boss they need to go to once Kenut reaches 50%.
+<!-- ========== Cardinal Adina ========== -->
+<h3>Cardinal Adina</h3>
 
-### Qadim:
+<!-- Directional Markers -->
+<h4>Directions</h4>
 
-✔️ **Directional Markers** are provided to help players orient themselves as to which Pyre they need to go to for phases 1/2.
+- N/S markers for each hand phase.
 
-✔️ Optimal **Lamp Paths** are displayed within the lamp to direct players through the lamp.
+<!-- Pillar Markers -->
+<h4>Pillars</h4>
 
-## The Key of Ahdashim:
+- Markers for five pillar spots that work for all four phases. 
+This assumes Pillar Buddy strategy and not Pillar Stack.
 
-### Cardinal Sabir:
+<!-- ========== Cardinal Sabir ========== -->
+<h3>Cardinal Sabir</h3>
 
-✔️ A **Boundary** is displayed to show how close you can get to the boss before you begin the fight.
+<!-- Boundary -->
+<h4>Boundary</h4>
 
-### Cardinal Adina:
+- A boundary showing how close you can get to the boss without starting the fight.
 
-✔️ **Directional Markers** are provided to help orient players as to which side of the platform they need to be on for all hand phases.
+<!-- ========== Qadim the Peerless ========== -->
+<h3>Qadim the Peerless</h3>
 
-✔️ **Pillar Markers** provide a way to place pillars in a static location (close to boss) that works for each phase.
+<!-- Pylon Numbers -->
+<h4>Pylon Order</h4>
 
-### Qadim the Peerless
+- Markers for the order of pylon destruction at 40%/30%/20%.
 
-✔️ **Pylon Markers** show in which order the Pylons will be destroyed.
+<!-- Fire AoEs -->
+<h4>Fire Placements</h4>
 
-✔️ The **Fire Markers** provide optimal fire placement spots that makes Anomalies easy to deal with for the entire fight, including sub-20%.
+- Markers for ideal fire placement at 80%/60% that allows for 1 scourge kite, 
+and gives everyone room to move for a mechanic without significant worry.
