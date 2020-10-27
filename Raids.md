@@ -303,7 +303,7 @@ and not terrible enough DPS to require edge moving more than 3 times.
 <h3>Statues of Grenth</h3>
 
 <!-- Broken King's Directional Markers -->
-<h4>BK Directions</h4>
+<h4>Broken King Directions</h4>
 
 - Markers for a commander or lieutenant to mark sections of the arena to help green circle call-outs.
 
@@ -370,6 +370,15 @@ how close you can get to the center without dying.
 
 - Markers on Kenut P1 platform that help guide players as to which side is Nikare & Kenut after phase end. 
 The markers shrink with the platform, have their mini's icons, and the boss's name below it.
+
+<!-- Timer -->
+<h4>Timer</h4>
+
+*Note: Timers are only supported in Taco.*<br>
+- Displays when the next CC will be for Nikare & Kenut P2/3.<br>
+    - First CC countdown is 20s, and starts when you land on the platform.<br>
+    - Second CC countdown is 30s, and is only relevant if the DPS check is low enough to reach it. 
+    If the DPS check is low enough, the P3 CC timer will be inaccurate.
 
 <!-- ========== Qadim ========== -->
 <h3>Qadim</h3>
