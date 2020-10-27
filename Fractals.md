@@ -25,28 +25,29 @@
 All fractals have their respective Slaying Potion & Food information provided at their relevant sections.<br>
 
 
-<!-- ==================== AETHERBLADE ================================================================= -->
+<!-- ==================== AETHERBLADE ================================================================== -->
 <h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Aetherblade</h2>
-<!-- ========== Electric Skip ========== -->
+
+<!-- ========= Electric Skip ========= -->
 <h3>Electric Skip</h3>
 
-- Once the initial group of enemies die and the door opens, 
-everyone except the skipper `/gg`'s. The skipper then teleports up (spot shown via marker), 
-runs into the hut, deactivates all panels, and `/gg`'s afterwards. 
-Doing this activates the checkpoint further up, 
-which puts everyone right in front of the laser room upon retrying. 
-This allows the entire group to quickly run into the laser room and deactivate all panels, 
-successfully progressing the fractal.
+**1.)** Kill the initial group of enemies.<br>
+**2.)** Everyone except the skipper `/gg`'s.<br>
+**3.)** Skipper teleports up in front of house.<br>
+**4.)** Skipper activates all panels (have condi clear).<br>
+**5.)** Skipper `/gg`'s.<br>
+**6.)** Everyone retries from checkpoint and activates the second set of panels. Done.
 
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a      href="https://wiki.guildwars2.com/wiki/Lightning_Flash"   >Lightning Flash</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a          href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"  >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
-    <img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a            href="https://wiki.guildwars2.com/wiki/Blink"             >Blink</a><br>
-    <img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a       href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png"     width="15" height="15"> Revenant - Attack + <a href="https://wiki.guildwars2.com/wiki/Deathstrike"       >Deathstrike</a><br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a             href="https://wiki.guildwars2.com/wiki/Shadowstep"        >Shadowstep</a>
-    </details>
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a      href="https://wiki.guildwars2.com/wiki/Lightning_Flash"   >Lightning Flash</a><br>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a          href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"  >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a            href="https://wiki.guildwars2.com/wiki/Blink"             >Blink</a><br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a       href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a><br>
+<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png"     width="15" height="15"> Revenant - Attack + <a href="https://wiki.guildwars2.com/wiki/Deathstrike"       >Deathstrike</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a             href="https://wiki.guildwars2.com/wiki/Shadowstep"        >Shadowstep</a>
+</details>
 
 
 
@@ -57,55 +58,64 @@ successfully progressing the fractal.
 <!-- ========== Initial Speed Skip ========== -->
 <h3>Initial Speed Skip</h3>
 
-- At the start of the fractal, post-cutscene, 
-the skipper stealths and places a portal close to the cultists, 
-running up the wooden path to the Leg Seal and places a portal for the group to come up instantly with the hammer.
+- A little speed skip at the beginning of the fractal that brings the hammer player instantly to the seals.<br>
+Anyone throws a portal down, runs up, and places it while the rest of the group kills the adds.
 
 <!-- ========== Wind Skip ========== -->
 <h3>Wind Skip</h3>
 
-- Once the Leg Seal's broken, 
-the skipper places a portal at the next wooden path and using whatever means at their disposal, 
-makes their way to the top and places a portal, making life a lot easier for the group.
+- Markers for portalling the group past the wind scaffolding.
 
-    <!-- ===== Profession Support ===== -->
+    <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a>. Ele only has one port, so decide which section is easiest for you to navigate.<br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a>. Guardian only has one port, so decide which section is easiest for you to navigate.<br>
-    <img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Mimic"                >Mimic</a> + <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a>.<br>
-    <img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal"   >Flesh Wurm</a>. Necro only has one port, so decide which section is easiest for you to navigate.<br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a>.<br>
+    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
+    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
+    <img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Mimic"                >Mimic</a> + <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a><br>
+    <img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal"   >Flesh Wurm</a><br>
+    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a><br>
     All applicable professions have the <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device"> White Mantle Portal Device</a> shown, with Mesmer and Thief having their profession-specific portals shown.
     </details>
 
 <!-- ========== Chest Speed Skip ========== -->
 <h3>Chest Speed Skip</h3>
 
-- Similar to the initial Speed Skip, the skipper places a portal at the Chest Seal, stealths, 
-and makes their way up to the Arm Seals while the group finishes breaking the Chest Seal, 
-portalling them up when it's broken.
+- A little speed skip to portal the group from the chest seal to the arm seal, 
+skipping the need for the whole group + hammer to run up themselves.
 
 <!-- ========== Boss Skip ========== -->
 <h3>Boss Skip</h3>
 
-- <u>Variant One</u> is standing on the marked, 
-wooden spot and aim your teleport AoE to a spot on the boss platform 
-(generally, when your AoE is more than halfway gone, you can safely port), 
-portalling the group up once you're there.
+<!-- Variant One -->
+<h4>Variant One</h4>
 
-- <u>Variant Two</u> is targeting any of the five enemies on the boss platform, 
-going to the Mistlock Singularity and teleporting up, portalling your group when you arrive.
+**1.)** Stand on the portal marker.<br>
+**2.)** Aim your teleport skill towards the bottom of the boss arena's fence.<br>
+*(tip: when the AoE is more than halfway gone, you should be good to teleport)*.<br>
+**3.)** Portal group up and instantly begin the fight.
 
-    <!-- ===== Profession Support ===== -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"    width="15" height="15"> Guardian - <a    href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a>. Variant two.<br>
-    <img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"      width="15" height="15"> Mesmer - <a      href="https://wiki.guildwars2.com/wiki/Blink"                 >Blink</a>. Variant one.<br>
-    <img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal"    >Flesh Wurm</a>. Variant one.<br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png"    width="15" height="15"> Revenant - <a    href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a>. Variant two.<br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"       width="15" height="15"> Thief - <a       href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>. Variant two.
-    </details>
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"      width="15" height="15"> Mesmer - <a      href="https://wiki.guildwars2.com/wiki/Blink"              >Blink</a><br>
+<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal" >Flesh Wurm</a><br>
+</details>
+
+<!-- Variant Two -->
+<h4>Variant Two</h4>
+
+**1.)** Target any enemy at the boss's platform.<br>
+**2.)** Go to portal marker.<br>
+**3.)** Use teleport skill.<br>
+**4.)** Portal group up and instantly begin the fight.
+
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+</details>
 
 
 
@@ -113,7 +123,10 @@ going to the Mistlock Singularity and teleporting up, portalling your group when
 <!-- ==================== MISTLOCK OBSERVATORY ======================================================== -->
 <h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Mistlock Observatory</h2>
 
-- An alternate way to do the **Jumping Puzzle** is to use Low Gravity, and it begins right above the Alchemist. Enjoy!
+<!-- ========== Jumping Puzzle ========== -->
+<h3>Low Gravity Jumping Puzzle</h3>
+
+- Markers for an alternate way to do the JP with low gravity. It starts behind the alchemist.
 
 
 
@@ -124,31 +137,33 @@ going to the Mistlock Singularity and teleporting up, portalling your group when
 <!-- ========== Close Tele Skip ========== -->
 <h3>Close Tele Skip</h3>
 
-- At the start of the fractal, put a portal by the fence, 
-target an enemy right down below at the same spot, make your way to the marker and teleport down, 
-either portalling the group there or running ahead to the final platform to portal.
+**1.)** Put portal by fence at the start of the fractal.<br>
+**2.)** Target an enemy below you.<br>
+**3.)** Walk down the ramp, and teleport down at the marker.<br>
+**4.)** Either portal the group there, or run ahead to final platform and portal.
 
-    <!-- ===== Profession Support ===== -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
-    </details>
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+</details>
 
 <!-- ========== Far Tele Skip ========== -->
 <h3>Far Tele Skip</h3>
 
-- Once you enter the fractal, throw a portal down by the fence, make your way to the bridge, 
-target a dredge at the final platform, and teleport down (from the marked spot) to the dredge, 
-placing a portal so the group can clear the adds and proceed.
+**1.)** Put portal by fence at the start of the fractal.<br>
+**2.)** Run down the ramp and to the bridge.<br>
+**3.)** Target an enemy below, and keep running, making a left at the end of the bridge.<br>
+**4.)** Teleport down and portal the group to the final platform.
 
-    <!-- ===== Profession Support ===== -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
-    </details>
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+</details>
 
 
 
@@ -159,8 +174,7 @@ placing a portal so the group can clear the adds and proceed.
 <!-- ========== Dredge Spawn Points ========== -->
 <h3>Dredge Spawn Points</h3>
 
-- The spawn locations for the dredge suits that spawn at 100%/60%/0% 
-are marked to appropirately stack and kill them ASAP.
+- Markers for each spawn location of the Dredge Suits at 100%/60%/0%.
 
 
 
@@ -171,24 +185,22 @@ are marked to appropirately stack and kill them ASAP.
 <!-- ========== Watchwork Knight Spawns ========== -->
 <h3>Watchwork Knight Spawns</h3>
 
-- The spawn locations for the Watchwork Knights during the MAMA fight at 75%/50%/25% 
-are marked to appropirately stack and kill them ASAP.
+- Markers for each spawn location of the Watchwork Knights during MAMA at 75%/50%/25%.
 
 <!-- ========== Siax Directions ========== -->
 <h3>Siax Directional Markers</h3>
 
-- Directional markers are provided to help orient players for the CM 66%/33% phases.
+- N/S/E/W markers to help orient players during CM's 66%/33% phases.
 
 <!-- ========== Ensolyss' Orbs ========== -->
 <h3>Ensolyss' Orbs</h3>
 
-- The locations of the 66%/33% capture points are marked to quickly and effectively spread out when Ensolyss phases.
+- Markers for the locations of the capture points for 66%/33% phases.
 
 <!-- ========== Ensolyss' North ========== -->
 <h3>Ensolyss' North</h3>
 
-- The North direction is marked because at 15%, Ensolyss moves in a northernly direction, 
-allowing players to better place AoEs and position themselves for maximum DPS uptime.
+- A marker noting where North is, to help players position themselves and their AoEs for maximum DPS uptime.
 
 
 
@@ -199,14 +211,16 @@ allowing players to better place AoEs and position themselves for maximum DPS up
 <!-- ========== Artsariiv's Skip ========== -->
 <h3>Artsariiv's Skip</h3>
 
-- During the ball mini-game (post-miniboss 75%), the skipper places a portal down, climbs the mountain, 
-and uses their SAK at the marked spot to teleport straight to Artsariiv's platform, 
-placing a portal after arriving to instantly start the fight.
+**1.)** Place portal down at first mini-boss encounter (or ball mini-game).<br>
+**2.)** Climb the back mountain to the top.<br>
+**3.)** Jump and SAK slightly to the right of Artsariiv's arena.<br>
+**4.)** Portal the group to the boss after the ball mini-game is completed.<br>
+*Note: This <b>is</b> faster than doing it normally, but you forfeit precast + singularity.*
 
 <!-- ========== Arkk Directional Markers ========== -->
 <h3>Arkk Directions</h3>
 
-- Directional markers are provided to help orient players for the orbs at 80%/50%/30%.
+- N/S/E/W markers to orient players for Arkk's orb phases at 80%/50%/30%.
 
 
 
@@ -217,7 +231,7 @@ placing a portal after arriving to instantly start the fight.
 <!-- ========== Chest Spawn Markers ========== -->
 <h3>Chest Spawns</h3>
 
-- Each chest location in the final area is marked, to stack and prepare portals accordingly.
+- Markers for both chest spawns in the final area.
 
 
 
@@ -228,10 +242,10 @@ placing a portal after arriving to instantly start the fight.
 <!-- ========== Path Skip ========== -->
 <h3>Path Skip</h3>
 
-- Using either a tonic or class-specific abilities, 
-from the beginning of the fractal you can skip the entire run down to the boss and simply port the group to the boss instead.
+- Markers showing how to skip the majority of the run to the boss. 
+It begins to the left of the initital wooden bridge.
 
-    <!-- ===== Profession Support ===== -->
+    <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
     <i>This skip currently only supports non-tonic ways to complete the skip, and as such only supports the following classes:</i><br>
@@ -244,7 +258,7 @@ from the beginning of the fractal you can skip the entire run down to the boss a
 <!-- ========== Colossus Spawns ========== -->
 <h3>Colossus Spawns</h3>
 
-- All ten spawn locations for Jade Colossus are marked to assist in killing them ASAP.
+- Markers for each Jade Colossus spawn.
 
 
 
@@ -270,7 +284,7 @@ from the beginning of the fractal you can skip the entire run down to the boss a
 Keep in mind that the waterfall <i>does</i> have physics, 
 and some leaps need to go around while others are powerful enough to ignore it.
 
-    <!-- ===== Profession Support ===== -->
+    <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
     <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"  width="15" height="15"> Engineer - <a  href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
@@ -292,7 +306,7 @@ and some leaps need to go around while others are powerful enough to ignore it.
 
 - Markers showing how to skip the rock wall behind the third boss.
 
-    <!-- ===== Profession Support ===== -->
+    <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
     <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"    >Rocket Boots</a><br>
@@ -314,8 +328,8 @@ and some leaps need to go around while others are powerful enough to ignore it.
 <!-- ========== Traps ========== -->
 <h3>Traps</h3>
 
-- While toggled off by default, every single trap is marked based on the area they're in, 
-marked by the kind of trap it is.
+- While toggled off by default, every trap is marked based on the area they're in, 
+and by the kind of trap it is.
 
 
 
@@ -326,12 +340,12 @@ marked by the kind of trap it is.
 <!-- ========== Maze Panels ========== -->
 <h3>Maze Panels</h3>
 
-- Each panel is marked to show their order of activation.
+- Markers for each panel, showing the order of activation.
 
 <!-- ========== Subject 6 Portal ========== -->
 <h3>Subject 6 Portal</h3>
 
-- A portal marker is provided to quickly teleport the group from the Apartments to Subject 6.
+- A little speed skip to quickly bring the group from Apartments to Subject 6.
 
 
 
@@ -342,8 +356,7 @@ marked by the kind of trap it is.
 <!-- ========== 2nd Sandblinder Skip ========== -->
 <h3>2nd Sandblinder Skip</h3>
 
-- A simple way to get to the second sandblinder (while the first group is killing the first) 
-is marked to quickly portal the group from the first to the second.
+- Markers showing how to skip & portal to the second sandblinder while the group kills the first. 
 
 
 
@@ -354,10 +367,9 @@ is marked to quickly portal the group from the first to the second.
 <!-- ========== Old Tom Skip ========== -->
 <h3>Old Tom Skip</h3>
 
-- When arriving at the stairs, a marker is shown on the ceiling to teleport to, 
-portalling the group up and fighting Old Tom ASAP.
+- Markers showing how to skip the stairs + panel section and portal the group straight to Old Tom.
 
-    <!-- ===== Profession Support ===== -->
+    <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
     <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
@@ -370,30 +382,35 @@ portalling the group up and fighting Old Tom ASAP.
 <!-- ========== Harpy Skip ========== -->
 <h3>Harpy Skip</h3>
 
-<!-- ===== JP Variant ===== -->
+<!-- JP Variant -->
 <h4>Jumping Puzzle Variant</h4>
 
-- This variant begins to the right of Old Tom's entrance, 
-and several markers are provided to guide players on how to do it.<br>
-*This variant supports class-specific skips within this variant, though all classes are supported.*
+**1.)** Go to the right of Old Tom's entrance.<br>
+**2.)** Climb the rocks, getting high enough to jump to the main structure.<br>
+*Note: Some classes don't need to climb as high and can instead use leaps to get on the main structure.*<br>
+**3.)** Climb even further up until you reach the next floor.<br>
+**4.)** Run all the way to where you'd normally access the area to get the checkpoint.<br>
+**5.)** Entire group `/gg`'s to get up and complete the fractal.
 
-<!-- ===== Leap Variant ===== -->
+<!-- Leap Variant -->
 <h4>Leap Variant</h4>
 
-- This variant begins to the left of Old Tom's entrance; stand on the marker, 
-and leap past the above cube to land on the very edge of the marked platform, 
-which leads right to the next checkpoint.
+**1.)** Go to the left of Old Tom's entrance.<br>
+**2.)** Reach the top of the incline, and inch to the left edge.<br>
+**3.)** Leap across to the marker.<br>
+**4.)** Climb the terrain up, activating the checkpoint as you do.<br>
+**5.)** Entire group `/gg`'s to get up and complete the fractal.
 
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
-    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
-    <img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a> (jump + skill use)<br>
-    <img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Swoop"           >Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
-    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
-    </details>
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+<img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
+<img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
+<img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a><br>
+<img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Swoop"           >Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
+<img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
+</details>
 
 
 
@@ -404,23 +421,28 @@ which leads right to the next checkpoint.
 <!-- ========== Button Skip ========== -->
 <h3>2nd Button Skip</h3>
 
-- The skipper puts a portal down at the start, makes their way right and leaps to the ramp (for the second button). 
-Once they're at the top, they target a dredge in the big cage, go to the second button, and teleport to that dredge, 
-portalling the group directly inside.
+**1.)** Place a portal at the beginning.<br>
+**2.)** Climb to the right, make your way to the first tunnel you see to your right, 
+and climb to the highest point along the tunnel's right edge.<br>
+**3.)** Leap to the ramp up.<br>
+*Note: Some classes can't do both parts of this skip, so place the portal here if you can't do the next steps.*
+**4.)** Run up the ramp and target an enemy in the circular cage.<br>
+**5.)** Run to the button, and teleport to the selected enemy.<br>
+**6.)** Portal the group inside, and complete the section.
 
-    <!-- ===== Profession Support ===== -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
-    Partial completions (easy second button) can be completed by classes with reliable leaps, 
-    and by every class if the player has the Feline Tonic.
-    </details>
+<!-- Profession Support -->
+<details>
+<summary><b>Profession Support</b></summary>
+<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
+Partial completions (easy second button) can be completed by classes with reliable leaps, 
+and by every class if the player has the Feline Tonic.
+</details>
 
 <!-- ========== Bucket Boundaries ========== -->
 <h3>Bucket Boundaries</h3>
 
-- Boundaries for the Bucket's AoE in the final boss fight are provided to know when it's safe to dump.
+- A boundary for each bucket AoE in the final boss fight is provided to knkow when it's safe to dump.
 
 
 
@@ -431,13 +453,13 @@ portalling the group directly inside.
 <!-- ========== Burning Oil Boundary ========== -->
 <h3>Burning Oil Boundary</h3>
 
-- A boundary for the burning oils at the start of the fractal is provided to show where it's safe to kill the oils.
+- A boundary for Dulfy's burning oils is provided, showing where the oils won't trigger and dump on you.
 
 <!-- ========== Barricade Skip ========== -->
 <h3>Barricade Skip</h3>
 
-- Once you defeat Dulfy and the gate opens, 
-jump on the terrain around the Mistlock Singularity and follow the markers to get to the closest gate and portal your group there.
+- Markers showing how to skip to the courtyard if the easiest path isn't available. 
+Begins to the right of the singularity.
 
 
 
@@ -448,13 +470,10 @@ jump on the terrain around the Mistlock Singularity and follow the markers to ge
 <!-- ========== Bounder Skip ========== -->
 <h3>Boulder Skip</h3>
 
-- At the beginning of the fractal, the skipper places a portal towards the edge of the cliff, 
-and makes their way down to the next area, 
-portalling the group down when the group kills enough grawl to progress the fractal.
+- A little speed skip where one person runs ahead to the next area and ports the group over after the grawl event finishes.
 
 <!-- ========== Cliff Fall ========== -->
 <h3>Cliff Fall</h3>
 
-- Once the shaman phases at 25%, one person falls down the cliff at the far right, 
-jumping on the lava until they reach the final boss platform, 
-activating the final checkpoint where it's safe to `/gg` and fight the boss.
+- Markers showing a safe way down the cliff post-shaman P1 to activate the checkpoint, 
+allowing the group to `/gg` to the last checkpoint and kill the final boss.
