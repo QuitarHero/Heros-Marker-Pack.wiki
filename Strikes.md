@@ -1,55 +1,99 @@
-## Contents
-> 1. [**Icebrood Construct**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-construct)
-> 2. [**Fallen Kodan**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fallen-kodan)
-> 3. [**Fraenir of Jormag**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fraenir-of-jormag)
-> 4. [**Boneskinner**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#boneskinner)
-> 5. [**Whisper of Jormag**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#whisper-of-jormag)
-> 6. [**Cold War**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#cold-war)
+<h1>Strikes</h1>
 
-## Icebrood Construct:
+> 1. [**Icebrood Construct**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-icebrood-construct)
+> 2. [**Fallen Kodan**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-fallen-kodan)
+> 3. [**Fraenir of Jormag**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-fraenir-of-jormag)
+> 4. [**Boneskinner**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-boneskinner)
+> 5. [**Whisper of Jormag**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-whisper-of-jormag)
+> 6. [**Cold War**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-cold-war)
 
-✔️ **Stack Markers** are provided for each phase:
- - For **Phase 1**, you start at the **1** dot that's closest to the west, and rotate counter-clockwise. Reason being these spots provide the highest flank and scholar uptime.    
- - For **Phase 2**, it entirely depends where in his animation chain he phases, but the rule is you want to be on the **2** marker that's behind him when he phases at 50%, then rotate clockwise each "rotation". This spot ensures nobody is hit by any of his half-arena AoEs, as well as minimizing damage to the group.
+---
 
-## Fallen Kodan:
+<!-- ==================== ICEBROOD CONSTRUCT ========================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Icebrood Construct</h2>
 
-✔️ A **Boundary** is displayed to show how close you can get to the boss before you begin the fight.
+<!-- ========== Stack Markers ========== -->
+<h3>Stack Markers</h3>
 
-✔️ Markers for **Boss Positions** are provided to show where each Kodan goes every ~30s.
-
-## Fraenir of Jormag:
-
-✔️ A **Boundary** is displayed to show how close you can get to the boss before you begin the fight.
-
-✔️ A **Boss Marker** is displayed in the center of the arena, showing the safest place to be for pretty much the entire fight.
-
-✔️ A **IC Marker** is displayed a bit away from the center of the arena, showing the safest place to be for phases 1 and 2 of the IC phase. If the CC fails, then you will need to rotate counter-clockwise 90 degrees. If Phase 2 DPS is low enough where you don't kill IC within two arm sweeps, you will need to move to your right a little bit to avoid being hit by his third arm sweep.
-
-## Boneskinner:
-
-✔️ A **Boundary** is displayed to show how close you can get to the boss before you begin the fight.
-
-✔️ Four **Grasp Markers** are displayed to show general spots to stack and place the Grasp AoEs.
-
-✔️ Each **Torch** is **numbered** in regards to the general order that they're destroyed. Torch destruction is HP percentage based, so a decent group will get out-of-order Torch destructions.
-
-## Whisper of Jormag:
-
-✔️ **Directional Markers** are displayed to help orient players throughout the fight.
-
-## Cold War:
-
-✔️ A **Boundary** is displayed to show how close you can get to the encounter before you begin the fight.
-
-✔️ The **champion Spawn** marker shows where champions will spawn during the 8 minute add phase.
-
-✔️ The **Boss Spawn** marker shows where the boss will spawn once the timer expires.
+- Each phase has an optimal spot to stack:<br>
+    - <u>Phase 1:</u> Start at the westmost **1** dot, and rotate counter-clockwise each rotation.
+    - <u>Phase 2:</u> At 50%, you begin at the **2** dot that's behind IC, and rotate clockwise each rotation.
 
 
 
 
+<!-- ==================== FALLEN KODAN ================================================================ -->
+<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Fallen Kodan</h2>
+
+<!-- ========== Boundary ========== -->
+<h3>Boundary</h3>
+
+- A boundary showing how close you can get to the bosses without starting the fight.
+
+<!-- ========== Boss Positions ========== -->
+<h3>Boss Positions</h3>
+
+- Markers for where each boss goes every 'phase'.
 
 
 
 
+<!-- ==================== FRAENIR OF JORMAG =========================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Fraenir of Jormag</h2>
+
+<!-- ========== Boundary ========== -->
+<h3>Boundary</h3>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- ========== Stack Markers ========== -->
+<h3>Stack Markers</h3>
+
+- Markers showing where to stack when fighting the Fraenir himself, and IC.
+
+
+
+
+<!-- ==================== BONESKINNER ================================================================= -->
+<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Boneskinner</h2>
+
+<!-- ========== Boundary ========== -->
+<h3>Boundary</h3>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- ========== Torch Markers ========== -->
+<h3>Torch Markers</h3>
+
+- Markers for the general order of torch destruction.<br>
+Each torch is paired as such: 1/2, 3/4, 5/6.<br>
+Boneskinner will pick one or the other when reaching health thresholds. If DPS is high enough, 
+he will skip a pair and move on to the next, but higher DPS also creates irregularities. 
+As such, these markers are disabled by default.
+
+
+
+
+<!-- ==================== WHISPER OF JORMAG =========================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Whisper of Jormag</h2>
+
+<!-- ========== Directions ========== -->
+<h3>Directional Markers</h3>
+
+- N/S/E/W markers to help orient players towards WoJ's location.
+
+
+
+
+<!-- ==================== COLD WAR ==================================================================== -->
+<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Cold War</h2>
+
+<!-- ========== Boundary ========== -->
+<h3>Boundary</h3>
+
+- A boundary showing how close you can get to the encounter area without starting the event.
+
+<!-- ========== Champ & Boss Spawns ========== -->
+<h3>Champ & Boss Spawns</h3>
+
+- Markers showing where champions spawn in the pre-phase, and where the boss will spawn when the timer ends.
