@@ -8,11 +8,7 @@
 
 **2.)** Extract it to its own folder.
 
-**3.)** Download the latest version of the 
-[Markers and Paths Module](https://github.com/blish-hud/Blish-HUD/releases/download/v0.6.1/Community.Modules_Extract.to.Modules.Folder.zip).
-
-**4.)** Put the module in `/Documents/Guild Wars 2/addons/blishhud/modules`. 
-If the directory doesn't exist, either run Blish HUD or make it yourself.
+**3.)** Grab the latest version of the Markers and Paths module from the Module Repo
 
 **5.)** Download the latest version of my 
 [marker pack](https://github.com/QuitarHero/Heros-Marker-Pack/releases).
