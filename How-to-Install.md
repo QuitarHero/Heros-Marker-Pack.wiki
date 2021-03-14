@@ -4,7 +4,7 @@
 <h2>Marker Pack Instructions</h2>
 
 **1.)** Download the latest version of 
-[Blish HUD](https://github.com/blish-hud/Blish-HUD/releases/download/v0.6.1/Blish.HUD.0.6.1.zip).
+[Blish HUD](https://github.com/blish-hud/Blish-HUD/releases/download/v0.7.0/Blish.HUD.0.7.0.zip).
 
 **2.)** Extract it to its own folder.
 
