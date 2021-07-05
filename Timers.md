@@ -1,5 +1,26 @@
 <h1>Timers</h1>
 
+> 0. [**Info / Key**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#info--key)    
+> 1. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#-spirit-vale)    
+> a. [Sabetha - All Cannons](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#sabetha---all-cannons)    
+> b. [Sabetha - 1/3 Cannon](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#sabetha---13-cannon-all--skip-south)    
+> c. [Sabetha - 2/4 Cannon](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#sabetha---24-cannon-all--skip-east)    
+> 2. [**Salvation Pass**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#-salvation-pass)    
+> a. [Slothasor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#slothasor)    
+> b. [Matthias](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#matthias)    
+> 3. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#-bastion-of-the-penitent)    
+> a. [Cairn - All Agony](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#cairn---all-agony)    
+> b. [Cairn - Specific Agony](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#cairn---specific-agony)    
+> c. [Mursaat Overseer - Dispel](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#mursaat-overseer---dispel)    
+> d. [Mursaat Overseer - Challenge Mode](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#mursaat-overseer---challenge-mode)    
+> e. [Samarog - Spears](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#samarog---spears)    
+> f. [Samarog - Challenge Mode](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#samarog---challenge-mode)    
+> 4. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#-hall-of-chains)    
+> a. [Dhuum - Boss Attacks](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#dhuum---boss-attacks)    
+> b. [Dhuum - Golem Spawns](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#dhuum---golem-spawns)    
+> c. [Dhuum - All Greens](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#dhuum---all-greens)    
+> d. [Dhuum - Specific Greens](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers#dhuum---specific-greens)    
+
 <h2>Info / Key</h2>
 
 - There are two types of timers: Automatic and Manual.
