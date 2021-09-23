@@ -1,3 +1,5 @@
+<i>Currently removed from the pack. Will be re-added in a future update.</i>
+
 <h1>Special Forces Training Area</h1>
 
 > 1. [**Elementalist**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA#elementalist)    
