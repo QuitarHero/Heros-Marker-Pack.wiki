@@ -96,14 +96,6 @@
 
 - N/S/E/W are marked to help orient players for cannons and other mechanics.
 
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays which cannon is next (via direction; "SOUTH (1)") with a 30s countdown.<br>
-- Displays which cannoneer needs to go to which cannon.<br>
-- This timer is forced (no run-over necessary).
-
 
 
 
@@ -126,14 +118,6 @@
 - These mushroom markers respawn a bit before 1m (press "F" when eating) so you can let your group know to move.<br>
 - By default, Inner strategy is the only one enabled, with the first shroom being the only one enabled.
 
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays Mushroom spawns with a 50s countdown.<br>
-- Displays Slubling Spawns with a variable countdown, based on how long the fight goes.<br>
-- This is an optional timer (run-over is necessary), and is located on the first mushroom.
-
 <!-- ========== Bandit Trio ========== -->
 <h3>Bandit Trio</h3>
 
@@ -152,14 +136,6 @@
 <h4>Wells</h4>
 
 - Markers (Arrow/Circle/Heart/Square) for each respective well.
-
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays where corruption should go next based on well markers, with a 25s countdown.<br>
-- Displays the first four sacrifices with a 45s countdown.<br>
-- This is an optional timer (run-over is necessary), and is located in the middle of the arena.
 
 
 
@@ -248,23 +224,6 @@ and not terrible enough DPS to require edge moving more than 3 times.
 - Markers for where agonized players should go for Kite & No-Kite strategies.<br>
 - No-Kite is toggled off by default.
 
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays when agony will be applied to the next applicable, farthest player, with a 20s countdown.<br>
-- This is an optional timer (run-over is required), and is located somewhat close to the boss.
-
-<!-- ========== Mursaat Overseer ========== -->
-<h3>Mursaat Overseer</h3>
-
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays when the next shield spawns that needs to be dispelled, with a 25s countdown.<br>
-- This is an optional timer (run-over is required), and is located right behind the Dispel orb.
-
 <!-- ========== Samarog ========== -->
 <h3>Samarog</h3>
 
@@ -277,13 +236,6 @@ and not terrible enough DPS to require edge moving more than 3 times.
 <h4>Boundary</h4>
 
 - A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays when the next set of spears spawn, with a 20s countdown.<br>
-- This is an optional timer (run-over is required), and is located close to the boundary.
 
 
 
@@ -328,21 +280,6 @@ and not terrible enough DPS to require edge moving more than 3 times.
 - A boundary of death rotates by the orbs showing 
 how close you can get to the center without dying.
 
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays which green is next, based on the typical squad markers, with a 30s countdown.<br>
-- Displays whether green 1/2/3 is next.<br>
-- Displays Golem spawns starting after Dhuum becomes attackable, with a 10s countdown.<br>
-- Displays Dips, with a 45s countdown.<br>
-- Displays Soul Split, with a 40s countdown.<br>
-- This is an optional timer (run-over is required), located on the usual 'square' reaper circle.<br>
-- By default Right is enabled, but starting from the Left is also supported:<br>
-    1.) Swap comment status of Dhuum right & left versions in `locationaltimers.xml`.<br>
-    2.) Swap comment status of Dhuum right & left timer markers in `2_Raids.xml`.<br>
-    3.) Reload Taco/Blish, and it'll work. Left timer starts on the usual 'swirl' reaper circle.
-
 
 
 
@@ -370,15 +307,6 @@ how close you can get to the center without dying.
 
 - Markers on Kenut P1 platform that help guide players as to which side is Nikare & Kenut after phase end. 
 The markers shrink with the platform, have their mini's icons, and the boss's name below it.
-
-<!-- Timer -->
-<h4>Timer</h4>
-
-*Note: Timers are only supported in Taco.*<br>
-- Displays when the next CC will be for Nikare & Kenut P2/3.<br>
-    - First CC countdown is 20s, and starts when you land on the platform.<br>
-    - Second CC countdown is 30s, and is only relevant if the DPS check is low enough to reach it. 
-    If the DPS check is low enough, the P3 CC timer will be inaccurate.
 
 <!-- ========== Qadim ========== -->
 <h3>Qadim</h3>
