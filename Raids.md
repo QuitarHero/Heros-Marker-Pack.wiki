@@ -256,13 +256,6 @@ and not terrible enough DPS to require edge moving more than 3 times.
 <!-- ========== Dhuum ========== -->
 <h3>Dhuum</h3>
 
-<!-- Greens -->
-<h4>Green Circles</h4>
-
-- Markers for each green, categorized by whether you're green 1/2/3.<br>
-- Pressing "F" on a marker will make it dissapear (so you can focus on the next one).<br>
-- Reload the marker pack to re-show the markers.
-
 <!-- Death AoE -->
 <h4>Death AoE</h4>
 
