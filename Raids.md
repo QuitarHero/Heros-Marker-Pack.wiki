@@ -15,8 +15,7 @@
 > c. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
 > 4. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-bastion-of-the-penitent)    
 > a. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)      
-> b. [Mursaat Overseer](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#mursaat-overseer)    
-> c. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
+> b. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
 > 5. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-hall-of-chains)    
 > a. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
 > b. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)    
@@ -110,14 +109,6 @@
 
 - Each mushroom spawn is marked.
 
-<!-- Poison Mushrooms -->
-<h4>Poison Mushrooms</h4>
-
-- All relevant poison mushrooms are marked for each mushroom eater so they know what they should be eating.<br>
-- Four strategies are supported: Outer, Inner, Center, and Minimal Eating.<br>
-- These mushroom markers respawn a bit before 1m (press "F" when eating) so you can let your group know to move.<br>
-- By default, Inner strategy is the only one enabled, with the first shroom being the only one enabled.
-
 <!-- ========== Bandit Trio ========== -->
 <h3>Bandit Trio</h3>
 
@@ -160,7 +151,6 @@
 <h4>Rifts</h4>
 
 - Markers for each rift during the orb pushing phase.<br>
-- Toggled off by default.
 
 <!-- 1-orb Pull -->
 <h4>1-Orb Pull</h4>
@@ -222,7 +212,6 @@ and not terrible enough DPS to require edge moving more than 3 times.
 <h4>Agony Spots</h4>
 
 - Markers for where agonized players should go for Kite & No-Kite strategies.<br>
-- No-Kite is toggled off by default.
 
 <!-- ========== Samarog ========== -->
 <h3>Samarog</h3>
@@ -311,11 +300,6 @@ The markers shrink with the platform, have their mini's icons, and the boss's na
 <!-- ========== Qadim ========== -->
 <h3>Qadim</h3>
 
-<!-- Pyre Markers -->
-<h4>Pyre Markers</h4>
-
-- Markers for Retaliation & Protection Pyres to orient players for P1/2 phases.
-
 <!-- Lamp Markers -->
 <h4>Lamp Path</h4>
 
@@ -360,5 +344,5 @@ This assumes Pillar Buddy strategy and not Pillar Stack.
 <!-- Fire AoEs -->
 <h4>Fire Placements</h4>
 
-- Markers for ideal fire placement at 80%/60% that allows for 1 scourge kite, 
+- Markers for ideal fire placement at 80%/60% that allows for 1 easy scourge kite, 
 and gives everyone room to move for a mechanic without significant worry.
