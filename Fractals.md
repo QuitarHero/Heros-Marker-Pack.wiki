@@ -208,6 +208,11 @@ skipping the need for the whole group + hammer to run up themselves.
 <!-- ==================== SHATTERED OBSERVATORY ======================================================= -->
 <h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Shattered Observatory</h2>
 
+<!-- ========== Skorvald Launches ========== -->
+<h3>Skorvald Launches</h3>
+
+- Markers to aide players in reaching the next Anomaly platform quicker.
+
 <!-- ========== Artsariiv's Skip ========== -->
 <h3>Artsariiv's Skip</h3>
 
@@ -258,7 +263,7 @@ It begins to the left of the initital wooden bridge.
 <!-- ========== Colossus Spawns ========== -->
 <h3>Colossus Spawns</h3>
 
-- Markers for each Jade Colossus spawn.
+- Markers for each Jade Colossus spawn. Each marker has a spawn dot, a numerical marker, and an arrow pointing to the next spawn location. Each type of marker can be toggled in the category menu, and each marker "cluster" (Dot, Number, and Arrow) can be removed by pressing "F" on it. If removed, they will stay hidden until the fractal is re-entered.
 
 
 
@@ -328,8 +333,7 @@ and some leaps need to go around while others are powerful enough to ignore it.
 <!-- ========== Traps ========== -->
 <h3>Traps</h3>
 
-- While toggled off by default, every trap is marked based on the area they're in, 
-and by the kind of trap it is.
+- Markers showing where each trap is in the main wisp area.
 
 
 
