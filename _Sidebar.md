@@ -3,5 +3,3 @@
 - [**Fractals**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)<br>
 - [**Raids**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)<br>
 - [**Strikes**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)<br>
-- [**SFTA**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/SFTA)
-- [**Timers**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Timers)
