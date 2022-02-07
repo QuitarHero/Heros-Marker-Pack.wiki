@@ -1,5 +1,6 @@
 <h1>Raids</h1>
 
+> 0. [**Lion's Arch Aerodome**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-lions-arch-aerodome)    
 > 1. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-spirit-vale)    
 > a. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
 > b. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
@@ -16,6 +17,7 @@
 > 4. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-bastion-of-the-penitent)    
 > a. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)      
 > b. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
+> c. [Deimos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#deimos)    
 > 5. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-hall-of-chains)    
 > a. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
 > b. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)    
@@ -30,6 +32,14 @@
 > c. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
 
 ---
+
+<!-- ==================== LION'S ARCH AERODOME ================================================================= -->
+<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Lion's Arch Aerodome</h2>
+
+- Text and Numerical markers showing what and where each wing is in Lion's Arch Aerodome. They can be toggled to only show text, only show numbers in-game, only show on the minimap, and/or only show on the world map.
+
+
+
 
 <!-- ==================== SPIRIT VALE ================================================================= -->
 <h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Spirit Vale</h2>
@@ -62,12 +72,10 @@
 
 - Trails showing how close you can get and the distance needed to port to not trigger a capture point in the last section.
 
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"   width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Blink"     >Blink</a> + <a      href="https://wiki.guildwars2.com/wiki/Portal_Entre" >Portal</a><br>
-    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Shadowstep">Shadowstep</a> + <a href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
-    </details>
+<!-- Spirit Run Pressure Plates -->
+<h4>Spirit Woods Pressure Plates</h4>
+
+- Markers showing where each pressure plate is after performing the Spirit Run. <i>These markers are toggled off by default.</i>
 
 <!-- ========== Gorseval ========== -->
 <h3>Gorseval</h3>
@@ -80,7 +88,7 @@
 <!-- Spirit Spawns -->
 <h4>Spirit Spawns</h4>
 
-- Markers for each spirit spawn location during his phases.
+- Markers for each spirit spawn location during Gorseval's phases. They are split into two categories; one only showing spirit markers (via dots) in-game, and one only showing spirit markers (purple icon) on the minimap & map (<i>toggled off by default</i>).
 
 <!-- ========== Sabetha ========== -->
 <h3>Sabetha</h3>
@@ -108,6 +116,11 @@
 <h4>Mushroom Spawns</h4>
 
 - Each mushroom spawn is marked.
+
+<!-- Mushroom Paths -->
+<h4>Mushroom Paths</h4>
+
+- Markers showcasing the path to eat for each Mushroom for Inner Strat, Outer Strat, Center Strat, and Minimal Eating. Some groups may want a different path eaten, so let these markers be a guideline to follow that you then adapt to what the group wants. <i>These markers are toggled off by default.</i>
 
 <!-- ========== Bandit Trio ========== -->
 <h3>Bandit Trio</h3>
@@ -150,12 +163,12 @@
 <!-- Rifts -->
 <h4>Rifts</h4>
 
-- Markers for each rift during the orb pushing phase.<br>
+- Markers for each rift during the orb pushing phase. <i>These markers are toggled off by default.</i><br>
 
 <!-- 1-orb Pull -->
 <h4>1-Orb Pull</h4>
 
-- A single marker for one of the various spots to instantly pull the orb to in order to get an instant rift.
+- A single marker for one of the various spots to instantly pull the orb to in order to get an instant rift. <i>This marker is toggled off by default</i>
 
 <!-- ========== Twisted Castle ========== -->
 <h3>Twisted Castle</h3>
@@ -178,6 +191,11 @@
     <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"         >Savage Leap</a>
     </details>
 
+<!-- U-Turn Button Skip -->
+<h4>U-Turn Button Skip</h4>
+
+- Markers showing how to skip the door for the U-Turn button (3 statue button) if the group's taking too long.
+
 <!-- Buttons -->
 <h4>Buttons</h4>
 
@@ -197,7 +215,7 @@ noting which button is through which door, and what buttons are required for the
 
 - Markers noting where the tank should be going when moving to an edge. 
 This assumes enough DPS for no edge tank P1, 
-and not terrible enough DPS to require edge moving more than 3 times.
+and not low enough DPS to require edge moving more than 3 times.
 
 
 
@@ -211,20 +229,34 @@ and not terrible enough DPS to require edge moving more than 3 times.
 <!-- Agony Markers -->
 <h4>Agony Spots</h4>
 
-- Markers for where agonized players should go for Kite & No-Kite strategies.<br>
+- Markers for where agonized players should go for Kite & No-Kite strategies. <i>No-Kite Strategy markers are toggled off by default.</i><br>
 
 <!-- ========== Samarog ========== -->
 <h3>Samarog</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how close you can get to the boss without starting the fight.
 
 <!-- Rubble Piles -->
 <h4>Rubble Piles</h4>
 
 - Markers showing where the four rubble piles are to open Samarog's Door.
 
-<!-- Boundary -->
-<h4>Boundary</h4>
+<!-- CM Spear Locations -->
+<h4>CM Spear Locations</h4>
 
-- A boundary showing how close you can get to the boss without starting the fight.
+- Markers showing where each spear will land when doing Samarog CM. <i>These markers are toggled off by default.</i>
+
+<!-- ========== Deimos ========== -->
+<h3>Deimos</h3>
+
+<!-- Boundary -->
+
+- A boundary showing how close you can get to Saul without starting the fight. This boundary is split into two:<br>
+    - The first only displays a boundary around the area most groups wait around to begin the fight.<br>
+    - The second displays a boundary around the entire arena. <i>This boundary is toggled off by default.</i>
 
 
 
@@ -246,7 +278,7 @@ and not terrible enough DPS to require edge moving more than 3 times.
 <!-- Broken King's Directional Markers -->
 <h4>Broken King Directions</h4>
 
-- Markers for a commander or lieutenant to mark sections of the arena to help green circle call-outs.
+- Markers for a commander or lieutenant to mark sections of the arena to help green circle call-outs. <i>These markers are toggled off by default.</i>
 
 <!-- Darkness Orbs -->
 <h4>Darkness Orbs</h4>
@@ -274,7 +306,9 @@ how close you can get to the center without dying.
 <!-- Sword/Shield -->
 <h4>Sword/Shield</h4>
 
-- Markers showing which side the Greatsword and Shield orbs begin spawning at.
+- Markers showing which side the Greatsword and Shield orbs begin spawning at. These markers are split into two categories:<br>
+    - The first only shows markers in-game (on the ground).<br>
+    - The second only shows markers on the minimap & map. <i>These markers are toggled off by default.</i>
 
 <!-- Boundary -->
 <h4>Boundary</h4>
@@ -292,6 +326,16 @@ The markers shrink with the platform, have their mini's icons, and the boss's na
 
 <!-- ========== Qadim ========== -->
 <h3>Qadim</h3>
+
+<!-- Boundary -->
+<h4>Boundary</h4>
+
+- A boundary showing how close you can get to the boss without starting the fight.
+
+<!-- Boon Pyres -->
+<h4>Boon Pyres</h4>
+
+- Markers noting where and what each Boon Pyre is, individually toggleable.
 
 <!-- Lamp Markers -->
 <h4>Lamp Path</h4>
