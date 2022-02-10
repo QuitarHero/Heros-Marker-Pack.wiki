@@ -34,7 +34,7 @@
 ---
 
 <!-- ==================== LION'S ARCH AERODOME ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Lion's Arch Aerodome</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Lion's Arch Aerodome</h2>
 
 - Text and Numerical markers showing what and where each wing is in Lion's Arch Aerodome. They can be toggled to only show text, only show numbers in-game, only show on the minimap, and/or only show on the world map.
 
@@ -42,7 +42,7 @@
 
 
 <!-- ==================== SPIRIT VALE ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Spirit Vale</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Spirit Vale</h2>
 
 <!-- ========== Vale Guardian ========== -->
 <h3>Vale Guardian</h3>
@@ -107,7 +107,7 @@
 
 
 <!-- ==================== SALVATION PASS ============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Salvation Pass</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass</h2>
 
 <!-- ========== Slothasor ========== -->
 <h3>Slothasor</h3>
@@ -145,7 +145,7 @@
 
 
 <!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Stronghold of the Faithful</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Stronghold of the Faithful</h2>
 
 <!-- ========== Keep Construct ========== -->
 <h3>Keep Construct</h3>
@@ -180,7 +180,7 @@
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl"         >Fiery Greatsword</a><br>
+    <img src="https://assets.gw2dat.com/156629.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl"         >Fiery Greatsword</a><br>
     <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"        >Rocket Boots</a><br>
     <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"       >Leap of Faith</a><br>
     <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"       >Mirage Thrust</a><br>
@@ -221,7 +221,7 @@ and not low enough DPS to require edge moving more than 3 times.
 
 
 <!-- ==================== BASTION OF THE PENITENT ====================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Bastion of the Penitent</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bastion of the Penitent</h2>
 
 <!-- ========== Cairn ========== -->
 <h3>Cairn</h3>
@@ -262,7 +262,7 @@ and not low enough DPS to require edge moving more than 3 times.
 
 
 <!-- ==================== HALL OF CHAINS =============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Hall of Chains</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
 
 <!-- ========== Soulless Horror ========== -->
 <h3>Soulless Horror</h3>
@@ -298,7 +298,7 @@ how close you can get to the center without dying.
 
 
 <!-- ==================== MYTHWRIGHT GAMBIT ============================================================ -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Mythwright Gambit</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mythwright Gambit</h2>
 
 <!-- ========== Conjured Amalgamate ========== -->
 <h3>Conjured Amalgamate</h3>
@@ -346,7 +346,7 @@ The markers shrink with the platform, have their mini's icons, and the boss's na
 
 
 <!-- ==================== THE KEY OF AHDASHIM ========================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> The Key of Ahdashim</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> The Key of Ahdashim</h2>
 
 <!-- ========== Cardinal Adina ========== -->
 <h3>Cardinal Adina</h3>
