@@ -26,7 +26,7 @@ All fractals have their respective Slaying Potion & Food information provided at
 
 
 <!-- ==================== AETHERBLADE ================================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Aetherblade</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Aetherblade</h2>
 
 <!-- ========= Electric Skip ========= -->
 <h3>Electric Skip</h3>
@@ -41,19 +41,19 @@ All fractals have their respective Slaying Potion & Food information provided at
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a      href="https://wiki.guildwars2.com/wiki/Lightning_Flash"   >Lightning Flash</a><br>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a          href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"  >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
-<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a            href="https://wiki.guildwars2.com/wiki/Blink"             >Blink</a><br>
-<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a       href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a><br>
-<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png"     width="15" height="15"> Revenant - Attack + <a href="https://wiki.guildwars2.com/wiki/Deathstrike"       >Deathstrike</a><br>
-<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a             href="https://wiki.guildwars2.com/wiki/Shadowstep"        >Shadowstep</a>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a      href="https://wiki.guildwars2.com/wiki/Lightning_Flash"   >Lightning Flash</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a          href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"  >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"       width="15" height="15"> Mesmer - <a            href="https://wiki.guildwars2.com/wiki/Blink"             >Blink</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png"  width="15" height="15"> Necromancer - <a       href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png"     width="15" height="15"> Revenant - Attack + <a href="https://wiki.guildwars2.com/wiki/Deathstrike"       >Deathstrike</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"        width="15" height="15"> Thief - <a             href="https://wiki.guildwars2.com/wiki/Shadowstep"        >Shadowstep</a>
 </details>
 
 
 
 
 <!-- ==================== CLIFFSIDE =================================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Cliffside</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Cliffside</h2>
 
 <!-- ========== Initial Speed Skip ========== -->
 <h3>Initial Speed Skip</h3>
@@ -69,11 +69,11 @@ Anyone throws a portal down, runs up, and places it while the rest of the group 
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
-    <img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Mimic"                >Mimic</a> + <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a><br>
-    <img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal"   >Flesh Wurm</a><br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Mimic"                >Mimic</a> + <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal"   >Flesh Wurm</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a><br>
     All applicable professions have the <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device"> White Mantle Portal Device</a> shown, with Mesmer and Thief having their profession-specific portals shown.
     </details>
 
@@ -97,8 +97,8 @@ skipping the need for the whole group + hammer to run up themselves.
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"      width="15" height="15"> Mesmer - <a      href="https://wiki.guildwars2.com/wiki/Blink"              >Blink</a><br>
-<img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal" >Flesh Wurm</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"      width="15" height="15"> Mesmer - <a      href="https://wiki.guildwars2.com/wiki/Blink"              >Blink</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal" >Flesh Wurm</a><br>
 </details>
 
 <!-- Variant Two -->
@@ -112,16 +112,16 @@ skipping the need for the whole group + hammer to run up themselves.
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
-<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
 </details>
 
 
 
 
 <!-- ==================== MISTLOCK OBSERVATORY ======================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Mistlock Observatory</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Mistlock Observatory</h2>
 
 <!-- ========== Jumping Puzzle ========== -->
 <h3>Low Gravity Jumping Puzzle</h3>
@@ -132,7 +132,7 @@ skipping the need for the whole group + hammer to run up themselves.
 
 
 <!-- ==================== MOLTEN BOSS ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Molten Boss</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Molten Boss</h2>
 
 <!-- ========== Close Tele Skip ========== -->
 <h3>Close Tele Skip</h3>
@@ -145,9 +145,9 @@ skipping the need for the whole group + hammer to run up themselves.
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-<img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
-<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
 </details>
 
 <!-- ========== Far Tele Skip ========== -->
@@ -161,15 +161,15 @@ skipping the need for the whole group + hammer to run up themselves.
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-<img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
 </details>
 
 
 
 
 <!-- ==================== MOLTEN FURNACE ============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Molten Furnace</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Molten Furnace</h2>
 
 <!-- ========== Dredge Spawn Points ========== -->
 <h3>Dredge Spawn Points</h3>
@@ -180,7 +180,7 @@ skipping the need for the whole group + hammer to run up themselves.
 
 
 <!-- ==================== NIGHTMARE =================================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Nightmare</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Nightmare</h2>
 
 <!-- ========== Watchwork Knight Spawns ========== -->
 <h3>Watchwork Knight Spawns</h3>
@@ -206,7 +206,7 @@ skipping the need for the whole group + hammer to run up themselves.
 
 
 <!-- ==================== SHATTERED OBSERVATORY ======================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Shattered Observatory</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Shattered Observatory</h2>
 
 <!-- ========== Skorvald Launches ========== -->
 <h3>Skorvald Launches</h3>
@@ -231,7 +231,7 @@ skipping the need for the whole group + hammer to run up themselves.
 
 
 <!-- ==================== SIREN'S REEF ================================================================ -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Siren's Reef</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Siren's Reef</h2>
 
 <!-- ========== Chest Spawn Markers ========== -->
 <h3>Chest Spawns</h3>
@@ -242,7 +242,7 @@ skipping the need for the whole group + hammer to run up themselves.
 
 
 <!-- ==================== SOLID OCEAN ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Solid Ocean</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Solid Ocean</h2>
 
 <!-- ========== Path Skip ========== -->
 <h3>Path Skip</h3>
@@ -254,10 +254,10 @@ It begins to the left of the initital wooden bridge.
     <details>
     <summary><b>Profession Support</b></summary>
     <i>This skip currently only supports non-tonic ways to complete the skip, and as such only supports the following classes:</i><br>
-    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl" >Fiery Greatsword</a>.<br>
-    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots">Rocket Boots</a>.<br>
-    <img src="https://wiki.guildwars2.com/images/4/4f/Soulbeast_tango_icon_48px.png"    width="15" height="15"> Soulbeast - <a    href="https://wiki.guildwars2.com/wiki/Swoop"       >Swoop</a> + <a       href="https://wiki.guildwars2.com/wiki/Eternal_Bond" >Eternal Bond</a>.<br>
-    <img src="https://wiki.guildwars2.com/images/7/70/Berserker_tango_icon_48px.png"    width="15" height="15"> Berserker - <a    href="https://wiki.guildwars2.com/wiki/Savage_Leap" >Savage Leap</a> + <a href="https://wiki.guildwars2.com/wiki/Dead_or_Alive">Dead or Alive</a>.
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl" >Fiery Greatsword</a>.<br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots">Rocket Boots</a>.<br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Soulbeast.png"    width="15" height="15"> Soulbeast - <a    href="https://wiki.guildwars2.com/wiki/Swoop"       >Swoop</a> + <a       href="https://wiki.guildwars2.com/wiki/Eternal_Bond" >Eternal Bond</a>.<br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Berserker.png"    width="15" height="15"> Berserker - <a    href="https://wiki.guildwars2.com/wiki/Savage_Leap" >Savage Leap</a> + <a href="https://wiki.guildwars2.com/wiki/Dead_or_Alive">Dead or Alive</a>.
     </details>
 
 <!-- ========== Colossus Spawns ========== -->
@@ -269,7 +269,7 @@ It begins to the left of the initital wooden bridge.
 
 
 <!-- ==================== SUNQUA PEAK ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Sunqua Peak</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Sunqua Peak</h2>
 
 <!-- ========== Platform Jumps ========== -->
 <h3>Platform Jumps</h3>
@@ -292,13 +292,13 @@ and some leaps need to go around while others are powerful enough to ignore it.
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"  width="15" height="15"> Engineer - <a  href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"  width="15" height="15"> Guardian - <a  href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"   >Leap of Faith</a><br>
-    <img src="https://wiki.guildwars2.com/images/d/df/Mirage_tango_icon_20px.png"    width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
-    <img src="https://wiki.guildwars2.com/images/1/11/Reaper_tango_icon_20px.png"    width="15" height="15"> Reaper - <a    href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png"  width="15" height="15"> Revenant - <a  href="https://wiki.guildwars2.com/wiki/Call_to_Anguish" >Call to Anguish</a><br>
-    <img src="https://wiki.guildwars2.com/images/e/e1/Daredevil_tango_icon_20px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
-    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"   width="15" height="15"> Warrior - <a   href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"  width="15" height="15"> Engineer - <a  href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"  width="15" height="15"> Guardian - <a  href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"   >Leap of Faith</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"    width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Reaper.png"    width="15" height="15"> Reaper - <a    href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png"  width="15" height="15"> Revenant - <a  href="https://wiki.guildwars2.com/wiki/Call_to_Anguish" >Call to Anguish</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Warrior.png"   width="15" height="15"> Warrior - <a   href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
     </details>
 
 <!-- ========== Elemental Skips ========== -->
@@ -314,9 +314,9 @@ and some leaps need to go around while others are powerful enough to ignore it.
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"    >Rocket Boots</a><br>
-    <img src="https://wiki.guildwars2.com/images/c/c9/Dragonhunter_tango_icon_20px.png" width="15" height="15"> DragonHunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Revenant_tango_icon_48px.png"     width="15" height="15"> Revenant - <a     href="https://wiki.guildwars2.com/wiki/Phase_Smash"     >Phase Smash</a> + Portal
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"    >Rocket Boots</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DragonHunter.png" width="15" height="15"> DragonHunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png"     width="15" height="15"> Revenant - <a     href="https://wiki.guildwars2.com/wiki/Phase_Smash"     >Phase Smash</a> + Portal
     </details>
 
 <!-- ========== Dialogue Door Skip ========== -->
@@ -328,7 +328,7 @@ and some leaps need to go around while others are powerful enough to ignore it.
 
 
 <!-- ==================== SWAMPLAND =================================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Swampland</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Swampland</h2>
 
 <!-- ========== Traps ========== -->
 <h3>Traps</h3>
@@ -339,7 +339,7 @@ and some leaps need to go around while others are powerful enough to ignore it.
 
 
 <!-- ==================== THAUMANOVA REACTOR ========================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Thaumanova Reactor</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Thaumanova Reactor</h2>
 
 <!-- ========== Maze Panels ========== -->
 <h3>Maze Panels</h3>
@@ -355,7 +355,7 @@ and some leaps need to go around while others are powerful enough to ignore it.
 
 
 <!-- ==================== TWILIGHT OASIS ============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Twilight Oasis</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Twilight Oasis</h2>
 
 <!-- ========== 2nd Sandblinder Skip ========== -->
 <h3>2nd Sandblinder Skip</h3>
@@ -366,7 +366,7 @@ and some leaps need to go around while others are powerful enough to ignore it.
 
 
 <!-- ==================== UNCATEGORIZED =============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Uncategorized</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Uncategorized</h2>
 
 <!-- ========== Old Tom Skip ========== -->
 <h3>Old Tom Skip</h3>
@@ -376,11 +376,11 @@ and some leaps need to go around while others are powerful enough to ignore it.
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/5/55/Elementalist_tango_icon_48px.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice + </a><a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
-    <img src="https://wiki.guildwars2.com/images/3/38/Mesmer_tango_icon_48px.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Blink"                >Blink</a><br>
-    <img src="https://wiki.guildwars2.com/images/e/ea/Necromancer_tango_icon_48px.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Summon_Flesh_Wurm"    >Flesh Wurm</a><br>
-    <img src="https://wiki.guildwars2.com/images/c/cd/Thief_tango_icon_48px.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice + </a><a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Blink"                >Blink</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Summon_Flesh_Wurm"    >Flesh Wurm</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a>
     </details>
 
 <!-- ========== Harpy Skip ========== -->
@@ -408,19 +408,19 @@ and some leaps need to go around while others are powerful enough to ignore it.
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-<img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
-<img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
-<img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a><br>
-<img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Swoop"           >Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
-<img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DragonHunter.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Reaper.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Ranger.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Swoop"           >Swoop</a> or <a href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap">Monarch's Leap</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Warrior.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
 </details>
 
 
 
 
 <!-- =================== UNDERGROUND FACILITY ========================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Underground Facility</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Underground Facility</h2>
 
 <!-- ========== Button Skip ========== -->
 <h3>2nd Button Skip</h3>
@@ -437,8 +437,8 @@ and climb to the highest point along the tunnel's right edge.<br>
 <!-- Profession Support -->
 <details>
 <summary><b>Profession Support</b></summary>
-<img src="https://wiki.guildwars2.com/images/f/fe/Dragonhunter_tango_icon_48px.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-<img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DragonHunter.png" width="15" height="15"> Dragonhunter - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a> + <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
+<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a> + <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
 Partial completions (easy second button) can be completed by classes with reliable leaps, 
 and by every class if the player has the Feline Tonic.
 </details>
@@ -452,7 +452,7 @@ and by every class if the player has the Feline Tonic.
 
 
 <!-- ==================== URBAN BATTLEGROUNDS ========================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Urban Battlegrounds</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Urban Battlegrounds</h2>
 
 <!-- ========== Burning Oil Boundary ========== -->
 <h3>Burning Oil Boundary</h3>
@@ -469,7 +469,7 @@ Begins to the right of the singularity.
 
 
 <!-- ==================== VOLCANIC ==================================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/e/e8/Fractals_of_the_Mists_%28achievements%29.png" width="30" height="30"> Volcanic</h2>
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Volcanic</h2>
 
 <!-- ========== Bounder Skip ========== -->
 <h3>Boulder Skip</h3>
