@@ -10,7 +10,7 @@
 ---
 
 <!-- ==================== ICEBROOD CONSTRUCT ========================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Icebrood Construct</h2>
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Icebrood Construct</h2>
 
 <!-- ========== Stack Markers ========== -->
 <h3>Stack Markers</h3>
@@ -23,7 +23,7 @@
 
 
 <!-- ==================== FALLEN KODAN ================================================================ -->
-<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Fallen Kodan</h2>
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Fallen Kodan</h2>
 
 <!-- ========== Boundary ========== -->
 <h3>Boundary</h3>
@@ -39,7 +39,7 @@
 
 
 <!-- ==================== FRAENIR OF JORMAG =========================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Fraenir of Jormag</h2>
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Fraenir of Jormag</h2>
 
 <!-- ========== Boundary ========== -->
 <h3>Boundary</h3>
@@ -55,7 +55,7 @@
 
 
 <!-- ==================== BONESKINNER ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Boneskinner</h2>
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Boneskinner</h2>
 
 <!-- ========== Boundary ========== -->
 <h3>Boundary</h3>
@@ -75,7 +75,7 @@ As such, these markers are disabled by default.
 
 
 <!-- ==================== WHISPER OF JORMAG =========================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Whisper of Jormag</h2>
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Whisper of Jormag</h2>
 
 <!-- ========== Directions ========== -->
 <h3>Directional Markers</h3>
@@ -86,7 +86,7 @@ As such, these markers are disabled by default.
 
 
 <!-- ==================== COLD WAR ==================================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/0/0f/Daily_Strike_Mission.png" width="30" height="30"> Cold War</h2>
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Cold War</h2>
 
 <!-- ========== Boundary ========== -->
 <h3>Boundary</h3>
