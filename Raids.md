@@ -63,8 +63,8 @@
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"   width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a> + <a href="https://wiki.guildwars2.com/wiki/Portal_Entre" >Portal</a><br>
-    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"        >Vault</a> + <a         href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"   width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a> + <a href="https://wiki.guildwars2.com/wiki/Portal_Entre" >Portal</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"        >Vault</a> + <a         href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
     </details>
 
 <!-- Spirit Run Trigger Lines -->
@@ -180,15 +180,15 @@
     <!-- Profession Support -->
     <details>
     <summary><b>Profession Support</b></summary>
-    <img src="https://assets.gw2dat.com/156629.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl"         >Fiery Greatsword</a><br>
-    <img src="https://wiki.guildwars2.com/images/d/dd/Engineer_tango_icon_48px.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"        >Rocket Boots</a><br>
-    <img src="https://wiki.guildwars2.com/images/5/53/Guardian_tango_icon_48px.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"       >Leap of Faith</a><br>
-    <img src="https://wiki.guildwars2.com/images/a/a9/Mirage_tango_icon_200px.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"       >Mirage Thrust</a><br>
-    <img src="https://wiki.guildwars2.com/images/3/39/Reaper_tango_icon_48px.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge"    >Death's Charge</a><br>
-    <img src="https://wiki.guildwars2.com/images/b/b5/Ranger_tango_icon_48px.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap"    >Monarch's Leap</a><br>
-    <img src="https://wiki.guildwars2.com/images/9/91/Druid_tango_icon_48px.png"        width="15" height="15"> Druid - <a        href="https://wiki.guildwars2.com/wiki/Ancestral_Grace"     >Ancestral Grace</a><br>
-    <img src="https://wiki.guildwars2.com/images/6/61/Daredevil_tango_icon_48px.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Unhindered_Combatant">Unhindered Combatant</a><br>
-    <img src="https://wiki.guildwars2.com/images/2/28/Warrior_tango_icon_48px.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"         >Savage Leap</a>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl"         >Fiery Greatsword</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"        >Rocket Boots</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"       >Leap of Faith</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"       >Mirage Thrust</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Reaper.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge"    >Death's Charge</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Ranger.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap"    >Monarch's Leap</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Druid.png"        width="15" height="15"> Druid - <a        href="https://wiki.guildwars2.com/wiki/Ancestral_Grace"     >Ancestral Grace</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Unhindered_Combatant">Unhindered Combatant</a><br>
+    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Warrior.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"         >Savage Leap</a>
     </details>
 
 <!-- U-Turn Button Skip -->
