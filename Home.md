@@ -1,5 +1,3 @@
-<h1>Home</h1>
-
 > ### Contents    
 > 1. [Description](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#description)    
 > 1. [Definitions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#definitions)    
