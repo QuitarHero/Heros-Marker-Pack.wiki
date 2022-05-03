@@ -8,12 +8,14 @@ wip ignore until this message no longer exists pls ty
 > 1. **[Captain Mai Trin]()**  
 > 1. **[Chaos]()**  
 > 1. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-cliffside)**  
+> 1. **[Deepstone]()**  
 > 1. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-mistlock-observatory)**  
 > 1. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-boss)**  
 > 1. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-furnace)**  
 > 1. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-nightmare)**  
 > 1. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-shattered-observatory)**  
 > 1. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-sirens-reef)**  
+> 1. **[Snowblind]()**  
 > 1. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-solid-ocean)**  
 > 1. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-swampland)**  
 > 1. **[Sunqua Peak](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-sunqua-peak)**
@@ -27,30 +29,23 @@ wip ignore until this message no longer exists pls ty
 <!-- ==================== AETHERBLADE ================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Aetherblade</h2>
 
-<h3>Slaying</h3>
-
-- A Slaying Marker at the beginning of the fractal.  
+- **Profession Markers** showing where to teleport to the first house in order to activate all 4 panels.    
+This supports [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), [Revenant](https://wiki.guildwars2.com/wiki/Deathstrike), and [Thief](https://wiki.guildwars2.com/wiki/Shadowstep).    
+- A **Notification Marker** within the house letting you know to `/gg` after all 4 panels are activated.    
+The checkpoint by the next set of panels in the laser maze activates after all 4 panels are activated in the initial house; `/gg` is recommended to teleport the group up there, and quickly activate the 4 panels in the laser maze before the lasers spawn.  
+- A **Slaying Marker** at the beginning of the fractal.  
 Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
 Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
-- A Slaying Marker before entering Frizz's arena.  
+- A **Slaying Marker** before entering Frizz's arena.  
 Potion: [Powerful Potion of Inquest Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Inquest_Slaying)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
 Sigil 2: [Superior Sigil of Mad Scientists](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Mad_Scientists)
 
-<h3>Electric Skip</h3>
-
-- Profession Markers showing where to teleport to the first house in order to activate all 4 panels.    
-This supports [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), [Revenant](https://wiki.guildwars2.com/wiki/Deathstrike), and [Thief](https://wiki.guildwars2.com/wiki/Shadowstep).    
-- A notification marker within the house letting you know to `/gg` after all 4 panels are activated.    
-The checkpoint by the next set of panels in the laser maze activates after all 4 panels are activated in the initial house; `/gg` is recommended to teleport the group up there, and quickly activate the 4 panels in the laser maze before the lasers spawn.
-
 <!-- ==================== AQUATIC RUINS ================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Aquatic Ruins</h2>
 
-<h3>Slaying</h3>
-
-- A Slaying Marker at the beginning of the fractal.  
+- A **Slaying Marker** at the beginning of the fractal.  
 Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
 Sigil 2: [Superior Sigil of Serpent Slaying](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Serpent_Slaying)
@@ -58,9 +53,7 @@ Sigil 2: [Superior Sigil of Serpent Slaying](https://wiki.guildwars2.com/wiki/Su
 <!-- ==================== CAPTAIN MAI TRIN ================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Captain Mai Trin</h2>
 
-<h3>Slaying</h3>
-
-- A Slaying Marker at the beginning of the fractal.  
+- A **Slaying Marker** at the beginning of the fractal.  
 Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
 Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
@@ -68,9 +61,7 @@ Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Si
 <!-- ==================== CHAOS ================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Chaos</h2>
 
-<h3>Slaying</h3>
-
-- A Slaying Marker at the beginning of the fractal.  
+- A **Slaying Marker** at the beginning of the fractal.  
 Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
 Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
@@ -78,282 +69,148 @@ Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Si
 <!-- ==================== CLIFFSIDE =================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Cliffside</h2>
 
-<h3>Slaying</h3>
-
-- A Slaying Marker at the beginning of the fractal.  
+- **Profession Markers** to portal the hammer up to the Leg Seals.  
+This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- **Profession Markers** to teleport up the wind scaffolding to either deactivate the mechanic, or portal the group up.  
+This supports [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- **Profession Markers** to portal the group from the Chest Seal to the first Arm Seal.  
+This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- **Profession Markers** to teleport to the Archdiviner's arena from the Right Arm Seal, portalling the group up.  
+This supports [Mesmer](https://wiki.guildwars2.com/wiki/Blink)+[P](https://wiki.guildwars2.com/wiki/Portal_Entre) and [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- **Profession Markers** to teleport to the Archdiviner's arena from the mistlock singularity, portalling the group up.  
+This supports [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device), [Guardian](https://wiki.guildwars2.com/wiki/Judge%27s_Intervention)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device), and [Revenant](https://wiki.guildwars2.com/wiki/Phase_Traversal)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- A **Slaying Marker** at the beginning of the fractal.  
 Potion: [Powerful Potion of Outlaw Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Outlaw_Slaying)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
 Sigil 2: [Superior Sigil of Justice](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Justice)
 
-<h3>Initial Speed Skip</h3>
+<!-- ==================== DEEPSTONE ======================================================== -->
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Deepstone</h2>
 
-- Profession markers to portal the hammer up to the Leg Seals.  
-This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
-
-<h3>Wind Skip</h3>
-
-- Profession markers to teleport up the wind scaffolding to either deactivate the mechanic, or portal the group up.  
-This supports [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
-
-<h3>Chest Speed Skip</h3>
-
-- Profession markers to portal the group from the Chest Seal to the first Arm Seal.  
-This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
-
-<!-- ========== Boss Skip ========== -->
-<h3>Boss Skip</h3>
-
-<!-- Variant One -->
-<h4>Variant One</h4>
-
-**1.)** Stand on the portal marker.<br>
-**2.)** Aim your teleport skill towards the bottom of the boss arena's fence.<br>
-*(tip: when the AoE is more than halfway gone, you should be good to teleport)*.<br>
-**3.)** Portal group up and instantly begin the fight.
-
-<!-- Profession Support -->
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"      width="15" height="15"> Mesmer - <a      href="https://wiki.guildwars2.com/wiki/Blink"              >Blink</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png" width="15" height="15"> Necromancer - <a href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal" >Flesh Wurm</a><br>
-</details>
-
-<!-- Variant Two -->
-<h4>Variant Two</h4>
-
-**1.)** Target any enemy at the boss's platform.<br>
-**2.)** Go to portal marker.<br>
-**3.)** Use teleport skill.<br>
-**4.)** Portal group up and instantly begin the fight.
-
-<!-- Profession Support -->
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
-</details>
-
-
-
+- A **Slaying Marker** at the beginning of the fractal.  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
 
 <!-- ==================== MISTLOCK OBSERVATORY ======================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Mistlock Observatory</h2>
 
-<!-- ========== Jumping Puzzle ========== -->
-<h3>Low Gravity Jumping Puzzle</h3>
-
-- Markers for an alternate way to do the JP with low gravity. It starts behind the alchemist.
-
-
-
+- **Markers** for an alternate, low-gravity way to complete the Jumping Puzzle.
 
 <!-- ==================== MOLTEN BOSS ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Molten Boss</h2>
 
-<!-- ========== Close Tele Skip ========== -->
-<h3>Close Tele Skip</h3>
-
-**1.)** Put portal by fence at the start of the fractal.<br>
-**2.)** Target an enemy below you.<br>
-**3.)** Walk down the ramp, and teleport down at the marker.<br>
-**4.)** Either portal the group there, or run ahead to final platform and portal.
-
-<!-- Profession Support -->
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png" width="15" height="15"> Revenant - <a href="https://wiki.guildwars2.com/wiki/Phase_Traversal"       >Phase Traversal</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
-</details>
-
-<!-- ========== Far Tele Skip ========== -->
-<h3>Far Tele Skip</h3>
-
-**1.)** Put portal by fence at the start of the fractal.<br>
-**2.)** Run down the ramp and to the bridge.<br>
-**3.)** Target an enemy below, and keep running, making a left at the end of the bridge.<br>
-**4.)** Teleport down and portal the group to the final platform.
-
-<!-- Profession Support -->
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png" width="15" height="15"> Guardian - <a href="https://wiki.guildwars2.com/wiki/Judge%27s_Intervention">Judge's Intervention</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"    width="15" height="15"> Thief - <a    href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet">Infiltrator's Signet</a>
-</details>
-
-
-
+- **Profession Markers** to teleport down to the second-to-last group of dredge.  
+This supports [Guardian](https://wiki.guildwars2.com/wiki/Judge%27s_Intervention)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device), [Revenant](https://wiki.guildwars2.com/wiki/Phase_Traversal)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device), and [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- **Profession Markers** to teleport down to the final group of dredge (delays aggro of second-to-last dredge enemies).  
+This supports [Guardian](https://wiki.guildwars2.com/wiki/Judge%27s_Intervention)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device) and [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Signet)+[WMPD](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).  
+- A **Slaying Marker** at the beginning of the fractal.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
 
 <!-- ==================== MOLTEN FURNACE ============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Molten Furnace</h2>
 
-<!-- ========== Dredge Spawn Points ========== -->
-<h3>Dredge Spawn Points</h3>
-
-- Markers for each spawn location of the Dredge Suits at 100%/60%/0%.
-
-
-
+- **Markers** for each Dredge Suit spawn location.  
+- A **Slaying Marker** at the beginning of the fractal.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
+- A **Slaying Marker** before the Weapons Testing arena.  
+Potion: [Powerful Potion of Dredge Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Dredge_Slaying)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Sorrow](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Sorrow)
 
 <!-- ==================== NIGHTMARE =================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Nightmare</h2>
 
-<!-- ========== Watchwork Knight Spawns ========== -->
-<h3>Watchwork Knight Spawns</h3>
-
-- Markers for each spawn location of the Watchwork Knights during MAMA at 75%/50%/25%.
-
-<!-- ========== Siax Directions ========== -->
-<h3>Siax Directional Markers</h3>
-
-- N/S/E/W markers to help orient players during CM's 66%/33% phases.
-
-<!-- ========== Ensolyss' Orbs ========== -->
-<h3>Ensolyss' Orbs</h3>
-
-- Markers for the locations of the capture points for 66%/33% phases.
-
-<!-- ========== Ensolyss' North ========== -->
-<h3>Ensolyss' North</h3>
-
-- A marker noting where North is, to help players position themselves and their AoEs for maximum DPS uptime.
-
-
-
+- **Markers** for each Watchwork Knight spawn location during MAMA CM.  
+- **Directional Markers** to orient players to Echo spawn locations in Siax CM.  
+- **Markers** where Ensolyss's capture points are in the arena.  
+- A **Directional Marker** in Ensolyss's arena for proper positioning and preparation for Ensolyss's 15% phase.  
+- A **Slaying Marker** next to MAMA's mistlock singularity.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
+- **Slaying Markers** after defeating MAMA, and at Siax's and Ensolyss's mistlock singularities.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Serpent Slaying](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Serpent_Slaying)
 
 <!-- ==================== SHATTERED OBSERVATORY ======================================================= -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Shattered Observatory</h2>
 
-<!-- ========== Skorvald Launches ========== -->
-<h3>Skorvald Launches</h3>
-
-- Markers to aide players in reaching the next Anomaly platform quicker.
-
-<!-- ========== Artsariiv's Skip ========== -->
-<h3>Artsariiv's Skip</h3>
-
-**1.)** Place portal down at first mini-boss encounter (or ball mini-game).<br>
-**2.)** Climb the back mountain to the top.<br>
-**3.)** Jump and SAK slightly to the right of Artsariiv's arena.<br>
-**4.)** Portal the group to the boss after the ball mini-game is completed.<br>
-*Note: This <b>is</b> faster than doing it normally, but you forfeit precast + singularity.*
-
-<!-- ========== Arkk Directional Markers ========== -->
-<h3>Arkk Directions</h3>
-
-- N/S/E/W markers to orient players for Arkk's orb phases at 80%/50%/30%.
-
-
-
+- **Markers** showing where to fall off during Skorvald's anomaly phases to reach the next platforms more quickly.  
+- **Markers** to portal the group straight to Artsariiv's arena from the ball minigame.  
+This forfeits the group's mistlock singularity.  
+- **Directional Markers** to orient players to orb spawns in Arkk's arena.  
+- **Slaying Markers** at Skorvald's and Artsariiv's mistlock singularities.  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
+- A **Slaying Marker** at Arkk's mistlock singularity.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
 
 <!-- ==================== SIREN'S REEF ================================================================ -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Siren's Reef</h2>
 
-<!-- ========== Chest Spawn Markers ========== -->
-<h3>Chest Spawns</h3>
+- **Markers** for each chest spawn location in the final encounter area.  
+- A **Slaying Marker** at the beginning of the fractal.  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
 
-- Markers for both chest spawns in the final area.
+<!-- ==================== SNOWBLIND ================================================================ -->
+<h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Snowblind</h2>
 
-
-
+- A **Slaying Marker** at the beginning of the fractal.  
+Potion: [Powerful Potion of Sons of Svanir Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Sons_of_Svanir_Slaying)  
+Sigil 1: [Superior Sigil of the Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night)  
+Sigil 2: [Superior Sigil of Wrath](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Wrath)
 
 <!-- ==================== SOLID OCEAN ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Solid Ocean</h2>
 
-<!-- ========== Path Skip ========== -->
-<h3>Path Skip</h3>
-
-- Markers showing how to skip the majority of the run to the boss. 
-It begins to the left of the initital wooden bridge.
-
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <i>This skip currently only supports non-tonic ways to complete the skip, and as such only supports the following classes:</i><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl" >Fiery Greatsword</a>.<br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots">Rocket Boots</a>.<br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Soulbeast.png"    width="15" height="15"> Soulbeast - <a    href="https://wiki.guildwars2.com/wiki/Swoop"       >Swoop</a> + <a       href="https://wiki.guildwars2.com/wiki/Eternal_Bond" >Eternal Bond</a>.<br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Berserker.png"    width="15" height="15"> Berserker - <a    href="https://wiki.guildwars2.com/wiki/Savage_Leap" >Savage Leap</a> + <a href="https://wiki.guildwars2.com/wiki/Dead_or_Alive">Dead or Alive</a>.
-    </details>
-
-<!-- ========== Colossus Spawns ========== -->
-<h3>Colossus Spawns</h3>
-
-- Markers for each Jade Colossus spawn. Each marker has a spawn dot, a numerical marker, and an arrow pointing to the next spawn location. Each type of marker can be toggled in the category menu, and each marker "cluster" (Dot, Number, and Arrow) can be removed by pressing "F" on it. If removed, they will stay hidden until the fractal is re-entered.
-
-
-
+- **Profession Markers** to perform a skip that nullifies the run from the beginning of the fractal to the Jade Maw's arena.  
+This supports [Berserker](https://wiki.guildwars2.com/wiki/Savage_Leap)+[DoA](https://wiki.guildwars2.com/wiki/Dead_or_Alive), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots), [Soulbeast](https://wiki.guildwars2.com/wiki/Swoop), and [Weaver](https://wiki.guildwars2.com/wiki/Fiery_Whirl). Some tonics and novelties can also perform the skip, but are currently not supported in the pack.  
+- **Markers** for each Jade Colossus spawn location. These markers can be removed for the remainder of the fractal by interacting with them.  
+- A **Slaying Marker** at the Jade Maw's mistlock singularity.  
+Potion: [Powerful Potion of Elemental Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying)  
+Sigil 1: [Superior Sigil of the Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night)  
+Sigil 2: [Superior Sigil of Elemental Slaying](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying)
 
 <!-- ==================== SUNQUA PEAK ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Sunqua Peak</h2>
 
-<!-- ========== Platform Jumps ========== -->
-<h3>Platform Jumps</h3>
-
-- Marker showing how to get on the first platform with 0 jump orbs.    
-- Markers showing how many jump orbs you need to ascend to the next platform.
-
-<!-- ========== VotM Skip ========== -->
-<h3>VotM Skip</h3>
-
-- A Choya-specific marker showing what's needed to skip the first boss, and where to aim.
-
-<!-- ========== Skimmer Leap ========== -->
-<h3>Skimmer Leap</h3>
-
-- There is a small leap optimization to be had after collecting the second skimmer baby. 
-Keep in mind that the waterfall <i>does</i> have physics, 
-and some leaps need to go around while others are powerful enough to ignore it.
-
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"  width="15" height="15"> Engineer - <a  href="https://wiki.guildwars2.com/wiki/Jump_Shot"       >Jump Shot</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"  width="15" height="15"> Guardian - <a  href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"   >Leap of Faith</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"    width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"   >Mirage Thrust</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Reaper.png"    width="15" height="15"> Reaper - <a    href="https://wiki.guildwars2.com/wiki/Death%27s_Charge">Death's Charge</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png"  width="15" height="15"> Revenant - <a  href="https://wiki.guildwars2.com/wiki/Call_to_Anguish" >Call to Anguish</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"           >Vault</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Warrior.png"   width="15" height="15"> Warrior - <a   href="https://wiki.guildwars2.com/wiki/Savage_Leap"     >Savage Leap</a>
-    </details>
-
-<!-- ========== Elemental Skips ========== -->
-<h3>Elemental Barrier Skips</h3>
-
-- Markers showing how to skip all three elemental barriers in the pre-B3 section.
-
-<!-- ========== FotM Skip ========== -->
-<h3>FotM Skip</h3>
-
-- Markers showing how to skip the rock wall behind the third boss.
-
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"    >Rocket Boots</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DragonHunter.png" width="15" height="15"> DragonHunter - <a href="https://wiki.guildwars2.com/wiki/Wings_of_Resolve">Wings of Resolve</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png"     width="15" height="15"> Revenant - <a     href="https://wiki.guildwars2.com/wiki/Phase_Smash"     >Phase Smash</a> + Portal
-    </details>
-
-<!-- ========== Dialogue Door Skip ========== -->
-<h3>Dialogue Door Skip</h3>
-
-- Markers showing how to skip past the door and make a choya leap to get to the final boss faster.
-
-
-
+- **Markers** showing how to get on the first platform without any jump boosting orbs.  
+- **Markers** showing how many orbs you actually need to ascend to the next platform.  
+- A **Marker** showing a choya-specific way to skip the first boss, and where to aim.
+- **Profession Markers** for a very small leap to save a few seconds running to the Fallen Boulders.  
+This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault), [Engineer](https://wiki.guildwars2.com/wiki/Jump_Shot), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge), [Revenant](https://wiki.guildwars2.com/wiki/Call_to_Anguish), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap).  
+- **Markers** showing how to skip each lava elemental rock barrier.  
+- **Profession Markers** showing how to skip the rock wall behind the Fury of the Mountain.  
+This supports [Dragonhunter](https://wiki.guildwars2.com/wiki/Wings_of_Resolve), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots), and [Revenant](https://wiki.guildwars2.com/wiki/Phase_Smash).  
+- **Markers** showing how to skip past the door after beating the Fury of the Mountain.  
+- A **Slaying Marker** at the beginning of the fractal.  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
+- A **Slaying Marker** at Ai's mistlock singularity (for CM).  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of the Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night)  
 
 <!-- ==================== SWAMPLAND =================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Swampland</h2>
 
-<!-- ========== Traps ========== -->
-<h3>Traps</h3>
-
-- Markers showing where each trap is in the main wisp area.
-
-
-
+- **Bouncing Markers** showing where each trap is in the main wisp area.  
+- A **Slaying Marker** at The Mossman's entrance.  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of the Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night)
 
 <!-- ==================== THAUMANOVA REACTOR ========================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Thaumanova Reactor</h2>
