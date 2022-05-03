@@ -1,87 +1,104 @@
-<h1>Fractals of the Mists</h1>
+<h1>Fractals of the Mists Features</h1>
 
+wip ignore until this message no longer exists pls ty
+
+> ### Contents
 > 1. **[Aetherblade](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-aetherblade)**  
-> 2. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-cliffside)**  
-> 3. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-mistlock-observatory)**  
-> 4. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-boss)**  
-> 5. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-furnace)**  
-> 6. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-nightmare)**  
-> 7. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-shattered-observatory)**  
-> 8. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-sirens-reef)**  
-> 9. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-solid-ocean)**  
-> 10. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-swampland)**  
-> 11. **[Sunqua Peak](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-sunqua-peak)**
-> 12. **[Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-thaumanova-reactor)**  
-> 13. **[Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-twilight-oasis)**  
-> 14. **[Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-uncategorized)**  
-> 15. **[Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-underground-facility)**  
-> 16. **[Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-urban-battlegrounds)**  
-> 17. **[Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-volcanic)**  
-
-
-----
-
-
-All fractals have their respective Slaying Potion & Food information provided at their relevant sections.<br>
-
+> 1. **[Aquatic Ruins]()**  
+> 1. **[Captain Mai Trin]()**  
+> 1. **[Chaos]()**  
+> 1. **[Cliffside](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-cliffside)**  
+> 1. **[Mistlock Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-mistlock-observatory)**  
+> 1. **[Molten Boss](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-boss)**  
+> 1. **[Molten Furnace](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-molten-furnace)**  
+> 1. **[Nightmare](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-nightmare)**  
+> 1. **[Shattered Observatory](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-shattered-observatory)**  
+> 1. **[Siren's Reef](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-sirens-reef)**  
+> 1. **[Solid Ocean](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-solid-ocean)**  
+> 1. **[Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-swampland)**  
+> 1. **[Sunqua Peak](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#-sunqua-peak)**
+> 1. **[Thaumanova Reactor](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-thaumanova-reactor)**  
+> 1. **[Twilight Oasis](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-twilight-oasis)**  
+> 1. **[Uncategorized](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-uncategorized)**  
+> 1. **[Underground Facility](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-underground-facility)**  
+> 1. **[Urban Battlegrounds](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-urban-battlegrounds)**  
+> 1. **[Volcanic](https://github.com/QuitarHero/Heros-Taco-Pack/wiki/Fractals#-volcanic)**  
 
 <!-- ==================== AETHERBLADE ================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Aetherblade</h2>
 
-<!-- ========= Electric Skip ========= -->
+<h3>Slaying</h3>
+
+- A Slaying Marker at the beginning of the fractal.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)  
+- A Slaying Marker before entering Frizz's arena.  
+Potion: [Powerful Potion of Inquest Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Inquest_Slaying)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Mad Scientists](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Mad_Scientists)
+
 <h3>Electric Skip</h3>
 
-**1.)** Kill the initial group of enemies.<br>
-**2.)** Everyone except the skipper `/gg`'s.<br>
-**3.)** Skipper teleports up in front of house.<br>
-**4.)** Skipper activates all panels (have condi clear).<br>
-**5.)** Skipper `/gg`'s.<br>
-**6.)** Everyone retries from checkpoint and activates the second set of panels. Done.
+- Profession Markers showing where to teleport to the first house in order to activate all 4 panels.    
+This supports [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), [Revenant](https://wiki.guildwars2.com/wiki/Deathstrike), and [Thief](https://wiki.guildwars2.com/wiki/Shadowstep).    
+- A notification marker within the house letting you know to `/gg` after all 4 panels are activated.    
+The checkpoint by the next set of panels in the laser maze activates after all 4 panels are activated in the initial house; `/gg` is recommended to teleport the group up there, and quickly activate the 4 panels in the laser maze before the lasers spawn.
 
-<!-- Profession Support -->
-<details>
-<summary><b>Profession Support</b></summary>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a      href="https://wiki.guildwars2.com/wiki/Lightning_Flash"   >Lightning Flash</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a          href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"  >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"       width="15" height="15"> Mesmer - <a            href="https://wiki.guildwars2.com/wiki/Blink"             >Blink</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png"  width="15" height="15"> Necromancer - <a       href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal">Flesh Wurm</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Revenant.png"     width="15" height="15"> Revenant - Attack + <a href="https://wiki.guildwars2.com/wiki/Deathstrike"       >Deathstrike</a><br>
-<img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"        width="15" height="15"> Thief - <a             href="https://wiki.guildwars2.com/wiki/Shadowstep"        >Shadowstep</a>
-</details>
+<!-- ==================== AQUATIC RUINS ================================================================== -->
+<h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Aquatic Ruins</h2>
 
+<h3>Slaying</h3>
 
+- A Slaying Marker at the beginning of the fractal.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Serpent Slaying](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Serpent_Slaying)
 
+<!-- ==================== CAPTAIN MAI TRIN ================================================================== -->
+<h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Captain Mai Trin</h2>
+
+<h3>Slaying</h3>
+
+- A Slaying Marker at the beginning of the fractal.  
+Potion: [Powerful Potion of Slaying Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
+
+<!-- ==================== CHAOS ================================================================== -->
+<h2><img src="https://assets.gw2dat.com/1228226.png" margin: 5px width="30" height="30"> Chaos</h2>
+
+<h3>Slaying</h3>
+
+- A Slaying Marker at the beginning of the fractal.  
+Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
 
 <!-- ==================== CLIFFSIDE =================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Cliffside</h2>
 
-<!-- ========== Initial Speed Skip ========== -->
+<h3>Slaying</h3>
+
+- A Slaying Marker at the beginning of the fractal.  
+Potion: [Powerful Potion of Outlaw Slaying](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Outlaw_Slaying)  
+Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
+Sigil 2: [Superior Sigil of Justice](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Justice)
+
 <h3>Initial Speed Skip</h3>
 
-- A little speed skip at the beginning of the fractal that brings the hammer player instantly to the seals.<br>
-Anyone throws a portal down, runs up, and places it while the rest of the group kills the adds.
+- Profession markers to portal the hammer up to the Leg Seals.  
+This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
 
-<!-- ========== Wind Skip ========== -->
 <h3>Wind Skip</h3>
 
-- Markers for portalling the group past the wind scaffolding.
+- Profession markers to teleport up the wind scaffolding to either deactivate the mechanic, or portal the group up.  
+This supports [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
 
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Lightning_Flash"      >Lightning Flash</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Sword_of_Justice"     >Sword of Justice</a> + <a href="https://wiki.guildwars2.com/wiki/Merciful_Intervention">Merciful Intervention</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mesmer.png"       width="15" height="15"> Mesmer - <a       href="https://wiki.guildwars2.com/wiki/Mimic"                >Mimic</a> + <a href="https://wiki.guildwars2.com/wiki/Blink">Blink</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Necromancer.png"  width="15" height="15"> Necromancer - <a  href="https://wiki.guildwars2.com/wiki/Necrotic_Traversal"   >Flesh Wurm</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Thief.png"        width="15" height="15"> Thief - <a        href="https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow">Infiltrator's Arrow</a><br>
-    All applicable professions have the <a href="https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device"> White Mantle Portal Device</a> shown, with Mesmer and Thief having their profession-specific portals shown.
-    </details>
-
-<!-- ========== Chest Speed Skip ========== -->
 <h3>Chest Speed Skip</h3>
 
-- A little speed skip to portal the group from the chest seal to the arm seal, 
-skipping the need for the whole group + hammer to run up themselves.
+- Profession markers to portal the group from the Chest Seal to the first Arm Seal.  
+This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
 
 <!-- ========== Boss Skip ========== -->
 <h3>Boss Skip</h3>
