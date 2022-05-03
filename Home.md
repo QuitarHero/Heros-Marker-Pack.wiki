@@ -20,8 +20,10 @@ Various types of Markers and Trails serve different purposes and will be referen
 - <b>Bouncing Markers</b> are icons that bounce when you're close to them.    
 - <b>Boundaries</b> are trails around an arena displaying the edge of the initial threat range (to avoid beginning the encounter early).    
 - <b>Directional Markers</b> are icons around the edges of the encounter denoting where relevant directions (N/S/E/W, etc.) are.    
+- <b>Notification Markers</b> is an informational prompt that shows up on the screen when you enter it's effective radius.    
+- <b>Profession Markers</b> are icons that only show for a specific profession or elite specialization.    
 - <b>Slaying Markers</b> are informative icons in Fractals detailing the best Slaying Sigil(s) and Enhancements to use for the relevant encounter.    
-- <b>Toggled off by default</b> are either Markers and/or Trails that are not shown to you initially. This applies to Markers and/or Trails that serve niche purposes, and are otherwise intrusive and irrelevant.    
+- <b>Toggled off by default</b> are either Markers and/or Trails that are not shown to you initially. This applies to those that serve niche purposes, and are otherwise intrusive and irrelevant.    
 
 <!-- ==================== INSTALLATION ==================================================================== -->
 <h2>Installation</h2>
