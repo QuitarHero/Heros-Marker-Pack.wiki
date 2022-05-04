@@ -23,7 +23,7 @@ Various types of Markers and Trails serve different purposes and will be referen
 - <b>Notification Markers</b> is an informational prompt that shows up on the screen when you enter it's effective radius.    
 - <b>Profession Markers</b> are icons that only show for a specific profession or elite specialization.    
 - <b>Slaying Markers</b> are informative icons in Fractals detailing the best Slaying Sigil(s) and Enhancements to use for the relevant encounter.    
-- <b>Toggled off by default</b> are either Markers and/or Trails that are not shown to you initially. This applies to those that serve niche purposes, and are otherwise intrusive and irrelevant.    
+- <b>Toggled off by default</b> are Markers and/or Trails that are not shown to you initially. This applies to those that serve niche purposes, and are otherwise intrusive and irrelevant.    
 
 <!-- ==================== INSTALLATION ==================================================================== -->
 <h2>Installation</h2>
@@ -41,4 +41,4 @@ This pack covers instanced content, such as Fractals of the Mists, Raids, Strike
 - [Fractals of the Mists](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)    
 - [Raids](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)    
 - [Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)    
-- Dungeons
+- [Dungeons](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)
