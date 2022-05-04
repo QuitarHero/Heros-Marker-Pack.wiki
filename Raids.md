@@ -1,385 +1,171 @@
-<h1>Raids</h1>
+<h1>Raid Features</h1>
 
-> 0. [**Lion's Arch Aerodome**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-lions-arch-aerodome)    
-> 1. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-spirit-vale)    
-> a. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
-> b. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
-> c. [Gorseval](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#gorseval)    
-> d. [Sabetha](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#sabetha)
-> 2. [**Salvation Pass**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-salvation-pass)    
-> a. [Slothasor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#slothasor)    
-> b. [Bandit Trio](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bandit-trio)    
-> c. [Matthias](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#matthias)
-> 3. [**Stronghold of the Faithful**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-stronghold-of-the-faithful)    
-> a. [Keep Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#keep-construct)    
-> b. [Twisted Castle](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twisted-castle)    
-> c. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
-> 4. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-bastion-of-the-penitent)    
-> a. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)      
-> b. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
-> c. [Deimos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#deimos)    
-> 5. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-hall-of-chains)    
-> a. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
-> b. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)    
-> c. [Dhuum](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#dhuum)
-> 6. [**Mythwright Gambit**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-mythwright-gambit)    
-> a. [Conjured Amalgamate](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#conjured-amalgamate)    
-> b. [Twin Largos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twin-largos)    
-> c. [Qadim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim)
-> 7. [**The Key of Ahdashim**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-the-key-of-ahdashim)    
-> a. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
-> b. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
-> c. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
-
----
+> ### Contents
+> 1. [**Lion's Arch Aerodome**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-lions-arch-aerodome)    
+> 2. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-spirit-vale)    
+> 2.1. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
+> 2.2. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
+> 2.3. [Gorseval](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#gorseval)    
+> 2.4. [Sabetha](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#sabetha)
+> 3. [**Salvation Pass**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-salvation-pass)    
+> 3.1. [Slothasor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#slothasor)    
+> 3.2. [Bandit Trio](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bandit-trio)    
+> 3.3. [Matthias](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#matthias)
+> 4. [**Stronghold of the Faithful**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-stronghold-of-the-faithful)    
+> 4.1. [Keep Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#keep-construct)    
+> 4.2. [Twisted Castle](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twisted-castle)    
+> 4.3. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
+> 5. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-bastion-of-the-penitent)    
+> 5.1. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)      
+> 5.2. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
+> 5.3. [Deimos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#deimos)    
+> 6. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-hall-of-chains)    
+> 6.1. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
+> 6.2. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)    
+> 6.3. [Dhuum](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#dhuum)
+> 7. [**Mythwright Gambit**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-mythwright-gambit)    
+> 7.1. [Conjured Amalgamate](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#conjured-amalgamate)    
+> 7.2. [Twin Largos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twin-largos)    
+> 7.3. [Qadim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim)
+> 8. [**The Key of Ahdashim**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-the-key-of-ahdashim)    
+> 8.1. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
+> 8.2. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
+> 8.3. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
 
 <!-- ==================== LION'S ARCH AERODOME ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Lion's Arch Aerodome</h2>
 
-- Text and Numerical markers showing what and where each wing is in Lion's Arch Aerodome. They can be toggled to only show text, only show numbers in-game, only show on the minimap, and/or only show on the world map.
-
-
-
+- **Markers** showing where each raid wing is in Lion's Arch Aerodome. They are toggleable between any of: Text, Numerical (in-game), Numerical (minimap), and Numerical (world map).
 
 <!-- ==================== SPIRIT VALE ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Spirit Vale</h2>
 
-<!-- ========== Vale Guardian ========== -->
 <h3>Vale Guardian</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
+- A **Boundary** around Vale Guardian, showing how close you can get before the encounter begins.  
 
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- ========== Spirit Woods ========== -->
 <h3>Spirit Woods</h3>
 
-<!-- Spirit Run Skip -->
-<h4>Spirit Run Skip</h4>
+- **Profession Markers** for how to skip the post-capture point enemies, and optimize the River Run.  
+This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault)+[P](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust)+[P](https://wiki.guildwars2.com/wiki/Portal_Entre). Other builds can also perform this skip, but do not have portalling capabilities, and are not supported as a result.  
+- **Trails** showing where in the final stretch of the River Run the last two capture points can be triggered. This is most useful to teleport past and portal the group to the final wall more quickly and safely.  
+- **Markers, toggled off by default**, show where each Pressure Plate is after performing the River Run.
 
-- Markers showing how to skip the post-capture point enemies, and optimize the river run.
-
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"   width="15" height="15"> Mirage - <a    href="https://wiki.guildwars2.com/wiki/Mirage_Thrust">Mirage Thrust</a> + <a href="https://wiki.guildwars2.com/wiki/Portal_Entre" >Portal</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png" width="15" height="15"> Daredevil - <a href="https://wiki.guildwars2.com/wiki/Vault"        >Vault</a> + <a         href="https://wiki.guildwars2.com/wiki/Shadow_Portal">Shadow Portal</a><br>
-    </details>
-
-<!-- Spirit Run Trigger Lines -->
-<h4>Spirit Run Trigger Lines</h4>
-
-- Trails showing how close you can get and the distance needed to port to not trigger a capture point in the last section.
-
-<!-- Spirit Run Pressure Plates -->
-<h4>Spirit Woods Pressure Plates</h4>
-
-- Markers showing where each pressure plate is after performing the Spirit Run. <i>These markers are toggled off by default.</i>
-
-<!-- ========== Gorseval ========== -->
 <h3>Gorseval</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
+- A **Boundary** around Gorseval, showing how close you can get before the encounter begins.  
+- **Markers, some toggled off by default**, where each Spirit spawns during Gorseval's phases. The in-game markers are visible by default, while minimap/map markers are not.
 
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- Spirit Spawns -->
-<h4>Spirit Spawns</h4>
-
-- Markers for each spirit spawn location during Gorseval's phases. They are split into two categories; one only showing spirit markers (via dots) in-game, and one only showing spirit markers (purple icon) on the minimap & map (<i>toggled off by default</i>).
-
-<!-- ========== Sabetha ========== -->
 <h3>Sabetha</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
-
-- A boundary showing how far along the bridge you can go until you start the fight.
-
-<!-- Directions -->
-<h4>Directional Markers</h4>
-
-- N/S/E/W are marked to help orient players for cannons and other mechanics.
-
-
-
+- A **Boundary** on Sabetha's bridge, showing how close you can get before the encounter begins.  
+- **Directional Markers** to help orient players for cannons and other mechanics.
 
 <!-- ==================== SALVATION PASS ============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass</h2>
 
-<!-- ========== Slothasor ========== -->
 <h3>Slothasor</h3>
 
-<!-- Mushrooms -->
-<h4>Mushroom Spawns</h4>
+- **Markers** for each edible mushroom spawn location.  
+- **Markers, toggled off by default**, showcasing typical eating paths for Inner Strat, Outer Strat, Center Strat, and Minimal Eating. When interacted with, the markers disappear and re-appear 60s later (when they respawn).  
+Different groups want different mushrooms eaten, so use these as a guideline and adapt to the group accordingly.
 
-- Each mushroom spawn is marked.
-
-<!-- Mushroom Paths -->
-<h4>Mushroom Paths</h4>
-
-- Markers showcasing the path to eat for each Mushroom for Inner Strat, Outer Strat, Center Strat, and Minimal Eating. Some groups may want a different path eaten, so let these markers be a guideline to follow that you then adapt to what the group wants. <i>These markers are toggled off by default.</i>
-
-<!-- ========== Bandit Trio ========== -->
 <h3>Bandit Trio</h3>
 
-- Each boss is marked by a numerical marker.<br>
-- Beehive and Oil stack spots have been marked.
+- **Numerical Markers** for each boss spawn location.  
+- **Markers** for extra beehives and an oil stack spot.
 
-<!-- ========== Matthias ========== -->
 <h3>Matthias</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
-
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- Wells -->
-<h4>Wells</h4>
-
-- Markers (Arrow/Circle/Heart/Square) for each respective well.
-
-
-
+- A **Boundary** showing how close you can get before the encounter begins.  
+- **Markers** in the commander style for all 4 corruption wells.
 
 <!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Stronghold of the Faithful</h2>
 
-<!-- ========== Keep Construct ========== -->
 <h3>Keep Construct</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
+- A **Boundary** showing how close you can get before the encounter begins.  
+- **Markers** for each Green Circle spawn point.  
+- **Markers, toggled off by default**, for each rift location for the orb-pushing section.  
+- A **Marker, toggled off by default**, for one of the various spots to instantly pull the orb when it spawns into a rift.
 
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- Green Circles -->
-<h4>Green Circles</h4>
-
-- Markers for each green circle after CC.
-
-<!-- Rifts -->
-<h4>Rifts</h4>
-
-- Markers for each rift during the orb pushing phase. <i>These markers are toggled off by default.</i><br>
-
-<!-- 1-orb Pull -->
-<h4>1-Orb Pull</h4>
-
-- A single marker for one of the various spots to instantly pull the orb to in order to get an instant rift. <i>This marker is toggled off by default</i>
-
-<!-- ========== Twisted Castle ========== -->
 <h3>Twisted Castle</h3>
 
-<!-- First Button Skip -->
+- **Profession Markers** on how to perform a skip to the first button.  
+This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant), [Druid](https://wiki.guildwars2.com/wiki/Ancestral_Grace), [Elementalist](https://wiki.guildwars2.com/wiki/Fiery_Whirl), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust), [Ranger](https://wiki.guildwars2.com/wiki/Monarch%27s_Leap), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap).  
+- **Markers** showing how to skip the closed door for the 3-statues door (5th button).  
+- **Markers** on each button based on the general order of acquisition. When hovered over on the [mini]map, they have a brief description of their purpose.  
+- **Markers** on relevant doors, noting where either a button lies behind, or what button is required to open it.
 
-- Markers showing how to perform the skip to the first button.
-
-    <!-- Profession Support -->
-    <details>
-    <summary><b>Profession Support</b></summary>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Elementalist.png" width="15" height="15"> Elementalist - <a href="https://wiki.guildwars2.com/wiki/Fiery_Whirl"         >Fiery Greatsword</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Engineer.png"     width="15" height="15"> Engineer - <a     href="https://wiki.guildwars2.com/wiki/Rocket_Boots"        >Rocket Boots</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Guardian.png"     width="15" height="15"> Guardian - <a     href="https://wiki.guildwars2.com/wiki/Leap_of_Faith"       >Leap of Faith</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Mirage.png"      width="15" height="15"> Mirage - <a       href="https://wiki.guildwars2.com/wiki/Mirage_Thrust"       >Mirage Thrust</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Reaper.png"       width="15" height="15"> Reaper - <a       href="https://wiki.guildwars2.com/wiki/Death%27s_Charge"    >Death's Charge</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Ranger.png"       width="15" height="15"> Ranger - <a       href="https://wiki.guildwars2.com/wiki/Monarch%27s_Leap"    >Monarch's Leap</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Druid.png"        width="15" height="15"> Druid - <a        href="https://wiki.guildwars2.com/wiki/Ancestral_Grace"     >Ancestral Grace</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/DareDevil.png"    width="15" height="15"> Daredevil - <a    href="https://wiki.guildwars2.com/wiki/Unhindered_Combatant">Unhindered Combatant</a><br>
-    <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/others/Wiki%20Pictures/Warrior.png"      width="15" height="15"> Warrior - <a      href="https://wiki.guildwars2.com/wiki/Savage_Leap"         >Savage Leap</a>
-    </details>
-
-<!-- U-Turn Button Skip -->
-<h4>U-Turn Button Skip</h4>
-
-- Markers showing how to skip the door for the U-Turn button (3 statue button) if the group's taking too long.
-
-<!-- Buttons -->
-<h4>Buttons</h4>
-
-- Markers for each button noting the general order of acquisition.
-
-<!-- Button Paths -->
-<h4>Button Paths</h4>
-
-- All relevant doors have numbers next to them, 
-noting which button is through which door, and what buttons are required for the final two doors.
-
-<!-- ========== Xera ========== -->
 <h3>Xera</h3>
 
-<!-- Tanking Markers -->
-<h4>Tanking Markers</h4>
-
-- Markers noting where the tank should be going when moving to an edge. 
-This assumes enough DPS for no edge tank P1, 
-and not low enough DPS to require edge moving more than 3 times.
-
-
-
+- **Markers** where the tank should move to when they must move to an edge of the arena.
 
 <!-- ==================== BASTION OF THE PENITENT ====================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bastion of the Penitent</h2>
 
-<!-- ========== Cairn ========== -->
 <h3>Cairn</h3>
 
-<!-- Agony Markers -->
-<h4>Agony Spots</h4>
+- **Markers, some toggled off by default**, for agonized player locations. By default, Kite Strategy markers are toggled on, and No-Kite Strategy markers are toggled off.
 
-- Markers for where agonized players should go for Kite & No-Kite strategies. <i>No-Kite Strategy markers are toggled off by default.</i><br>
-
-<!-- ========== Samarog ========== -->
 <h3>Samarog</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
+- A **Boundary**, showing how close you can get before the encounter begins.  
+- **Markers** for each of the 4 rubble piles to open Samarog's Door.  
+- **Numerical Markers toggled off by default**, for each of the 12 spear locations for Samarog CM.
 
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- Rubble Piles -->
-<h4>Rubble Piles</h4>
-
-- Markers showing where the four rubble piles are to open Samarog's Door.
-
-<!-- CM Spear Locations -->
-<h4>CM Spear Locations</h4>
-
-- Markers showing where each spear will land when doing Samarog CM. <i>These markers are toggled off by default.</i>
-
-<!-- ========== Deimos ========== -->
 <h3>Deimos</h3>
 
-<!-- Boundary -->
-
-- A boundary showing how close you can get to Saul without starting the fight. This boundary is split into two:<br>
-    - The first only displays a boundary around the area most groups wait around to begin the fight.<br>
-    - The second displays a boundary around the entire arena. <i>This boundary is toggled off by default.</i>
-
-
-
+- **Boundaries, some toggled off by default**, for how close you can get before the encounter begins. By default, only the typical waiting area is toggled on, while the rest of the arena is toggled off.
 
 <!-- ==================== HALL OF CHAINS =============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
 
-<!-- ========== Soulless Horror ========== -->
 <h3>Soulless Horror</h3>
 
-<!-- Directions -->
-<h4>Directions</h4>
+- **Directional Markers** to aide players calling wall locations and navigating around them.
 
-- N/S/E/W Markers to help players call walls and navigate around them.
-
-<!-- ========== Statues of Grenth ========== -->
 <h3>Statues of Grenth</h3>
 
-<!-- Broken King's Directional Markers -->
-<h4>Broken King Directions</h4>
+- **Markers, toggled off by default**, for a commander or lieutenant to mark sections of the arena to aide in Green Circle callouts.  
+- **Markers** for each throwing orb spawn location.
 
-- Markers for a commander or lieutenant to mark sections of the arena to help green circle call-outs. <i>These markers are toggled off by default.</i>
-
-<!-- Darkness Orbs -->
-<h4>Darkness Orbs</h4>
-
-- Markers for each orb, so the throwers know exactly where to be when waiting for one.
-
-<!-- ========== Dhuum ========== -->
 <h3>Dhuum</h3>
 
-<!-- Death AoE -->
-<h4>Death AoE</h4>
-
-- A boundary of death rotates by the orbs showing 
-how close you can get to the center without dying.
-
-
-
+- A **Boundary** when doing Green Circles, showing how close you can get to the center before you die.
 
 <!-- ==================== MYTHWRIGHT GAMBIT ============================================================ -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mythwright Gambit</h2>
 
-<!-- ========== Conjured Amalgamate ========== -->
 <h3>Conjured Amalgamate</h3>
 
-<!-- Sword/Shield -->
-<h4>Sword/Shield</h4>
+- A **Boundary** showing how close you can get before the encounter begins.
+- **Markers, some toggled off by default**, showing which side of the arena Greatswords and Shields spawn for collection. By default, in-game markers are toggled on, while [mini]map markers are toggled off.
 
-- Markers showing which side the Greatsword and Shield orbs begin spawning at. These markers are split into two categories:<br>
-    - The first only shows markers in-game (on the ground).<br>
-    - The second only shows markers on the minimap & map. <i>These markers are toggled off by default.</i>
-
-<!-- Boundary -->
-<h4>Boundary</h4>
-
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- ========== Twin Largos ========== -->
 <h3>Twin Largos</h3>
 
-<!-- Directional Markers -->
-<h4>Directions</h4>
+- **Bouncing Markers** that descend with the second platform, aiding players on which side they must glide off of.
 
-- Markers on Kenut P1 platform that help guide players as to which side is Nikare & Kenut after phase end. 
-The markers shrink with the platform, have their mini's icons, and the boss's name below it.
-
-<!-- ========== Qadim ========== -->
 <h3>Qadim</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
-
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- Boon Pyres -->
-<h4>Boon Pyres</h4>
-
-- Markers noting where and what each Boon Pyre is, individually toggleable.
-
-<!-- Lamp Markers -->
-<h4>Lamp Path</h4>
-
-- Markers for the best path to take for each phase.
-
-
-
+- A **Boundary** showing how close you can get before the encounter begins.  
+- **Markers** for the locations of all 3 Boon Pyres.  
+- **Numerical Markers** for the best Lamp path to take on each phase.
 
 <!-- ==================== THE KEY OF AHDASHIM ========================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> The Key of Ahdashim</h2>
 
-<!-- ========== Cardinal Adina ========== -->
 <h3>Cardinal Adina</h3>
 
-<!-- Directional Markers -->
-<h4>Directions</h4>
+- **Directional Markers** to orient players for the hand phases.  
+- **Markers** for 5 pillar spots that work for all 4 phases. This assumes Pillar Buddy Strategy.
 
-- N/S markers for each hand phase.
-
-<!-- Pillar Markers -->
-<h4>Pillars</h4>
-
-- Markers for five pillar spots that work for all four phases. 
-This assumes Pillar Buddy strategy and not Pillar Stack.
-
-<!-- ========== Cardinal Sabir ========== -->
 <h3>Cardinal Sabir</h3>
 
-<!-- Boundary -->
-<h4>Boundary</h4>
+- A **Boundary** showing how close you can get before the encounter begins.
 
-- A boundary showing how close you can get to the boss without starting the fight.
-
-<!-- ========== Qadim the Peerless ========== -->
 <h3>Qadim the Peerless</h3>
 
-<!-- Pylon Numbers -->
-<h4>Pylon Order</h4>
-
-- Markers for the order of pylon destruction at 40%/30%/20%.
-
-<!-- Fire AoEs -->
-<h4>Fire Placements</h4>
-
-- Markers for ideal fire placement at 80%/60% that allows for 1 easy scourge kite, 
-and gives everyone room to move for a mechanic without significant worry.
+- **Numerical Markers** for the order of pylon destruction.  
+- **Markers** for ideal fire placements, allowing for 1 easy non-deadeye kiter, in addition to providing more safe paths away from group, and alleviates the claustrophobic feeling of being trapped around fire aoe's.
