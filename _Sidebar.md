@@ -1,4 +1,5 @@
 - [**Home**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki)<br>
-- [**Fractals**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)<br>
+- [**Fractals of the Mists**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)<br>
 - [**Raids**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)<br>
-- [**Strikes**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)<br>
+- [**Strike Missions**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)<br>
+- [**Dungeons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)
