@@ -1,20 +1,22 @@
 # Raid Tracking
 
 > ### Contents
-> 1. [Summary]()
-> 1. [Progression]()    
-> 1. [Instances]()    
-> 3.1. [Full Clear instances]()    
-> 1. [Chests]()    
-> 1. [Weekly CM's]()    
-> 5.1. [Locations]()    
-> 5.2. [Troubleshooting]() 
+> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#summary)    
+> 1.1. [API Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#api-requirement)    
+> 1.2. [Restrictions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#restrictions)    
+> 1. [Progression](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#progression)    
+> 1. [Instances](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#instances)    
+> 3.1. [Full Clears](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#full-clears)    
+> 1. [Chests](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#chests)    
+> 1. [Weekly CM's](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#weekly-cms)    
+> 5.1. [Locations](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#locations)    
+> 5.2. [Troubleshooting](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#troubleshooting) 
 
 ## Summary
 
 Raid Tracking is a combination of Progression, Chest, and Weekly CM tracking, with additional Instance clarification for what you can open.    
 
-### API Requirement
+### API Requirements
 
 For Progression and Instance tracking, you will need to give Blish HUD an [API key](https://account.arena.net/applications) with the **account**, **characters**, and **progression** permissions enabled.    
 - `account` is forced upon creating any API key, but is also necessary to know which account you're on if you, for example, raid on multiple accounts.    
