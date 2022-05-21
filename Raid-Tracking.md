@@ -34,23 +34,23 @@ For Progression and Instance tracking, you will need to give Blish HUD an [API k
 ## Progression
 
 When you enter Lion's Arch Aerodome, you will see grayscale and/or colorized encounter markers next to each raid's entrance.    
-- Grayscale markers with a dark gray border display what you *haven't* completed for the week.    
-- Colorized markers with a green border display what you *have* completed for the week.    
+- [Grayscale markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1g.png) with a dark gray border display what you *haven't* completed for the week.    
+- [Colorized markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1c.png) with a green border display what you *have* completed for the week.    
 
 These markers will automatically update from grayscale to colorized based on your API information.    
-\**Dev Note: Markers are intrusive by design, and a big part of my design philosophy is creating useful, informative, and intuitive markers without becoming intrusive to the playing experience. If you feel that these markers have significantly failed in this regard, please let me know.*
 
 ## Instances
 
-In addition to grayscale and colorized markers, some grayscale markers have a blue border around them. This signifies which encounter you can currently open for others. The instance blue border markers automatically update and adapt to your raid progression with your API key.
+In addition to grayscale and colorized markers, some grayscale markers have a blue border around them. This signifies which encounter you can currently open for others. The blue border markers automatically update and adapt to your raid progression with your API key.
 
 ### Full Clears
 
-Part of knowing what you can open to others also includes Fully Cleared instances. With the feature enabled, an additional marker to the right side of each raid's entrance will be displayed. These markers will be grayscale until every raid encounter of the specific wing is completed, where it will then turn into a colorized marker with a blue border around it.
+Part of knowing what you can open to others also includes Fully Cleared instances. With the feature enabled, an additional marker to the right side of each raid's entrance will be displayed. These markers will be [grayscale](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCg.png) until every raid encounter of the specific wing is completed, where it will then turn into a [colorized](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCc.png) marker with a blue border around it.
 
 ## Chests
 
-In most raids, there are small, additional chests that you can loot. With the feature enabled, when you loot a chest, it's respective small chest icon in Lion's Arch Aerodome will update from a closed chest icon, to an opened chest icon. These icons can be found at the top left and right of each raid's entrance. While in a raid instance, there are minimap and map chest icons. When hovered over, it tells you which chest it corresponds to in LAA, and the markers will disappear when the respective chest is looted.
+In most raids, there are small, additional chests that you can loot. With the feature enabled, when you loot a chest, it's respective small chest icon in Lion's Arch Aerodome will update from <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/ChestC.png" width="15" height="15" alt="Closed Chest icon"/> to <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/ChestO.png" width="15" height="15" alt="Opened Chest icon"/>. These icons can be found at the top left and right of each raid's entrance.    
+While in a raid instance, there are minimap and map chest icons. When hovered over, it tells you which chest it corresponds to in LAA, and the markers will disappear when the respective chest is looted.
 
 ## Weekly CM's
 
