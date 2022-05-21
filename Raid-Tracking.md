@@ -1,7 +1,5 @@
 # Raid Tracking
 
-aaaaaaaahhhhhhhhhhhhhh it's not done oh no pls don't look
-
 > ### Contents
 > 1. [Summary]()
 > 1. [Progression]()    
@@ -9,7 +7,8 @@ aaaaaaaahhhhhhhhhhhhhh it's not done oh no pls don't look
 > 3.1. [Full Clear instances]()    
 > 1. [Chests]()    
 > 1. [Weekly CM's]()    
-> 1. [Troubleshooting]()    
+> 5.1. [Locations]()    
+> 5.2. [Troubleshooting]() 
 
 ## Summary
 
@@ -54,11 +53,27 @@ While in a raid instance, there are minimap and map chest icons. When hovered ov
 
 ## Weekly CM's
 
+Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png) will appear in Lion's Arch Aerodome, on top of the encounter's marker. Once 5 markers have been interacted with, the other 8 will disappear for the rest of the week. Everything resets on weekly reset.
 
+Generally speaking every marker should be easy enough to find, and were designed to not be intrusive to the combat encounter, convenient to interact with, and to provide as little downtime to your group's clears as possible.
 
+### Locations
 
+- **Keep Construct**: Once beaten, on the right side of the door leading into Twisted Castle.    
+- **Cairn**: On the west-most side of the arena, in a spot where you'd naturally go to glide down to progress to Mursaat Overseer.    
+- **Mursaat Overseer**: On a pile of rubble to the right of the initial stairs that lead to Samarog's Door.    
+- **Samarog**: To the right of the entrance to Deimos, where you glide down to the arena.    
+- **Deimos**: By the north statue. It is rotated and placed in such a way to minimize visual distraction while being easy to avoid accidentally interacting with it. Remember that once Deimos is defeated, the four statues no longer fear, and do not have collision, so you can simply walk into them and interact with the marker.    
+- **Soulless Horror**: On the left side of the entryway into the River of Souls, on an outward arena spike.    
+- **Dhuum**: Behind Dhuum's throne.    
+- **Conjured Amalgamate**: In the middle-back of the main platform. The marker has a small boundary denoting the area to interact with it. While slightly inconvenient, it's in a spot of the arena where players don't usually go to, while still being friendly for groups that skyscale to the ley-rift to skip dialogue post-fight.    
+- **Twin Largos**: On the left side of the post-fight platform that transitions from the Twin Largos arena to Qadim's pre-event.    
+- **Qadim**: Almost opposite of Qadim's ley-rift.    
+- **Cardinal Adina**: To the right of the Challenge Mote, by a dead tree.    
+- **Cardinal Sabir**: To the left of the first few wisps that die while ascending to Sabir's starting platform.    
+- **Qadim the Peerless**: Symmetrically left of the Challenge Mote at the bottom of the stairs.
 
+### Troubleshooting
 
-
-
-
+If you accidentally interact with a marker you didn't want to, simply forgot, or don't want to deal with the in-raid markers, there is a troubleshooting section in Lion's Arch Aerodome. These set of markers can be found behind the bank; go up the wooden ramp to the left of the bank, and proceed up the second wooden ramp; the markers are against the back wall. Interact with any grayscale marker of the encounter you want tracked, and interact with any colorized marker to reset its progress. Once five markers have been interacted with, all the grayscale markers will disappear until a colorized one is interacted with, in which case the grayscale ones will reappear.    
+If there's ever a problem that you can't solve with these markers, feel free to hop by my [discord](https://discord.gg/rCEuzGz) and we'll get things sorted out.
