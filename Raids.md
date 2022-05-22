@@ -111,7 +111,7 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 
 <h3>Samarog</h3>
 
-- **Boundaries**, showing how close you can get before the encounter begins. By default the 'Entrance' boundary is enabled, with North and South boundaries toggled off.  
+- **Boundaries, some toggled off by default**, showing how close you can get before the encounter begins. By default the 'Entrance' boundary is enabled, with North and South boundaries toggled off.  
 - **Markers** for each of the 4 rubble piles to open Samarog's Door.  
 - **Numerical Markers toggled off by default**, for each of the 12 spear locations for Samarog CM.
 
