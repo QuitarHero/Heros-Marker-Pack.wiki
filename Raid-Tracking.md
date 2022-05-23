@@ -2,7 +2,7 @@
 
 > ### Contents
 > 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#summary)    
-> 1.1. [API Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#api-requirement)    
+> 1.1. [API Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#api-requirements)    
 > 1.2. [Restrictions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#restrictions)    
 > 1. [Progression](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#progression)    
 > 1. [Instances](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#instances)    
