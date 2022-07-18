@@ -26,10 +26,10 @@ For Progression and Instance tracking, you will need to give Blish HUD an [API k
 ### Restrictions
 
 - Only Progression and Instance tracking adapts to your API key; Chests and Weekly CM's do not.    
-- The [achievement](https://wiki.guildwars2.com/wiki/Terror_Toppler%27s_Treasure) for Weekly CM's is not properly tracked in the API. No automatic solution can be provided for the time being.    
+- Weekly CM's are not tracked in the API. No automatic solution can be provided for the time being.
 - Chest and Weekly CM tracking only work by manual interaction. You must interact with a chest (with an invisible marker on top of it), and Weekly CM markers in order for tracking to occur.    
     - Because of the manual requirement for Chest and Weekly CM tracking, progress will not change if you swap accounts.    
-- Weekly CM tracking only works as it does through the use of it's 6 subcategories. These subcategories enforce 0-5 CM's from displaying to you, and is a big part of how tracking resets; avoid interacting with these subcategories unless you know what you're doing.    
+- Weekly CM tracking only works as it does through the use of it's 14 subcategories. These subcategories enforce 0-13 CM's from displaying to you, and is a big part of how tracking resets; avoid interacting with these subcategories unless you know what you're doing.    
 - The API updates about every 5 minutes; please give the markers some time to automatically update.
 
 ## Progression
@@ -55,7 +55,7 @@ While in a raid instance, there are minimap and map chest icons. When hovered ov
 
 ## Weekly CM's
 
-Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png) will appear in Lion's Arch Aerodome, on top of the encounter's marker. Once 5 markers have been interacted with, the other 8 will disappear for the rest of the week. Everything resets on weekly reset.
+Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png) will appear in Lion's Arch Aerodome, on top of the encounter's marker. Everything resets on weekly reset.
 
 Generally speaking every marker should be easy enough to find, and were designed to not be intrusive to the combat encounter, convenient to interact with, and to provide as little downtime to your group's clears as possible.
 
@@ -77,5 +77,5 @@ Generally speaking every marker should be easy enough to find, and were designed
 
 ### Troubleshooting
 
-If you accidentally interact with a marker you didn't want to, simply forgot, or don't want to deal with the in-raid markers, there is a troubleshooting section in Lion's Arch Aerodome. These set of markers can be found behind the bank; go up the wooden ramp to the left of the bank, and proceed up the second wooden ramp; the markers are against the back wall. Interact with any grayscale marker of the encounter you want tracked, and interact with any colorized marker to reset its progress. Once five markers have been interacted with, all the grayscale markers will disappear until a colorized one is interacted with, in which case the grayscale ones will reappear.    
+If you accidentally interact with a marker you didn't want to, simply forgot, or don't want to deal with the in-raid markers, there is a troubleshooting section in Lion's Arch Aerodome. These set of markers can be found behind the bank; go up the wooden ramp to the left of the bank, and proceed up the second wooden ramp; the markers are against the back wall. Interact with any grayscale marker of the encounter you want tracked, and interact with any colorized marker to reset its progress.    
 If there's ever a problem that you can't solve with these markers, feel free to hop by my [discord](https://discord.gg/rCEuzGz) and we'll get things sorted out.
