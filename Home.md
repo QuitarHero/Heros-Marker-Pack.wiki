@@ -15,6 +15,8 @@ This marker pack is a combination of Markers and Trails, aiding individuals lear
 <!-- ==================== INSTALLATION ==================================================================== -->
 <h2>Installation</h2>
 
+If you are a visual learner, or aren't technically inclines, you may be interested in the [Setting up Blish HUD](https://www.youtube.com/watch?v=iLYYumF2SCY) video guide.
+
 <h3>Manual</h3>
 
 1. Download the latest [release](https://github.com/QuitarHero/Heros-Marker-Pack/releases).    
@@ -47,6 +49,7 @@ Various types of Markers and Trails serve different purposes and will be referen
 
 - <b>Markers</b> are icons that exist within the game-space, providing precise, locational, or otherwise general information.    
 - <b>Trails</b> are textured lines existing within the game-space, providing a different kind of precise or locational information.    
+- <b>Scripts</b> are Markers and/or trails that use Lua Scripts (code that is constantly run) based on the map you're in. Scripts provide enhanced features that aren't otherwise possible with the current `.xml` format. The main script file can be found here: [`pack.lua`](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/pack.lua), with all other scripts found in the `/scripts` directory.
 ---    
 - <b>Bouncing Markers</b> are icons that bounce when you're close to them.    
 - <b>Boundaries</b> are trails around an arena displaying the edge of the initial threat range (to avoid beginning the encounter early).    
