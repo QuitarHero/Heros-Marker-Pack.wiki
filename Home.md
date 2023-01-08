@@ -1,13 +1,44 @@
 > ### Contents    
 > 1. [Description](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#description)    
-> 1. [Definitions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#definitions)    
 > 1. [Installation](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#installation)    
+>   a. [Manual](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#manual)    
+>   b. [Automatic](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#automatic)    
+> 1. [Set Up](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#set-up)    
+> 1. [Definitions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#definitions)    
 > 1. [Features](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#features)
 
 <!-- ==================== DESCRIPTION ==================================================================== -->
 <h2>Description</h2>
 
 This marker pack is a combination of Markers and Trails, aiding individuals learning the intricacies of instanced encounters and their profession(s), while providing some QoL for experienced players. This pack is designed solely for [Blish HUD](https://github.com/blish-hud), and while may work on [Gw2Taco](https://www.gw2taco.com/), you will not be able to take advantage of a significant feature set of the pack. Please make sure that Blish HUD's [Smart Categories](https://blishhud.com/docs/markers/overview/managingmarkers#simplified-menus) feature is enabled, else you will have a long column of categories that is entirely unhelpful.
+
+<!-- ==================== INSTALLATION ==================================================================== -->
+<h2>Installation</h2>
+
+<h3>Manual</h3>
+
+1. Download the latest [release](https://github.com/QuitarHero/Heros-Marker-Pack/releases).    
+2. Place the `.zip` in `/Documents/Guild Wars 2/addons/blishhud/markers`.    
+By default, there is no need to extract the `.zip`; it works as intended in it's `.zip` format. If you'd like to edit or change any part of a Marker or Trail, you can extract the `.zip` in the `/markers` directory.    
+3. Press the "Reload Markers" option in the Pathing icon in-game, or restart Blish HUD.
+
+<h3>Automatic</h3>
+
+1. With the Pathing Module enabled, right click on the Pathing Module icon (castle) at the top left of your screen.    
+2. Click on, "Download Marker Packs".    
+3. Scroll until you find my pack, then download it.    
+Done. If you have the, "Keep Updated" checkbox enabled, this pack will automatically update when releases happen.
+
+<!-- ==================== SET-UP ==================================================================== -->
+
+<h2>Set Up</h2>
+
+This pack is different than most in that it centralizes around combat environments. As such, I do my utmost to design all features to behave accordingly with the default Pathing Module settings. Editing any settings may result in unexpected fading behavior, markers that shouldn't be present on the minimap and world map, markers that don't align properly, etc.    
+There are two exceptions to this, which are as follows:    
+1. <b>Disable "Fade Trails Around Character"</b>    
+This mostly applies to Boundaries. This setting gets in the way of the trail clarity for how close you can get without starting the encounter. While optional, it is highly recommended.    
+2. <b>Disable "Fade Markers and Trails While in Combat"</b>    
+Many markers and trails are designed to be present in combat, and this setting prevents those markers from appearing.
 
 <!-- ==================== DEFINITIONS ==================================================================== -->
 <h2>Definitions</h2>
@@ -24,14 +55,6 @@ Various types of Markers and Trails serve different purposes and will be referen
 - <b>Profession Markers</b> are icons that only show for a specific profession or elite specialization.    
 - <b>Slaying Markers</b> are informative icons in Fractals detailing the best Slaying Sigil(s) and Enhancements to use for the relevant encounter.    
 - <b>Toggled off by default</b> are Markers and/or Trails that are not shown to you initially. This applies to those that serve niche purposes, and are otherwise intrusive and irrelevant.    
-
-<!-- ==================== INSTALLATION ==================================================================== -->
-<h2>Installation</h2>
-
-1. Download the latest [release](https://github.com/QuitarHero/Heros-Marker-Pack/releases).    
-2. Place the `.zip` in `/Documents/Guild Wars 2/addons/blishhud/markers`.    
-By default, there is no need to extract the `.zip`; it works as intended in it's `.zip` format. If you'd like to edit or change any part of a Marker or Trail, you can extract the `.zip` in the `/markers` directory.    
-3. Press the "Reload Markers" option in the Pathing icon in-game, or restart Blish HUD.
 
 <!-- ==================== FEATURES ==================================================================== -->
 <h2>Features</h2>
