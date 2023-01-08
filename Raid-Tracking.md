@@ -10,7 +10,6 @@
 > 1. [Chests](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#chests)    
 > 1. [Weekly CM's](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#weekly-cms)    
 > 5.1. [Locations](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#locations)    
-> 5.2. [Troubleshooting](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#troubleshooting) 
 
 ## Summary
 
@@ -29,7 +28,7 @@ For Progression and Instance tracking, you will need to give Blish HUD an [API k
 - Weekly CM's are not tracked in the API. No automatic solution can be provided for the time being.
 - Chest and Weekly CM tracking only work by manual interaction. You must interact with a chest (with an invisible marker on top of it), and Weekly CM markers in order for tracking to occur.    
     - Because of the manual requirement for Chest and Weekly CM tracking, progress will not change if you swap accounts.    
-- Weekly CM tracking only works as it does through the use of it's 14 subcategories. These subcategories enforce 0-13 CM's from displaying to you, and is a big part of how tracking resets; avoid interacting with these subcategories unless you know what you're doing.    
+- Weekly CM tracking only works as it does through the use of it's subcategories, most notably the "Incomplete" and "Complete" subcategories. You are more than welcome to manually toggle them as you wish, and even toggle off a boss if you don't plan on doing Weekly CM's of said boss. The "Incomplete" and "Complete" categories will reset every week back to "Incomplete".    
 - The API updates about every 5 minutes; please give the markers some time to automatically update.
 
 ## Progression
@@ -57,25 +56,22 @@ While in a raid instance, there are minimap and map chest icons. When hovered ov
 
 Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png) will appear in Lion's Arch Aerodome, on top of the encounter's marker. Everything resets on weekly reset.
 
-Generally speaking every marker should be easy enough to find, and were designed to not be intrusive to the combat encounter, convenient to interact with, and to provide as little downtime to your group's clears as possible.
+All Weekly CM markers disappear on combat start, and reappear when getting out of combat, or on death.
 
 ### Locations
 
-- **Keep Construct**: Once beaten, on the right side of the door leading into Twisted Castle.    
+- **Keep Construct**: On the right side of the door leading into Twisted Castle.    
 - **Cairn**: On the west-most side of the arena, in a spot where you'd naturally go to glide down to progress to Mursaat Overseer.    
 - **Mursaat Overseer**: On a pile of rubble to the right of the initial stairs that lead to Samarog's Door.    
 - **Samarog**: To the right of the entrance to Deimos, where you glide down to the arena.    
-- **Deimos**: By the north statue. It is rotated and placed in such a way to minimize visual distraction while being easy to avoid accidentally interacting with it. Remember that once Deimos is defeated, the four statues no longer fear, and do not have collision, so you can simply walk into them and interact with the marker.    
-- **Soulless Horror**: On the left side of the entryway into the River of Souls, on an outward arena spike.    
+- **Deimos**: By the north statue. Remember that once Deimos is defeated, the four statues can no longer fear and do not have collision, so you can simply walk into them and interact with the marker.    
+- **Soulless Horror**: On the left side of the entryway into the River of Souls.    
 - **Dhuum**: Behind Dhuum's throne.    
-- **Conjured Amalgamate**: In the middle-back of the main platform. The marker has a small boundary denoting the area to interact with it. While slightly inconvenient, it's in a spot of the arena where players don't usually go to, while still being friendly for groups that skyscale to the ley-rift to skip dialogue post-fight.    
+- **Conjured Amalgamate**: Located in two spots:
+  - **First:** To the left of the jackal portal immediately after defeating Conjured Amalgamate.  
+  - **Second:** Within the jackal portal hub, slightly to the right of the center jackal portal.  
 - **Twin Largos**: On the left side of the post-fight platform that transitions from the Twin Largos arena to Qadim's pre-event.    
 - **Qadim**: Almost opposite of Qadim's ley-rift.    
-- **Cardinal Adina**: To the right of the Challenge Mote, by a dead tree.    
-- **Cardinal Sabir**: To the left of the first few wisps that die while ascending to Sabir's starting platform.    
-- **Qadim the Peerless**: Symmetrically left of the Challenge Mote at the bottom of the stairs.
-
-### Troubleshooting
-
-If you accidentally interact with a marker you didn't want to, simply forgot, or don't want to deal with the in-raid markers, there is a troubleshooting section in Lion's Arch Aerodome. These set of markers can be found behind the bank; go up the wooden ramp to the left of the bank, and proceed up the second wooden ramp; the markers are against the back wall. Interact with any grayscale marker of the encounter you want tracked, and interact with any colorized marker to reset its progress.    
-If there's ever a problem that you can't solve with these markers, feel free to hop by my [discord](https://discord.gg/rCEuzGz) and we'll get things sorted out.
+- **Cardinal Adina**: On a corner of the main platform.    
+- **Cardinal Sabir**: On the corner of the top-most platform that faces the way out of the area.    
+- **Qadim the Peerless**: Inbetween the two stairs leading up to Qadim the Peerless's arena; adjacent to the dancing pool.
