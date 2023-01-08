@@ -43,6 +43,7 @@
 <h3>Vale Guardian</h3>
 
 - A **Boundary** around Vale Guardian, showing how close you can get before the encounter begins.  
+<u>Script:</u> On combat start, this trail disappears, and reappears on getting out of combat / death.  
 
 <h3>Spirit Woods</h3>
 
@@ -54,6 +55,7 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault)+[P](https://wi
 <h3>Gorseval</h3>
 
 - A **Boundary** around Gorseval, showing how close you can get before the encounter begins.  
+<u>Script:</u> On combat start, this trail disappears, and reappears on getting out of combat / death.  
 - **Markers, some toggled off by default**, where each Spirit spawns during Gorseval's phases. The in-game markers are visible by default, while minimap/map markers are not.
 
 <h3>Sabetha</h3>
@@ -68,16 +70,18 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault)+[P](https://wi
 
 - **Markers** for each edible mushroom spawn location.  
 - **Markers, toggled off by default**, showcasing typical eating paths for Inner Strat, Outer Strat, Center Strat, and Minimal Eating. When interacted with, the markers disappear and re-appear 60s later (when they respawn).  
-Different groups want different mushrooms eaten, so use these as a guideline and adapt to the group accordingly.
+<i>Different groups want different mushrooms eaten, so use these as a guideline and adapt to the group accordingly.</i>
 
 <h3>Bandit Trio</h3>
 
 - **Numerical Markers** for each boss spawn location.  
-- **Markers** for extra beehives and an oil stack spot.
+- **Markers** for extra beehives and an oil stack spot.  
+<u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.
 
 <h3>Matthias</h3>
 
 - A **Boundary** showing how close you can get before the encounter begins.  
+<u>Script:</u> On combat start, this trail disappears, and reappears on getting out of combat / death.  
 - **Markers** in the commander style for all 4 corruption wells.
 
 <!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
@@ -86,7 +90,9 @@ Different groups want different mushrooms eaten, so use these as a guideline and
 <h3>Keep Construct</h3>
 
 - A **Boundary** showing how close you can get before the encounter begins.  
+<u>Script:</u> On combat start, this trail disappears, and reappears on getting out of combat / death.  
 - **Markers** for each Green Circle spawn point.  
+<u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.
 - **Markers, toggled off by default**, for each rift location for the orb-pushing section.  
 - A **Marker, toggled off by default**, for one of the various spots to instantly pull the orb when it spawns into a rift.
 
@@ -95,7 +101,7 @@ Different groups want different mushrooms eaten, so use these as a guideline and
 - **Profession Markers** on how to perform a skip to the first button.  
 This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant), [Druid](https://wiki.guildwars2.com/wiki/Ancestral_Grace), [Elementalist](https://wiki.guildwars2.com/wiki/Fiery_Whirl), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust), [Ranger](https://wiki.guildwars2.com/wiki/Monarch%27s_Leap), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap).  
 - **Markers** showing how to skip the closed door for the 3-statues door (5th button).  
-- **Markers** on each button based on the general order of acquisition. When hovered over on the [mini]map, they have a brief description of their purpose.  
+- **Markers** on each button based on the general order of acquisition. When hovered over on the minimap and map, they have a brief description of their purpose.  
 - **Markers** on relevant doors, noting where either a button lies behind, or what button is required to open it.
 
 <h3>Xera</h3>
@@ -107,17 +113,20 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 
 <h3>Cairn</h3>
 
-- **Markers, some toggled off by default**, for agonized player locations. By default, Kite Strategy markers are toggled on, and No-Kite Strategy markers are toggled off.
+- **Markers, some toggled off by default**, for agonized player locations. By default, Kite Strategy markers are toggled on, and No-Kite Strategy markers are toggled off.    
+<u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.  
 
 <h3>Samarog</h3>
 
 - **Boundaries, some toggled off by default**, showing how close you can get before the encounter begins. By default the 'Entrance' boundary is enabled, with North and South boundaries toggled off.  
+<u>Script:</u> On combat start, these trails disappear, and reappear on getting out of combat / death.  
 - **Markers** for each of the 4 rubble piles to open Samarog's Door.  
 - **Numerical Markers toggled off by default**, for each of the 12 spear locations for Samarog CM.
 
 <h3>Deimos</h3>
 
-- **Boundaries, some toggled off by default**, for how close you can get before the encounter begins. By default, only the typical waiting area is toggled on, while the rest of the arena is toggled off.
+- **Boundaries, some toggled off by default**, for how close you can get before the encounter begins. By default, only the typical waiting area is toggled on, while the rest of the arena is toggled off.  
+<u>Script:</u> On combat start, these trails disappear, and reappear on getting out of combat / death.  
 
 <!-- ==================== HALL OF CHAINS =============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
@@ -129,7 +138,9 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 <h3>Statues of Grenth</h3>
 
 - **Markers, toggled off by default**, for a commander or lieutenant to mark sections of the arena to aide in Green Circle callouts.  
-- **Markers** for each throwing orb spawn location.
+<u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.  
+- **Markers** for each throwing orb spawn location.  
+<u>Script:</u> These markers fade out completely after reaching a certain height threshold (such as being on Dhuum's arena).
 
 <h3>Dhuum</h3>
 
@@ -140,7 +151,8 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 
 <h3>Conjured Amalgamate</h3>
 
-- A **Boundary** showing how close you can get before the encounter begins.
+- A **Boundary** showing how close you can get before the encounter begins.  
+<u>Script:</u> On combat start, this trail disappears, and reappears when getting out of combat / death.  
 - **Markers, some toggled off by default**, showing which side of the arena Greatswords and Shields spawn for collection. By default, in-game markers are toggled on, while [mini]map markers are toggled off.
 
 <h3>Twin Largos</h3>
@@ -150,6 +162,7 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 <h3>Qadim</h3>
 
 - A **Boundary** showing how close you can get before the encounter begins.  
+<u>Script:</u> On combat start, this trail disappears, and reappears when getting out of combat / death.  
 - **Markers** for the locations of all 3 Boon Pyres.  
 - **Numerical Markers** for the best Lamp path to take on each phase.
 
@@ -158,14 +171,17 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 
 <h3>Cardinal Adina</h3>
 
-- **Directional Markers** to orient players for the hand phases.  
-- **Markers** for 5 pillar spots that work for all 4 phases. This assumes Pillar Buddy Strategy.
+- **Directional Markers** to orient players for the hand phases. Both the In-Game and Minimap/Map markers are enabled by default.  
+- **Markers** for 5 pillar spots that work for all 4 phases. This is for Pillar Buddy Strategy.  
+<u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.
 
 <h3>Cardinal Sabir</h3>
 
-- A **Boundary** showing how close you can get before the encounter begins.
+- A **Boundary** showing how close you can get before the encounter begins.  
+<u>Script</u> On combat start, this trail disappears, and reappears on getting out of combat / death.
 
 <h3>Qadim the Peerless</h3>
 
-- **Numerical Markers** for the order of pylon destruction.  
-- **Markers** for ideal fire placements, allowing for 1 easy non-deadeye kiter, in addition to providing more safe paths away from group, and alleviates the claustrophobic feeling of being trapped around fire aoe's.
+- **Markers** for ideal fire placements, allowing for 1 easy non-deadeye kiter, in addition to providing more safe paths away from group, and alleviates the claustrophobic feeling of being trapped around fire aoe's.  
+<u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.  
+- **Numerical Markers** for the order of pylon destruction. Both the In-Game and Minimap/Map markers are enabled by default.  
