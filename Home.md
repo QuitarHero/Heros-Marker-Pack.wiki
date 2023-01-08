@@ -15,7 +15,7 @@ This marker pack is a combination of Markers and Trails, aiding individuals lear
 <!-- ==================== INSTALLATION ==================================================================== -->
 <h2>Installation</h2>
 
-If you are a visual learner, or aren't technically inclines, you may be interested in the [Setting up Blish HUD](https://www.youtube.com/watch?v=iLYYumF2SCY) video guide.
+If you are a visual learner, or aren't technically inclined, you may be interested in the [Setting up Blish HUD](https://www.youtube.com/watch?v=iLYYumF2SCY) video guide.
 
 <h3>Manual</h3>
 
