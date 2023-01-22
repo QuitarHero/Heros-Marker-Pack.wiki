@@ -10,7 +10,7 @@
 <!-- ==================== DESCRIPTION ==================================================================== -->
 <h2>Description</h2>
 
-This marker pack is a combination of Markers and Trails, aiding individuals learning the intricacies of instanced encounters and their profession(s), while providing some QoL for experienced players. This pack is designed solely for [Blish HUD](https://github.com/blish-hud), and while may work on [Gw2Taco](https://www.gw2taco.com/), you will not be able to take advantage of a significant feature set of the pack. Please make sure that Blish HUD's [Smart Categories](https://blishhud.com/docs/markers/overview/managingmarkers#simplified-menus) feature is enabled, else you will have a long column of categories that is entirely unhelpful.
+This marker pack is a combination of Markers, Trails, and Scripts, aiding individuals learning some of the intricacies of instanced encounters and their profession(s), while providing some QoL for experienced players. This pack is designed solely for [Blish HUD](https://github.com/blish-hud), and while may work on [Gw2Taco](https://www.gw2taco.com/), you will not be able to take advantage of a significant feature set of the pack. Please make sure that Blish HUD's [Smart Categories](https://blishhud.com/docs/markers/overview/managingmarkers#simplified-menus) feature is enabled, else you will have a long column of categories that is entirely unhelpful.
 
 <!-- ==================== INSTALLATION ==================================================================== -->
 <h2>Installation</h2>
@@ -36,11 +36,13 @@ Done. If you have the, "Keep Updated" checkbox enabled, this pack will automatic
 <h2>Set Up</h2>
 
 This pack is different than most in that it centralizes around combat environments. As such, I do my utmost to design all features to behave accordingly with the default Pathing Module settings. Editing any settings may result in unexpected fading behavior, markers that shouldn't be present on the minimap and world map, markers that don't align properly, etc.    
-There are two exceptions to this, which are as follows:    
-1. <b>Disable "Fade Trails Around Character"</b>    
+There are three exceptions to this, which are as follows:    
+1. <b>Enable Lua Scripts</b>    
+Lua Scripts are small, repeatable actions that allow for features that are otherwise impossible to achieve. This feature is *disabled* by default in the Pathing Module, and can be enabled by opening up the Pathing Module's settings, going to the third tab (looks like a notepad), and "Enable Lua Scripts". You can ignore the Script Console.    
+2. <b>Disable "Fade Trails Around Character"</b>    
 This mostly applies to Boundaries. This setting gets in the way of the trail clarity for how close you can get without starting the encounter. While optional, it is highly recommended.    
-2. <b>Disable "Fade Markers and Trails While in Combat"</b>    
-Many markers and trails are designed to be present in combat, and this setting prevents those markers from appearing.
+3. <b>Disable "Fade Markers and Trails While in Combat"</b>    
+Many markers and trails are designed to be present in combat, and this setting prevents those markers from appearing. Lua Scripts in this pack fades out what should and shouldn't be seen in combat.
 
 <!-- ==================== DEFINITIONS ==================================================================== -->
 <h2>Definitions</h2>
@@ -49,7 +51,7 @@ Various types of Markers and Trails serve different purposes and will be referen
 
 - <b>Markers</b> are icons that exist within the game-space, providing precise, locational, or otherwise general information.    
 - <b>Trails</b> are textured lines existing within the game-space, providing a different kind of precise or locational information.    
-- <b>Scripts</b> are Markers and/or trails that use Lua Scripts (code that is constantly run) based on the map you're in. Scripts provide enhanced features that aren't otherwise possible with the current `.xml` format. The main script file can be found here: [`pack.lua`](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/pack.lua), with all other scripts found in the `/scripts` directory.
+- <b>Scripts</b> are Markers and/or trails that use Lua Scripts (code that is run via conditions) based on the map you're in. Scripts provide enhanced features that aren't otherwise possible with the current `.xml` format. The main script file can be found here: [`pack.lua`](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/pack.lua), with all other scripts found in the [`/scripts`](https://github.com/QuitarHero/Heros-Marker-Pack/tree/master/Blish%20HUD/scripts) directory.
 ---    
 - <b>Bouncing Markers</b> are icons that bounce when you're close to them.    
 - <b>Boundaries</b> are trails around an arena displaying the edge of the initial threat range (to avoid beginning the encounter early).    
