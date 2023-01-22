@@ -60,12 +60,12 @@ All Weekly CM markers disappear on combat start, and reappear when getting out o
 
 ### Locations
 
-- **Keep Construct**: On the right side of the door leading into Twisted Castle.    
+- **Keep Construct**: On the right side of the door leading into Twisted Castle, slightly inside the arena.    
 - **Cairn**: On the west-most side of the arena, in a spot where you'd naturally go to glide down to progress to Mursaat Overseer.    
 - **Mursaat Overseer**: On a pile of rubble to the right of the initial stairs that lead to Samarog's Door.    
 - **Samarog**: To the right of the entrance to Deimos, where you glide down to the arena.    
 - **Deimos**: By the north statue. Remember that once Deimos is defeated, the four statues can no longer fear and do not have collision, so you can simply walk into them and interact with the marker.    
-- **Soulless Horror**: On the left side of the entryway into the River of Souls.    
+- **Soulless Horror**: On the left side of the entryway into the River of Souls, slightly inside the arena.    
 - **Dhuum**: Behind Dhuum's throne.    
 - **Conjured Amalgamate**: Located in two spots:
   - **First:** To the left of the jackal portal immediately after defeating Conjured Amalgamate.  
@@ -74,4 +74,4 @@ All Weekly CM markers disappear on combat start, and reappear when getting out o
 - **Qadim**: Almost opposite of Qadim's ley-rift.    
 - **Cardinal Adina**: On a corner of the main platform.    
 - **Cardinal Sabir**: On the corner of the top-most platform that faces the way out of the area.    
-- **Qadim the Peerless**: Inbetween the two stairs leading up to Qadim the Peerless's arena; adjacent to the dancing pool.
+- **Qadim the Peerless**: In-between the two stairs leading up to Qadim the Peerless's arena; adjacent to the dancing pool.
