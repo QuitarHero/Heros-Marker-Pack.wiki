@@ -204,7 +204,7 @@ Sigil 2: [Superior Sigil of the Night](https://wiki.guildwars2.com/wiki/Superior
 <!-- ==================== SWAMPLAND =================================================================== -->
 <h2><img src="https://assets.gw2dat.com/1228226.png" width="30" height="30"> Swampland</h2>
 
-- **Bouncing Markers** showing where each trap is in the main wisp area.  
+- **Bouncing Markers** showing where each trap is.  
 - A **Slaying Marker** at The Mossman's entrance.  
 Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
 Sigil 1: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)  
