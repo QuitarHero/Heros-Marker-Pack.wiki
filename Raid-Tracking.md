@@ -4,12 +4,13 @@
 > 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#summary)    
 > 1.1. [API Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#api-requirements)    
 > 1.2. [Restrictions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#restrictions)    
-> 1. [Progression](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#progression)    
-> 1. [Instances](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#instances)    
+> 2. [Progression](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#progression)    
+> 3. [Instances](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#instances)    
 > 3.1. [Full Clears](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#full-clears)    
-> 1. [Chests](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#chests)    
-> 1. [Weekly CM's](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#weekly-cms)    
+> 4. [Chests](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#chests)    
+> 5. [Weekly CM's](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#weekly-cms)    
 > 5.1. [Locations](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#locations)    
+> 6. [Sorting and Appraisal](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#sorting-and-appraisal)
 
 ## Summary
 
@@ -75,3 +76,9 @@ All Weekly CM markers disappear on combat start, and reappear when getting out o
 - **Cardinal Adina**: On a corner of the main platform.    
 - **Cardinal Sabir**: On the corner of the top-most platform that faces the way out of the area.    
 - **Qadim the Peerless**: In-between the two stairs leading up to Qadim the Peerless's arena; adjacent to the dancing pool.
+
+## Sorting and Appraisal
+
+With Lua Scripts enabled, on Mythwright Gambit's door, text will appear saying either "Ectoplasms" or "Megapets" depending on what the current weekly event is. This text changes when weekly reset happens.    
+Additionally, inside the instance, there are arrows and text leading you where you need to go, depending on the current weekly event.    
+Category toggles are available for Lion's Arch Aerodome's text, Sorting and Appraisal's Lobby text & arrows, and the following Small Portal's text & arrows.
