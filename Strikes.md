@@ -1,19 +1,19 @@
 <h1>Strike Mission Features</h1>
 
 > ### Contents
-> 1. [Icebrood Saga Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-saga-strike-missions)  
+> 1. [**Icebrood Saga**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-saga-strike-missions)  
 > 1.1. [Icebrood Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-icebrood-construct)  
 > 1.2. [Voice and Claw of the Fallen](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-voice-and-claw-of-the-fallen)  
 > 1.3. [Fraenir of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-fraenir-of-jormag)  
 > 1.4. [Boneskinner](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-boneskinner)  
 > 1.5. [Whisper of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-whisper-of-jormag)  
 > 1.6. [Cold War](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-cold-war)  
-> 2. [End of Dragons Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#end-of-dragons-strike-missions)  
+> 2. [**End of Dragons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#end-of-dragons-strike-missions)  
 > 2.1. [Aetherblade Hideout](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-aetherblade-hideout)  
 > 2.2. [Xunlai Jade Junkyard](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-xunlai-jade-junkyard)  
 > 2.3. [Kaineng Overlook](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-kaineng-overlook)  
 > 2.4. [Harvest Temple](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-harvest-temple)  
-> 3. [Miscellanous Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#miscellaneous-strike-missions)  
+> 3. [**Miscellanous**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#miscellaneous-strike-missions)  
 > 3.1. [Old Lion's Court](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-old-lions-court)
 
 <!-- ==================== ICEBROOD SAGA STRIKE MISSIONS ========================================================== -->
@@ -127,6 +127,8 @@ If group damage is high enough, they will skip a pair and move to the next.
 - **Markers** showing where it's safe to flank the Dragonvoid.  
 - A **Trail** displaying how far off the edge you can go when fighting the Dragonvoid.  
 - A **Directional Marker** for the South of the arena (where the Dragonvoid spawns).  
+- **Markers, toggled off by default** denoting when throwing a Void Pool with Revenant's Hammer 3 would succeed at throwing, with varying degrees of success depending on when you throw.    
+<u>Script:</u> This is a script-only feature, and as such is only available with lua scripts enabled.    
 - **Markers, hidden by default** displaying the following Dragonvoid Attacks:  
   - Primordus's Jaws of Destruction  
   - Primordus's Lava Slam  
