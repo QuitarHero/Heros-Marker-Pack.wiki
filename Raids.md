@@ -30,7 +30,8 @@
 > 8. [**The Key of Ahdashim**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-the-key-of-ahdashim)    
 > 8.1. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
 > 8.2. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
-> 8.3. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)
+> 8.3. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)    
+> 9. [**Special Forces Training Area**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-special-forces-training-area)
 
 <!-- ==================== LION'S ARCH AERODOME ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Lion's Arch Aerodome</h2>
@@ -118,15 +119,15 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 
 <h3>Samarog</h3>
 
-- **Boundaries, some toggled off by default**, showing how close you can get before the encounter begins. By default the 'Entrance' boundary is enabled, with North and South boundaries toggled off.  
-<u>Script:</u> On combat start, these trails disappear, and reappear on getting out of combat / death.  
+- A **Boundary**, showing how close you can get before the encounter begins.    
+<u>Script:</u> On combat start, the trail disappears, and reappears on getting out of combat / death.  
 - **Markers** for each of the 4 rubble piles to open Samarog's Door.  
 - **Numerical Markers toggled off by default**, for each of the 12 spear locations for Samarog CM.
 
 <h3>Deimos</h3>
 
-- **Boundaries, some toggled off by default**, for how close you can get before the encounter begins. By default, only the typical waiting area is toggled on, while the rest of the arena is toggled off.  
-<u>Script:</u> On combat start, these trails disappear, and reappear on getting out of combat / death.  
+- A **Boundary, toggled off by default**, for how close you can get before the encounter begins.    
+<u>Script:</u> On combat start, the trail disappears, and reappears on getting out of combat / death.  
 
 <!-- ==================== HALL OF CHAINS =============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
@@ -171,6 +172,8 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 
 <h3>Cardinal Adina</h3>
 
+- A **Boundary** showing how close you can get before the encounter begins.    
+<u>Script:</u> On combat start, this trail disappears, and reappears on getting out of combat / death.    
 - **Directional Markers** to orient players for the hand phases. Both the In-Game and Minimap/Map markers are enabled by default.  
 - **Markers** for 5 pillar spots that work for all 4 phases. This is for Pillar Buddy Strategy.  
 <u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.
@@ -178,10 +181,16 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant)
 <h3>Cardinal Sabir</h3>
 
 - A **Boundary** showing how close you can get before the encounter begins.  
-<u>Script</u> On combat start, this trail disappears, and reappears on getting out of combat / death.
 
 <h3>Qadim the Peerless</h3>
 
+- A **Boundary** showing how close you can get before the encounter begins.    
+<u>Script:</u> On combat start, this trail disappears, and reappears on getting out of combat / death.    
 - **Markers** for ideal fire placements, allowing for 1 easy non-deadeye kiter, in addition to providing more safe paths away from group, and alleviates the claustrophobic feeling of being trapped around fire aoe's.  
 <u>Script:</u> On combat start, these markers disappear, and reappear on getting out of combat / death.  
 - **Numerical Markers** for the order of pylon destruction. Both the In-Game and Minimap/Map markers are enabled by default.  
+
+<!-- ==================== SPECIAL FORCES TRAINING AREA ========================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Special Forces Training Area</h2>
+
+- **Markers** for where it's safe to flank the Small Hitbox Golem, considering 270 and 180 degree angles. The 180 degree marker is toggled off by default.
