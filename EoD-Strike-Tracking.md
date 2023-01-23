@@ -1,13 +1,13 @@
 # End of Dragons' Strike Tracking
 
 > ### Contents
-> 1. [Summary]()    
-> 1.1. [Requirements]()    
-> 1.2. [Restrictions]()    
-> 2. [Weekly Clears]()    
-> 3. [Weekly CM's]()    
-> 4. [Locations]()
-> 5. [Dailies]()    
+> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#summary)    
+> 1.1. [Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#requirements)    
+> 1.2. [Restrictions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#restrictions)    
+> 2. [Weekly Clears](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#weekly-clears)    
+> 3. [Weekly CM's](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#weekly-cms)    
+> 4. [Locations](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#locations)    
+> 5. [Dailies](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#dailies)    
 
 ## Summary
 
