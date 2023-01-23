@@ -70,4 +70,5 @@ This pack covers instanced content, such as Fractals of the Mists, Raids, Strike
 - [Raids](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)    
 - [Raid Tracking](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking)    
 - [Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)    
+- [EoD Strike Tracking](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)    
 - [Dungeons](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)
