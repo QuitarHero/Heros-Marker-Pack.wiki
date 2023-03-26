@@ -18,10 +18,10 @@ Raid Tracking is a combination of Progression, Chest, and Weekly CM tracking, wi
 
 ### API Requirements
 
-For Progression and Instance tracking, you will need to give Blish HUD an [API key](https://account.arena.net/applications) with the **account**, **characters**, and **progression** permissions enabled.    
+For Progression and Instance tracking, you will need to give Blish HUD an [API key](https://account.arena.net/applications "https://account.arena.net/applications") with the **account**, **characters**, and **progression** permissions enabled.    
 - `account` is forced upon creating any API key, but is also necessary to know which account you're on if you, for example, raid on multiple accounts.    
 - `characters` is a permission enforced by Blish HUD.    
-- `progression` is required to access the [`/v2/account/raids`](https://api.guildwars2.com/v2/account/raids?access_token=) endpoint. Simply add your API key to the end of the link to see your information.
+- `progression` is required to access the [`/v2/account/raids`](https://api.guildwars2.com/v2/account/raids?access_token= "https://api.guildwars2.com/v2/account/raids?access_token=") endpoint. Simply add your API key to the end of the link to see your information.
 
 ### Restrictions
 
@@ -35,8 +35,8 @@ For Progression and Instance tracking, you will need to give Blish HUD an [API k
 ## Progression
 
 When you enter Lion's Arch Aerodome, you will see grayscale and/or colorized encounter markers next to each raid's entrance.    
-- [Grayscale markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1g.png) with a dark gray border display what you *haven't* completed for the week.    
-- [Colorized markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1c.png) with a green border display what you *have* completed for the week.    
+- [Grayscale markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1g.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1g.png") with a dark gray border display what you *haven't* completed for the week.    
+- [Colorized markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1c.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1c.png") with a green border display what you *have* completed for the week.    
 
 These markers will automatically update from grayscale to colorized based on your API information.    
 
@@ -46,7 +46,7 @@ In addition to grayscale and colorized markers, some grayscale markers have a bl
 
 ### Full Clears
 
-Part of knowing what you can open to others also includes Fully Cleared instances. With the feature enabled, an additional marker to the right side of each raid's entrance will be displayed. These markers will be [grayscale](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCg.png) until every raid encounter of the specific wing is completed, where it will then turn into a [colorized](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCc.png) marker with a blue border around it.
+Part of knowing what you can open to others also includes Fully Cleared instances. With the feature enabled, an additional marker to the right side of each raid's entrance will be displayed. These markers will be [grayscale](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCg.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCg.png") until every raid encounter of the specific wing is completed, where it will then turn into a [colorized](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCc.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1FCc.png") marker with a blue border around it.
 
 ## Chests
 
@@ -55,7 +55,7 @@ While in a raid instance, there are minimap and map chest icons. When hovered ov
 
 ## Weekly CM's
 
-Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png) will appear in Lion's Arch Aerodome, on top of the encounter's marker. Everything resets on weekly reset.
+Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png") will appear in Lion's Arch Aerodome, on top of the encounter's marker. Everything resets on weekly reset.
 
 All Weekly CM markers disappear on combat start, and reappear when getting out of combat, or on death.
 
