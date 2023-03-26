@@ -25,10 +25,10 @@ Sigil 2: [Superior Sigil of Force](https://wiki.guildwars2.com/wiki/Superior_Sig
 
 - **Profession Markers** to teleport up and get the first scepter piece.  
 - **Profession Markers** for a quick little skip to get to the second scepter section faster.  
-Both support [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice)+[2](https://wiki.guildwars2.com/wiki/Merciful_Intervention), [Mesmer](https://wiki.guildwars2.com/wiki/Blink), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal), and [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow).  
+Both support [Elementalist](https://wiki.guildwars2.com/wiki/Lightning_Flash "Lightning Flash"), [Guardian](https://wiki.guildwars2.com/wiki/Sword_of_Justice "Sword of Justice")[+MI](https://wiki.guildwars2.com/wiki/Merciful_Intervention "Merciful Intervention"), [Mesmer](https://wiki.guildwars2.com/wiki/Blink "Blink"), [Necromancer](https://wiki.guildwars2.com/wiki/Necrotic_Traversal "Necrotic Traversal (active skill from Flesh Wurm)"), and [Thief](https://wiki.guildwars2.com/wiki/Infiltrator%27s_Arrow "Infiltrator's Arrow (shortbow 5)").  
 - A **Marker** to remind players to kill the initial group of gravelings during the Scepter 2 section.  
 - **Profession Markers** for a speed portal from the Scepter 2 area past the graveling maze.  
-This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device).
+This supports [Mesmer](https://wiki.guildwars2.com/wiki/Portal_Entre "Portal"), [Thief](https://wiki.guildwars2.com/wiki/Shadow_Portal "Shadow Portal"), and [Others](https://wiki.guildwars2.com/wiki/White_Mantle_Portal_Device "White Mantle Portal Device").
 - A **Slaying Marker** before descending the fire-breathing staircase.  
 Enhancement: [Superior Sharpening Stone](https://wiki.guildwars2.com/wiki/Superior_Sharpening_Stone)  
 Sigil 1: [Superior Sigil of the Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night)  
