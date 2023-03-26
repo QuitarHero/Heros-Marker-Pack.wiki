@@ -49,7 +49,7 @@
 <h3>Spirit Woods</h3>
 
 - **Profession Markers** for how to skip the post-capture point enemies, and optimize the River Run.  
-This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault)+[P](https://wiki.guildwars2.com/wiki/Shadow_Portal), and [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust)+[P](https://wiki.guildwars2.com/wiki/Portal_Entre). Other builds can also perform this skip, but do not have portalling capabilities, and are not supported as a result.  
+This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault "Vault (staff 5)")[+P](https://wiki.guildwars2.com/wiki/Shadow_Portal "Shadow Portal"), and [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust "Mirage Thrust (sword ambush)")[+P](https://wiki.guildwars2.com/wiki/Portal_Entre "Portal"). Other builds can also perform this skip, but do not have portalling capabilities, and are not supported as a result.  
 - **Trails** showing where in the final stretch of the River Run the last two capture points can be triggered. This is most useful to teleport past and portal the group to the final wall more quickly and safely.  
 - **Markers, toggled off by default**, show where each Pressure Plate is after performing the River Run.
 
@@ -100,7 +100,7 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault)+[P](https://wi
 <h3>Twisted Castle</h3>
 
 - **Profession Markers** on how to perform a skip to the first button.  
-This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant), [Druid](https://wiki.guildwars2.com/wiki/Ancestral_Grace), [Elementalist](https://wiki.guildwars2.com/wiki/Fiery_Whirl), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust), [Ranger](https://wiki.guildwars2.com/wiki/Monarch%27s_Leap), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap).  
+This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant "Unhindered Combatant (daredevil trait c3m)"), [Druid](https://wiki.guildwars2.com/wiki/Ancestral_Grace "Ancestral Grace (staff 3)"), [Elementalist](https://wiki.guildwars2.com/wiki/Fiery_Whirl "Fiery Whirl (fiery greatsword 3)"), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots "Rocket Boots"), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith "Leap of Faith (greatsword 3)"), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust "Mirage Thrust (sword ambush)"), [Ranger](https://wiki.guildwars2.com/wiki/Monarch%27s_Leap "Monarch's Leap (sword 2)"), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge "Death's Charge (shroud 2)"), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap "Savage Leap (sword 2)").  
 - **Markers** showing how to skip the closed door for the 3-statues door (5th button).  
 - **Markers** on each button based on the general order of acquisition. When hovered over on the minimap and map, they have a brief description of their purpose.  
 - **Markers** on relevant doors, noting where either a button lies behind, or what button is required to open it.
