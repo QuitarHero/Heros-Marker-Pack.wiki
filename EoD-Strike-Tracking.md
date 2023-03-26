@@ -15,7 +15,7 @@ End of Dragons' Strike Tracking is a combination of Weekly Clear, Weekly CM, and
 
 ### Requirements
 
-Lua Scripts are required for all Daily tracking and informative features. If you don't know how to enable Lua Scripts, please check out the home page's [set-up](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#set-up).
+Lua Scripts are required for all Daily tracking and informative features. If you don't know how to enable Lua Scripts, please check out the home page's [set-up](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#set-up "https://github.com/QuitarHero/Heros-Marker-Pack/wiki#set-up").
 
 ### Restrictions
 
