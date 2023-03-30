@@ -63,6 +63,7 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Vault "Vault (staff 5
 
 - A **Boundary** on Sabetha's bridge, showing how close you can get before the encounter begins.  
 - **Directional Markers** to help orient players for cannons and other mechanics.
+- A **Boundary** around Sabetha, denoting Max Melee.
 
 <!-- ==================== SALVATION PASS ============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass</h2>
@@ -165,7 +166,8 @@ This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant 
 - A **Boundary** showing how close you can get before the encounter begins.  
 <u>Script:</u> On combat start, this trail disappears, and reappears when getting out of combat / death.  
 - **Markers** for the locations of all 3 Boon Pyres.  
-- **Numerical Markers** for the best Lamp path to take on each phase.
+- **Numerical Markers** for the best Lamp path to take on each phase. These markers are split into 2 categories; one for the floor markers, and one for the minimap markers.
+- **Boundaries, some toggled off by default**, showing how far away from Q1 you can still hit him, or Max Melee. By default, only phase 3's boundaries are toggled on, with phases 1 and 2 toggled off. Qadim's position in phases 1 and 2 are different enough that it creates noticeable discrepancies for how far away you can still fight him. I encourage you to pick one of the 2 options that best fits the phase you need it for most.
 
 <!-- ==================== THE KEY OF AHDASHIM ========================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> The Key of Ahdashim</h2>
