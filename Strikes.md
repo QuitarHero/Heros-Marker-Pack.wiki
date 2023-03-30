@@ -25,7 +25,7 @@
 - **Markers** for optimal spots to stack each phase.  
 In Phase 1, you begin at the west-most #1 Marker, rotating counter-clockwise each boss rotation.  
 In Phase 2, you begin at the #2 Marker behind IC's right arm, where-ever it may be when they phase, rotating clockwise each boss rotation.    
-- A **Slaying Marker** at Icebrood Construct's arena.    
+- A **Slaying Marker** at Icebrood Construct's arena and to the left of the entrance to the Snowball Cave.    
   Sigil 1: [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night)    
   Sigil 2: [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)
 
@@ -66,6 +66,7 @@ If group damage is high enough, they will skip a pair and move to the next.
 <h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Whisper of Jormag</h2>
 
 - **Directional Markers** to help orient players when the Whisper of Jormag teleports around.
+- **Boundaries, toggled off by default**, displaying how far away from Whisper of Jormag you can still be in melee.
 - A **Slaying Marker** at the beginning of the Strike Mission.    
   Sigil 1: [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)    
   Sigil 2: [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
@@ -78,7 +79,7 @@ If group damage is high enough, they will skip a pair and move to the next.
 - **Markers** for pre-phase Champion spawns, and Varina Stormsounder's spawn.  
 - A **Slaying Marker** at the beginning of the Strike Mission.    
   Sigil 1: [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force)    
-  Sigil 2: [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact)
+  Sigil 2: [Bloodlust](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Bloodlust)
 
 <!-- ==================== END OF DRAGONS STRIKE MISSIONS ========================================================== -->
 <h1>End of Dragons Strike Missions</h1>
@@ -126,6 +127,7 @@ If group damage is high enough, they will skip a pair and move to the next.
 - A **Trail** for the Dragonvoid's Max Melee range.  
 - **Markers** showing where it's safe to flank the Dragonvoid.  
 - A **Trail** displaying how far off the edge you can go when fighting the Dragonvoid.  
+- A **Boundary, toggled off by default**, displaying how far away you can still hit the Dragonvoid from 300r away.  
 - A **Directional Marker** for the South of the arena (where the Dragonvoid spawns).  
 - **Markers, toggled off by default** denoting when throwing a Void Pool with Revenant's Hammer 3 would succeed at throwing, with varying degrees of success depending on when you throw.    
 <u>Script:</u> This is a script-only feature, and as such is only available with lua scripts enabled.    
