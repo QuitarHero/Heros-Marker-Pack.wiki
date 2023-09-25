@@ -42,7 +42,21 @@ Lua Scripts are small, repeatable actions that allow for features that are other
 2. <b>Disable "Fade Trails Around Character"</b>    
 This mostly applies to Boundaries. This setting gets in the way of the trail clarity for how close you can get without starting the encounter. While optional, it is highly recommended.    
 3. <b>Disable "Fade Markers and Trails While in Combat"</b>    
-Many markers and trails are designed to be present in combat, and this setting prevents those markers from appearing. Lua Scripts in this pack fades out what should and shouldn't be seen in combat.
+Many markers and trails are designed to be present in combat, and this setting prevents those markers from appearing. Lua Scripts in this pack fades out what should and shouldn't be seen in combat.    
+4. <b>Reset Marker Scale</b>    
+If you use other marker packs and have edited the, "Marker Scale" option in the Pathing Module Settings, setting it back to default is highly recommended. Here's how you can reliably do so:    
+**1.)** Go to `/Documents/Guild Wars 2/addons/blishhud` and open the `settings.json` file in any text editor.    
+**2.)** Do `Ctrl` + `F` and search for, "PackMarkerScale".    
+**3.)** There should be a float "Value" here. The default value is `1.0`. Set it back to it's defaults so it looks something like what's below:    
+**4.)** Save, and Restart Blish HUD.    
+```json
+{
+  "T": "System.Single, mscorlib",
+  "Key": "PackMarkerScale",
+  "Value": 1.0
+},
+```
+
 
 <!-- ==================== DEFINITIONS ==================================================================== -->
 <h2>Definitions</h2>
@@ -72,3 +86,37 @@ This pack covers instanced content, such as Fractals of the Mists, Raids, Strike
 - [Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)    
 - [EoD Strike Tracking](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)    
 - [Dungeons](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)
+
+<!-- ==================== SETTING UP FOR LOCAL USE ==================================================================== -->
+<h2>Setting Up for Local Use</h2>
+
+With the way I infrequently provide releases - as I'd rather provide updates that feel worthwhile to go through the trouble of updating for - here's how you can set-up my marker pack in a local environment and update it yourself if you'd like some of the more breaking, latest changes.
+*Warning: This is fairly intrusive to the `/markers` folder's cleanliness and will make cleaning a chore. These are also the steps to create a simpler marker pack development environment, but a developmental environment is rarely clean.*
+
+<h3>Method One</h3>
+
+**1.)** Exit Blish HUD.    
+**2.)** Go to the [main page](https://github.com/QuitarHero/Heros-Marker-Pack).    
+**3.)** Click the green "Code" button, and press, "Download ZIP".    
+**4.)** Open up the `.zip` file with any file archiver.    
+**5.)** Navigate to the, `/Heros-Marker-Pack-master/Blish HUD` folder.    
+**6.)** Extract all contents here to: `/Documents/Guild Wars 2/addons/blishhud/markers`.    
+*For example, you should have thus: `/Documents/Guild Wars 2/addons/blishhud/markers/1_Fractals.xml`.*    
+**7.)** Done! Re-launch Blish HUD and it should be working.    
+
+This option is fairly messy, but allows the easiest access to make on-the-fly changes - which is how I currently develop. If you'd like to update to the latest changes at any time, repeat the above steps.
+
+<h3>Method Two</h3>
+
+**1.)** Exit Blish HUD.    
+**2.)** Go to the [main page](https://github.com/QuitarHero/Heros-Marker-Pack).    
+**3.)** Click the green "Code" button, and press, "Download ZIP".    
+**4.)** Open up the `.zip` file with any file archiver.    
+**5.)** Navigate to the, `/Heros-Marker-Pack-master/Blish HUD` folder.    
+**6.)** Extract the contents here to any empty folder.    
+*For example, you should have thus: `/New Folder/1_Fractals.xml`.*    
+**7.)** `.zip` up the contents of the folder. You can name the `.zip` anything you want.    
+**8.)** Place the `.zip` here: `/Documents/Guild Wars 2/addons/blishhud/markers`.    
+**9.)** Done! Re-launch Blish HUD and it should be working.    
+
+This option is cleaner, but requires more effort in both setting it up and updating to the latest changes. If you'd like to update to the latest changes at any time, repeat the above steps.
