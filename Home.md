@@ -1,12 +1,12 @@
 > ### Contents    
-> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#summary)    
-> 1. [Features](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#features)    
-> 1. [Installation](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#installation)    
->   a. [Automatic](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#automatic)    
->   b. [Manual - Release](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#manual---release)    
->   c. [Manual - Github Actions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#manual---github-actions)    
-> 1. [Set Up](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#set-up)    
-> 1. [Definitions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Home#definitions)    
+> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#summary)    
+> 1. [Features](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#features)    
+> 1. [Installation](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#installation)    
+>   a. [Automatic](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#automatic)    
+>   b. [Manual - Release](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#manual---release)    
+>   c. [Manual - Github Actions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#manual---github-actions)    
+> 1. [Set Up](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#set-up)    
+> 1. [Definitions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki#definitions)    
 
 
 <!-- ==================== SUMMARY ==================== -->
