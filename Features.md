@@ -34,6 +34,9 @@ Max Melee is a [Trail](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Feat
 ### Numerical Markers
 Numerical markers are [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") at relevant locations within an encounter's arena to help aide players in knowing where specific locations are while in combat, and their order-of-operations. They're displayed as numbers, so '1' for One, '2' for Two, and '4' for Four. An example of numerical markers would be Slothasor's [Mushroom Numbers](), displaying where each of it's 4 mushrooms are via '1/2/3/4'.
 
+### Script Markers
+Script markers are [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") that only work when Lua Scripts are enabled. They perform functions and provide features not otherwise possible with the base marker attributes. An example of script markers would be [Twin Largos Aide]().  
+
 ### Skip Markers
 Skip markers are [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") within specific sections of an instance to aide players in knowing where and how-to perform various skips to optimize the completion of a section of an instance. Mostly in [Fractals]() and display profession-specific information based on the player's current profession, they serve to remind players and provide a basic method of guidance in the completion of various skips. An example of skip markers would be Uncategorized's [Harpy Skip]() markers.
 
