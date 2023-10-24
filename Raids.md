@@ -1,248 +1,392 @@
 > ### Contents
-> 1. [**Lion's Arch Aerodome**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-lions-arch-aerodome)    
-> 2. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-spirit-vale)    
-> 2.1. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)    
-> 2.2. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)    
-> 2.3. [Gorseval](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#gorseval)    
-> 2.4. [Sabetha](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#sabetha)
-> 3. [**Salvation Pass**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-salvation-pass)    
-> 3.1. [Slothasor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#slothasor)    
-> 3.2. [Bandit Trio](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bandit-trio)    
-> 3.3. [Matthias](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#matthias)
-> 4. [**Stronghold of the Faithful**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-stronghold-of-the-faithful)    
-> 4.1. [Keep Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#keep-construct)    
-> 4.2. [Twisted Castle](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twisted-castle)    
-> 4.3. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)
-> 5. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-bastion-of-the-penitent)    
-> 5.1. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)      
-> 5.2. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)    
-> 5.3. [Deimos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#deimos)    
-> 6. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-hall-of-chains)    
-> 6.1. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)    
-> 6.2. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)    
-> 6.3. [Dhuum](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#dhuum)
-> 7. [**Mythwright Gambit**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-mythwright-gambit)    
-> 7.1. [Conjured Amalgamate](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#conjured-amalgamate)    
-> 7.2. [Twin Largos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twin-largos)    
-> 7.3. [Qadim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim)
-> 8. [**The Key of Ahdashim**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-the-key-of-ahdashim)    
-> 8.1. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)    
-> 8.2. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)    
-> 8.3. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)    
+> 1. [**Lion's Arch Aerodome**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-lions-arch-aerodome)  
+> 2. [**Spirit Vale**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-spirit-vale)  
+> 2.1. [Vale Guardian](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#vale-guardian)  
+> 2.2. [Spirit Woods](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#spirit-woods)  
+> 2.3. [Gorseval](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#gorseval)  
+> 2.4. [Sabetha](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#sabetha)  
+> 3. [**Salvation Pass**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-salvation-pass)  
+> 3.1. [Slothasor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#slothasor)  
+> 3.2. [Bandit Trio](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#bandit-trio)  
+> 3.3. [Matthias](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#matthias)  
+> 4. [**Stronghold of the Faithful**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-stronghold-of-the-faithful)  
+> 4.1. [Keep Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#keep-construct)  
+> 4.2. [Twisted Castle](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twisted-castle)  
+> 4.3. [Xera](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#xera)  
+> 5. [**Bastion of the Penitent**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-bastion-of-the-penitent)  
+> 5.1. [Cairn](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cairn)  
+> 5.2. [Samarog](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#samarog)  
+> 5.3. [Deimos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#deimos)  
+> 6. [**Hall of Chains**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-hall-of-chains)  
+> 6.1. [Soulless Horror](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#soulless-horror)  
+> 6.2. [Statues of Grenth](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#statues-of-grenth)  
+> 6.3. [Dhuum](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#dhuum)  
+> 7. [**Mythwright Gambit**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-mythwright-gambit)  
+> 7.1. [Conjured Amalgamate](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#conjured-amalgamate)  
+> 7.2. [Twin Largos](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#twin-largos)  
+> 7.3. [Qadim](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim)  
+> 8. [**The Key of Ahdashim**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#-the-key-of-ahdashim)  
+> 8.1. [Cardinal Adina](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-adina)  
+> 8.2. [Cardinal Sabir](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#cardinal-sabir)  
+> 8.3. [Qadim the Peerless](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids#qadim-the-peerless)  
 
 <!-- ==================== LION'S ARCH AERODOME ================================================================= -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Lion's Arch Aerodome</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Lion's Arch Aerodome
 
-**Markers** showing where each raid wing is in Lion's Arch Aerodome. There are 4 toggleable options:    
-- <u>Text</u>. The name of each raid wing is displayed in the space above the door in white with a black border.    
-- <u>Numerical (in-game)</u>. The number that corresponds with each raid wing is displayed above the door.    
-- <u>Numerical (minimap)</u>. The number that corresponds with each raid wing is displayed only on your minimap, on top of the existing minimap raid icons.    
-- <u>Numerical (world map)</u>. The number that corresponds with each raid wing is displayed only on your world map, on top of the existing world map raid icons.
+#### Wing Labels
+
+**Category:** `Hero's Pack => Wing Labels`  
+• `Text` The name of each raid wing is displayed in the space above the door in white with a black border.  
+• `Number` The number that corresponds with each raid wing is displayed above the door.  
+• `Number (minimap)` The number that corresponds with each raid wing is displayed only on your minimap, on top of the existing minimap raid icons.  
+• `Number (map)` The number that corresponds with each raid wing is displayed only on your world map, on top of the existing world map raid icons.  
+**Description:** [Text](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#text-markers "Text") and [numerical](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers "Numerical") markers showing where each raid wing is in Lion's Arch Aerodome.  
 
 <!-- ==================== SPIRIT VALE ================================================================= -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Spirit Vale</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Spirit Vale
 
-<h3>Vale Guardian</h3>
+### Vale Guardian
 
-A Red **Boundary** around Vale Guardian, showing how close you can get to VG before the encounter begins. This boundary only displays when you get relatively close to it.    
-<u>Script:</u> On combat start, the trail disappears, and reappears when out-of-combat or on death.
+#### Boundary
+**Category:** `Hero's Pack => Vale Guardian => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Vale Guardian showing the encounter's auto-start range.  
 
-<h3>Spirit Woods</h3>
+---
 
-**Profession Markers** denoting how to skip the post-capture point enemies, and optimize the River Run.    
-*This supports [Thief](https://wiki.guildwars2.com/wiki/Vault "Vault (staff 5)")[+P](https://wiki.guildwars2.com/wiki/Shadow_Portal "Shadow Portal") and [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust "Mirage Thrust (sword ambush)")[+P](https://wiki.guildwars2.com/wiki/Portal_Entre "Portal"). Other classes can also perform this skip, but do not have portalling capabilities, and are not supported as a result.*    
+### Spirit Woods
 
-**Trails** showing the capture-point trigger boundary in the final section of the River Run. This feature is to aid in teleporting past these zones so 1 or both capture points don't spawn.    
+#### Abandoned Outpost Skip
+**Category:** `Hero's Pack => Spirit Run => Skip`  
+**Description:** [Skip markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#skip-markers "Skip Markers") showing how to skip the spirit enemies at the [Abandoned Outpost](https://wiki.guildwars2.com/wiki/Abandoned_Outpost "Abandoned Outpost") and speed up the River Run.  
+• *This skip begins past the Spirit Woods' Ley Rift, on the left side of the entry-way when first entering the Spirit Woods.*  
+**Professions:** [Thief](https://wiki.guildwars2.com/wiki/Vault "Vault (staff 5)")+[Shadow Portal](https://wiki.guildwars2.com/wiki/Shadow_Portal "Shadow Portal") and [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust "Mirage Thrust (sword ambush)")+[Portal](https://wiki.guildwars2.com/wiki/Portal_Entre "Portal").  
+• *Other classes can also perform this skip, but do not have portalling capabilities, and are not supported as a result.*  
 
-**Markers, toggled off by default** showing where each Pressure Plate is after performing the River Run.    
+#### Capture Point Trigger Lines
+**Category:** `Hero's Pack => Spirit Run => Trigger Lines`  
+**Description:** [Trails](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#trails "Trails") showing the edges of invisible trigger lines that when crossed by any player, spawns a capture point in the final section of the River Run.  
+• *This is useful for mesmers in coordinated groups to portal the group past a capture point's trigger area to help prioritize rushing the final wall instead of capturing the final 1-2 points.*  
 
-<h3>Gorseval</h3>
+#### Pressure Plates
+**Category:** `Hero's Pack => Spirit Run => Pressure Plates` *(Toggled off by default.)*  
+**Description:** Minimap and map [markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") showing the location of all 5 pressure plates at [Bandit's Rest](https://wiki.guildwars2.com/wiki/Bandit%27s_Rest "Bandit's Rest").  
 
-A Red **Boundary** around Gorseval, showing how close you can get to Gorseval before the encounter begins. This boundary only displays when you get relatively close to it.    
-<u>Script:</u> On combat start, the trail disappears, and reappears when out-of-combat or on death.
+---
 
-**Markers** denoting where each Spirit spawns during Gorseval's phases. They are toggleable as such:    
-- <u>Locations (in-game)</u>. 4 dots appear on the arena at each Spirit's spawn position, to both help aide in finding them during the encounter, and marking them with commander markers before the encounter begins. Each marker can be toggled on or off.    
-- <u>Locations (minimap)</u> Toggled off by default, 4 pink Spirit icons display on the minimap and map. Each marker can be toggled on or off.
+### Gorseval
 
-<h3>Sabetha</h3>
+#### Boundary
+**Category:** `Hero's Pack => Gorseval => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Gorseval showing the encounter's auto-start range.  
 
-A Red **Boundary** on Sabetha's bridge, showing how close you can get to Sabetha before the encounter begins. This boundary only displays when you get relatively close to it.    
+#### Spirits
+**Category:** `Hero's Pack => Gorseval => Spirits`  
+• `Locations (in-game)` Dot markers in-game to mark relevant spirits pre-fight. *(Each one is individually toggleable.)*  
+• `Locations (minimap)` Pink spirit markers on the minimap and map at each spirit's spawn location. *(Each one is individually toggleable. Toggled off by default.)*  
+**Description:** [Dot](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot") and minimap/map markers showing the spawn locations of all 4 spirits during Gorseval's 66%/33% phases.  
 
-**Directional Markers** located at each of Sabetha's cannon launching platforms to help orient players for cannons and other mechanics. These are visible both in-game and on the minimap & world map.    
+---
 
-A **Trail** around Sabetha, denoting her Max Melee range *(or how far away you can be from Sabetha while still being able to hit her)*.
+### Sabetha
+
+#### Boundary
+**Category:** `Hero's Pack => Sabetha => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") on Sabetha's bridge showing the encounter's auto-start range.  
+
+#### Directional Markers
+**Category:** `Hero's Pack => Sabetha => Directions`  
+**Description:** [Directional markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#directions "Directional Markers") at each cannon platform (N/S/E/W).  
+• *The markers are rotated to face towards the center of the platform, and can only be seen from within the platform. A second set of markers are displayed on the minimap/map.*  
+
+#### Max Melee
+**Category:** `Hero's Pack => Sabetha => Max Melee`  
+**Description:** A [max melee](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#max-melee "Max Melee") trail around Sabetha showing how far you can be from her and still be in melee range.  
 
 <!-- ==================== SALVATION PASS ============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass
 
-<h3>Slothasor</h3>
+### Slothasor
 
-**Numerical Markers** denoting where each edible mushroom spawns and the order of spawn *(1/2/3/4)*.    
+#### Mushroom Numbers
+**Category:** `Hero's Pack => Slothasor => Numbers`  
+**Description:** [Numerical markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers "Numerical Markers") at each of the 4 edible mushroom spawn locations.  
 
-**Markers, toggled off by default**, showcasing examples of typical eating paths for Inner, Outer, Center, and Minimal Eating strategies. When interacted with, the mushroom markers will disappear and reappear 60s later *(when they respawn)*.    
-*Different groups may want different mushrooms eaten, so use these as a guideline and adapt to your group accordingly.*
+#### Mushroom Eating Paths
+**Category:** `Hero's Pack => Slothasor => Shroom Paths` *(Toggled off by default)*  
+• `Inner Strat` Shows suggested eating paths for the Inner Strategy.  
+• `Outer Strat` Shows suggested eating paths for the Outer Strategy.  
+• `Center Strat` Shows suggested eating paths for the Center Strat.  
+• `Minimal Eating` Shows suggested eating paths when performing higher damage, speed strategies.  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") showing suggested eating paths for various strategies. When interacted with, the mushroom markers will disappear and reappear 60s later.  
+• *Different groups may want different mushrooms eaten. Use these markers as a guideline and adapt to your group accordingly.*  
 
-<h3>Bandit Trio</h3>
+---
 
-**Numerical Markers** denoting where each boss spawns and the order that they spawn in.    
+### Bandit Trio
 
-**Markers** for where to place extra beehives and an oil stack spot. *These are spots I use in groups I lead, and may be different to your group. Adapt accordingly.*    
-<u>Script:</u> On combat start, these markers will disappear, and reappear on out-of-combat or on death.
+#### Boss Spawn Locations
+**Category:** `Hero's Pack => Trio`  
+**Description:** [Numerical markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers "Numerical Markers") showing where each boss spawns.  
 
-<h3>Matthias</h3>
+#### Beehive / Oil Stack Spots
+**Category:** `Hero's Pack => Trio`  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") at 2 spots for suggested beehive and oil stacking.  
+• *These are beehive and oil stack spots that I use in groups I lead, and may be different than yours. Adapt accordingly.*  
 
-A Red **Boundary** around Matthias, showing how close you can get to Matthias before the encounter begins. This boundary only displays when you get relatively close to it.    
-<u>Script:</u> On combat start, the trail disappears, and reappears when out-of-combat or on death.    
+---
 
-**Markers** for all 4 corruption wells. Each well has a corresponding commander marker icon associated to it: NW is Arrow, NE is Circle, SE is Heart, SW is Square.    
+### Matthias
+
+#### Boundary
+**Category:** `Hero's Pack => Matthias => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Matthias showing the encounter's auto-start range.  
+
+#### Fountain Locations
+**Category:** `Hero's Pack => Matthias => Wells`  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") at each fountain.  
+• *NW is Arrow, NE is Circle, SE is Heart, SW is Square.*  
 
 <!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Stronghold of the Faithful</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Stronghold of the Faithful
 
-<h3>Keep Construct</h3>
+### Keep Construct
 
-A Red **Boundary** around Keep Construct, showing how close you can get to KC before the encounter begins. This boundary only displays when you get relatively close to it.    
-<u>Script:</u> On combat start, the trail disappears, and reappears when out-of-combat or on death.    
+#### Boundary
+**Category:** `Hero's Pack => Keep Construct => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Keep Construct showing the encounter's auto-start range.  
 
-**Markers** showing where each Green Circle spawns after KC's been broken. These dot markers' purpose is to mark them with commander markers to help orient players and coordinate who goes into which green.    
-<u>Script:</u> On combat start, these markers disappear, and reappear when out-of-combat or on death.    
+#### Phantasm Spawns
+**Category:** `Hero's Pack => Keep Construct => Green Circles`  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") at each of the 3 Phantasm (Green Circle) spawn locations.  
 
-A **Marker, toggled off by default**, showing one of the various spots to instantly pull the orb when it spawns into a rift. *This is a feature I personally use a lot to properly position myself to either get a quick 1-orb or 2-orb when coordinating with another. This marker is roughly 600r away from the center, which makes it useful for mesmer focus pulling, for example.*   
+#### Rift Markers
+**Category:** `Hero's Pack => Keep Construct => Rifts` *(Toggled off by default)*  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") at each of the Core's 5 Ley Rifts.  
 
-<h3>Twisted Castle</h3>
+#### 1-Orb Pull Marker
+**Category:** `Hero's Pack => Keep Construct => 1-orb Pull` *(Toggled off by default)*  
+**Description:** A [dot marker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Marker") near a rift, roughly 600r away from the center.  
+• *This is a feature I reference and use a lot on KC for a mesmer pull, set-up my iboga when playing Druid, etc. Any of the rifts can work, but this rift is near a green that's away from the usual DPS-stack green.*  
 
-<u>Note:</u> For Twisted Castle's markers, I refer to the 5 required buttons numerically in the rough order of acquisition. They are as follows:    
-1. This button is located on the platform that has 1 statue on it. The first method of getting to this button is to take the right-most door at the start of Twisted Castle, kill the group of 3 White Mantle Elementalists, and take the right-angle staircase up. The second method of getting to this button is by taking the left-most door at the start of Twisted Castle, go through the pulsing damage downwards staircase, and fight the group of 3 White Mantle Knights. Then perform a Leap downwards to the platform - sometimes called Druid Skip. Details about this skip are below.    
-2. To get to Button #2, you must kill the group of 3 White Mantle Knights (mentioned above), then take the large door that is *away* from the center of Twisted Castle. This button is located on a small platform with a fountain on it and a small doorway that leads back to the start of Twisted Castle.    
-3. To get to Button #3, you must kill the group of 3 White Mantle Knights, then take the large door that is *towards* the center of Twisted Castle. After the group of 3 White Mantle enemies die, you'll either need to take the provided portal down to the platform below, or dodge down onto the archway below. There is a door below and to the left that leads to a button on the far side, next to a fountain. If this door is not open, that means that nobody got Button #1.    
-4. Button #4 is located at the bottom of the staircase you portalled / dodged down onto for Button #3.    
-5. Button #5 is located on the platform that looks like a "U"; the platform that you portalled / dodged down from to get to buttons #3 and #4.. Take the door to the left (when looking at the center), and either wait until Button #3 is pressed, or perform the skip noted below.    
-- Lastly, when making the final run to complete Twisted Castle, if the 1st door is closed, that means Button #5 was not pressed. If the 2nd door is closed, that means Button #4 was not pressed. If the door to the final staircase is not open, that means Button #2 was not pressed. If you're at the final door at the top of the final staircase and you can't interact with it, that means Button #1 was not pressed.    
+---
 
-**Profession Markers** displaying how to perform the skip to the first button.    
-*This supports [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant "Unhindered Combatant (daredevil trait c3m)"), [Ranger](https://wiki.guildwars2.com/wiki/Ancestral_Grace "Ancestral Grace (staff 3)"), [Elementalist](https://wiki.guildwars2.com/wiki/Fiery_Whirl "Fiery Whirl (fiery greatsword 3)"), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots "Rocket Boots"), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith "Leap of Faith (greatsword 3)"), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust "Mirage Thrust (sword ambush)"), [Ranger](https://wiki.guildwars2.com/wiki/Serpent%27s_Strike "Serpent's Strike (sword 3)"), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge "Death's Charge (shroud 2)"), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap "Savage Leap (sword 2)")*.    
+### Twisted Castle
 
-**Markers** showing how you can skip the closed door for the 3-statues button (5th button). *If unpracticed, is slightly risky to do, as failure can mean death.*    
+> [!NOTE]
+> For Twisted Castle's markers, I refer to the 5 required buttons numerically in the rough order of acquisition. They are as follows:  
+> 1. Button #1 is located on a platform that has 1 statue on it. The first method of getting to this button is to take the right-most door at the start of Twisted Castle, kill the group of 3 White Mantle Elementalists, and taking the right-angle staircase up. The second method is by taking the left-most door at the start of Twisted Castle, go through the pulsing damage, downwards staircase, and fighting the group of 3 White Mantle Knights. Then perform a leap downwards to the platform below - sometimes called 'Druid Skip'. Details about this skip are found below.  
+> 2. To get to Button #2, you must kill the group of 3 White Mantle Knights (mentioned above), then take the large door that is *away* from the center of the Twisted Castle. You'll arrive at a small platform with a button, a fountain, and a small door leading back to the start of Twisted Castle.  
+> 3. To get to Button #3, you must kill the group of 3 White Mantle Knights (mentioned above), then take the large door that is *towards* the center of Twisted Castle. After arriving on the platform that is shaped like a 'U' and killing the group of 3 White Mantle enemies, you'll either need to take a portal down to the platform below (if your group has a portal mesmer), or dodge down onto the archway below. There is a door further below and away from the center of Twisted Castle (or to the left) that leads to a button on the far side, next to a fountain. If this door is not open, that means that nobody stepped on Button #1.  
+> 4. Button #4 is located at the bottom of the staircase you portalled / dodged down onto for Button #3.  
+> 5. To get to Button #5, you start on the platform that looks like a 'U', or the platform that you portalled / dodged down *from* to get to buttons #3 and #4. Take the door to the left (when looking at the center) and either wait until Button #3 is pressed, or perform the skip below. This button is also referred to as the Triple Statues Button.  
+> - Lastly, when making the final run to complete Twisted Castle, if the 1st door is closed, that means Button #5 was not pressed. If the 2nd door is closed, that means Button #4 was not pressed. If the door to the final staircase is not open, that means Button #2 was not pressed. If you're at the final door at the top of the staircase and you can't interact with it, that means Button #1 was not pressed.  
 
-**Markers** on each button based on the general order of acquisition. When hovered over on the minimap or map, they have a brief description.    
+#### 1st Button Skip
+**Category:** `Hero's Pack => Twisted Castle => 1st Button Skip`  
+**Description:** [Skip Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#skip-markers "Skip Markers") showing how to get to the 1st button's platform from the 3 White Mantle Knights' platform.  
+**Professions:** [Daredevil](https://wiki.guildwars2.com/wiki/Unhindered_Combatant "Unhindered Combatant (daredevil trait c3m)"), [Ranger](https://wiki.guildwars2.com/wiki/Ancestral_Grace "Ancestral Grace (staff 3)"), [Elementalist](https://wiki.guildwars2.com/wiki/Fiery_Whirl "Fiery Whirl (fiery greatsword 3)"), [Engineer](https://wiki.guildwars2.com/wiki/Rocket_Boots "Rocket Boots"), [Guardian](https://wiki.guildwars2.com/wiki/Leap_of_Faith "Leap of Faith (greatsword 3)"), [Mirage](https://wiki.guildwars2.com/wiki/Mirage_Thrust "Mirage Thrust (sword ambush)"), [Ranger](https://wiki.guildwars2.com/wiki/Serpent%27s_Strike "Serpent's Strike (sword 3)"), [Reaper](https://wiki.guildwars2.com/wiki/Death%27s_Charge "Death's Charge (shroud 2)"), and [Warrior](https://wiki.guildwars2.com/wiki/Savage_Leap "Savage Leap (sword 2)").  
 
-**Markers** on relevant doors, noting if either a button lies ahead, or what button is required to open it.    
+#### U-Turn Button Skip
+**Category:** `Hero's Pack => Twisted Castle => U-Turn Button Skip`  
+**Description:** [Skip markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#skip-markers) showing how you can skip the closed door for the 3 Statues button (5th button).  
+• *This skip is slightly risky to do if unpracticed, as failure can mean death.*  
 
-<h3>Xera</h3>
+#### Buttons
+**Category:** `Hero's Pack => Twisted Castle => Buttons`  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers) on each button based on the general order of acquisition. When hovered over on the minimap or world map, they have a brief description for their purpose.  
 
-**Numerical Markers** denoting where the tank should move when Xera must be brought to the edges of the arena.    
-*#1 is first P2 tanking spot. #2 is second P1 and P2 spot, #3 is third P2, first P1 spot.*    
+#### Button Paths
+**Category:** `Hero's Pack => Twisted Castle => Button Paths`  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers) on relevant doors, displaying if either a button lies ahead, or what button is required to open it.  
+
+---
+
+### Xera
+
+#### Tanking Locations
+**Category:** `Hero's Pack => Xera => Tanking Locations`  
+**Description:** [Numerical markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers)  showing where the tank should move when Xera must be brought to the edges of the arena.  
+• *#1 is the first P2 spot, #2 is the second P1 and P2 spot, and #3 is the third P3 and first P1 spot.*  
 
 <!-- ==================== BASTION OF THE PENITENT ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bastion of the Penitent</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bastion of the Penitent
 
-<h3>Cairn</h3>
+### Cairn
 
-A **Trail** around Cairn, denoting it's Max Melee range *(or how far away you can be from Cairn while still being able to hit it)*.
+#### Max Melee
+**Category:** `Hero's Pack => Cairn => Max Melee`  
+**Description:** **Description:** A [max melee](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#max-melee "Max Melee") trail around Cairn showing how far you can be from it and still be in melee range.  
 
-<h3>Samarog</h3>
+---
 
-A Red **Boundary** around Samarog, showing how close you can get to Samarog before the encounter begins. This boundary only displays when you get relatively close to it. It also goes completely around Samarog if you want to, for example, start the fight from a different location.    
-<u>Script:</u> On combat start, the trail disappears, and reappears on out-of-combat or on death.    
+### Samarog
 
-**Markers** showing where each of the 4 rubble piles are in order to open Samarog's Door. These also show up on the minimap and world map.    
+#### Boundary
+**Category:** `Hero's Pack => Samarog => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Samarog showing the encounter's auto-start range.  
 
-**Markers, toggled off by default**, showing where each of the 12 spear locations are for Samarog CM. This feature is toggleable as such:    
-- <u>Numbers</u>. Numerical Markers display in-game, on the mini-map, and world map, at the center point of each of the 12 spears.    
-- <u>AoE's</u> Transparent circle markers display in-game on the ground, showing how large they actually are to help plan and mark effectively for Samarog CM.    
+#### Rubble Piles
+**Category:** `Hero's Pack => Samarog => Door`  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") showing where each rubble pile is in order to open Samarog's door. These markers also show up on the minimap and world map.  
 
-<h3>Deimos</h3>
+#### Challenge Mode's Spear Locations
+**Category:** `Hero's Pack => Samarog => CM Spear Locations` *(Toggled off by default)*  
+• `Numbers` Numerical markers at each spear's spawn location. These markers also show up on the minimap and world map.  
+• `AoE's` AOE markers showing where each spear spawns and their size.  
+**Description:** [Numerical](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers "Numerical Markers") and [AOE](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#aoe-markers "AOE Markers") markers showing where each spear is located, the order they spawn in, and their size.  
 
-A Red **Boundary** around the Shackled Prisioner, showing how close you can get to him before the encounter begins. This boundary only displays when you get relatively close to it, and goes completely around the arena.    
-<u>Script:</u> On combat start, the trail disappears, and reappears on out-of-combat or on death.    
+---
+
+### Deimos
+
+#### Boundary
+**Category:** `Hero's Pack => Deimos => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around the Shackled Prisioner showing the encounter's auto-start range.  
 
 <!-- ==================== HALL OF CHAINS =============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains
 
-<h3>Soulless Horror</h3>
+### Soulless Horror
 
-**Directional Markers** to help orient players and call incoming walls to navigate around them *(N/S/E/W)*.
+#### Directions
+**Category:** `Hero's Pack => Soulless Horror => Directions`  
+**Description:** [Directional markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#directions "Directional Markers") at each cardinal direction *(N/S/E/W)*.  
+• *The markers are rotated to face towards the center of the platform, and can only be seen from within the platform.*  
 
-<h3>Statues of Grenth</h3>
+---
 
-**Markers, toggled off by default**, for rough locations a commander can put their commander marks down to aide in calling where players need to go to get into greens for Broken King. *I find it's easier to call a commander mark instead of a direction, or next to X or Y player; far easier to identify and communicate, but it's otherwise a niche feature as other groups have their own ways of dealing with greens.*    
-<u>Script:</u> On combat start, these markers disappear, and reappear on out-of-combat or on death.    
+### Statues of Grenth
 
-**Markers** for each of the 3 orb spawn locations in the Statue of Darkness encounter.   
-<u>Script:</u> These markers completely fade out after reaching a certain height threshold (such as being on Dhuum's arena).    
+#### Broken King
+**Category:** `Hero's Pack => Statues => Broken King` *(Toggled off by default)*  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") around the arena for commanders to mark spots to aide in calling greens.  
+• *These markers disappear on combat start.*
 
-<h3>Dhuum</h3>
+#### Statue of Darkness
+**Category:** `Hero's Pack => Statues => Statue of Darkness`  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") at each Light Orb spawn point.  
+• *These markers fade-out after reaching a certain height threshold (such as being on Dhuum's arena).*
 
-A **Trail** up where you collect orbs, showing how close you can get to the center before you instantly die.    
+---
+
+### Dhuum
+
+#### Death AoE
+**Category:** `Hero's Pack => Dhuum => Death AoE`  
+**Description:** A [Trail](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#trails "Trail") showing how close you can get to the center light beam when collecting orbs.  
 
 <!-- ==================== MYTHWRIGHT GAMBIT ============================================================ -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mythwright Gambit</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mythwright Gambit
 
-<h3>Conjured Amalgamate</h3>
+### Conjured Amalgamate
 
-A Red **Boundary** around Conjured Amalgamate, showing how close you can get to CA before the encounter begins. This boundary only displays when you get relatively close to it.    
-<u>Script:</u> On combat start, the trail disappears, and reappears on out-of-combat or on death.    
+#### Boundary
+**Category:** `Hero's Pack => Conjured Amalgamate => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Conjured Amalgamate showing the encounter's auto-start range.  
 
-**Markers** showing which side of the arena Greatswords and Shields will spawn for collection. They are toggleable as such:    
-- <u>In-Game</u> Displays the Greatsword and Shield icons in-game, on the ground, on their respective sides.    
-- <u>Minimap/Map</u> Toggled off by default, displays the Greatsword and Shield icons on the minimap and world map on the north and south sides of the arena.    
+#### Shield / Greatsword Sides
+**Category:** `Hero's Pack => Conjured Amalgamate => Shield/Sword`  
+• `In-Game` Greatsword and Shield markers on their respective sides of the arena.  
+• `Minimap/Map` Greatsword and Shield icons on the north and south side of the arena, only showing on the minimap and world map. *(Toggled off by default)*.  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers) showing which side of the arena Greatsword and Shield orbs will begin spawning for collection.  
 
-**Trails** around each of CA's hands, denoting it's max melee range *(or how far away you can be from each hand while still being able to hit it)*. Each hand's max melee trail is individually toggleable.    
+#### Max Melee
+**Category:** `Hero's Pack => Conjured Amalgamate => Max Melee`  
+**Description:** A [max melee](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#max-melee "Max Melee") trail around each of CA's hands showing how far you can be from it and still be in melee range. Each hand's max melee can be toggled.  
 
-<h3>Twin Largos</h3>
+---
 
-**Script Markers** displaying where each geyser on each platform is and which direction to go to reach the next boss platform. *This is a script-only feature, and will not work otherwise.*    
-- To the left of the normal pre-fight stack spot is a "Preview" section (which can be toggled off), where you can see what each type of marker will look like before you begin the fight. You can choose to Show Geysers, Nikare, and/or Kenut, as well as if the bosses should be displayed as their Miniature Icons, Names, or Letters. Any combination will work.    
-- When the fight begins, markers will appear in front of where normal Geysers / Boss Geysers, and will descend with the platform. If you get knocked off, or jump off into a geyser, the markers will not reset, but will continually descend until you enter another platform. This feature works on all platforms, and does not care about the order you enter them on.    
-- The feature resets on out-of-combat or death.    
+### Twin Largos
 
-<h3>Qadim</h3>
+#### Twin Largos Aide
+**Category:** `Hero's Scripts => Twin Largos Aide`  
+• `Enable Preview` To the left of the normal pre-fight stack spot is a 'Preview' section. These markers change based on the below options, allowing you to see how the markers will look like before starting the encounter.  
+• `Display Options` Changes whether Nikare, Kenut, or Geyser markers display.  
+• `Boss Icon Options` Changes how Nikare and Kenut's icons are displayed. Choices are: `Icons` (miniature icons), `Names` ('Nikare' and 'Kenut'), and `Letter` ('N' and 'K').  
+**Description:** [Script markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#script-markers "Script Markers") displaying where each geyser is on each platform and which direction to go to reach the next boss's platform.  
+• These markers lower with the platform, are rotated to face towards the platform, and can only be seen from within the arena.
 
-A Red **Boundary** around Qadim, showing how close you can get to Qadim before the encounter begins. This boundary only displays when you get relatively close to it.    
-<u>Script:</u> On combat start, the trai disappears, and reappears on out-of-combat or death.    
+---
 
-**Markers** in the direction of all 3 boon pyres, displaying their corresponding boon.    
+### Qadim
 
-**Numerical Markers** displaying the best Lamp path to take on each phase. They are toggleable as such:    
-- Each Path *(1/2/3)* can be toggled on or off.    
-- <u>Floor Markers</u> are Numerical Markers displayed on the floor, pointing towards the next section of the Lamp to go into.    
-- <u>Minimap Marker</u> are Numerical Markers displayed on the minimap / map, showing how close the lamp group is to completing the lamp *(so someone can prepare to break lamp earlier).*    
+#### Boundary
+**Category:** `Hero's Pack => Qadim => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Qadim showing the encounter's auto-start range.  
 
-**Trails** around each of Qadim's spawn positions, denoting it's max melee range *(or how far away you can be from Qadim while still being able to hit him)*. They are toggleable as such:    
-- <u>Phase 1</u> Toggled off by default, this trail shows Qadim's max melee distance in P1. *Both P1 and P2 are toggled off by default as Qadim's position is slightly different for both phases. I recommend taking a look at both max melee ranges and decide which one - if either - you'd prefer to have.*    
-- <u>Phase 2</u> Toggled off by default, this trail shows's Qadim's max melee distance in P2.    
-- <u>Phase 3.1</u> This trail shows Qadim's max melee distance in P3, when you first arrive at Qadim after either a portal or going through the puzzle section.    
-- <u>Phase 3.2</u> This trail shows Qadim's max melee distance in P3, after Qadim teleports around ~10-15% to the final platform.    
+#### Boon Pyres
+**Category:** `Hero's Pack => Qadim => Pyres`  
+• `Resolution` Displays the resolution boon icon at the corner for both P1 and P2.  
+• `Protection` Displays the protection boon icon at the corner for both P1 and P2.  
+• `Stability` Displays the stability boon icon at the corner for both P1 and P2.  
+**Description:** [Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers) showing where each boon pyre is for P1 and P2.  
+
+#### Lamp
+**Category:** `Hero's Pack => Qadim => Lamp`  
+• `1st Path` Displays yellow '1' icons on the floor towards the next section to go to.  
+• `2nd Path` Displays orange '2' icons on the floor towards the next section to go to.  
+• `3rd Path` Displays red '3' icons on the floor towards the next section to go to.  
+• `Minimap Marker` For each individual path, the final numerical marker displays on the minimap. *(This helps those not in the lamp to know how close the lamp group is to the end)*.  
+**Description:** [Numerical markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers) showing where to go for each phase's lamp.  
+
+#### Max Melee
+**Category:** `Hero's Pack => Qadim => Max Melee`  
+• `Phase 1` Displays Qadim's max melee range for Phase 1 only. *(Toggled off by default)*.  
+• `Phase 2` Displays Qadim's max melee range for Phase 2 only. *(Toggled off by default)*.  
+• `Phase 3.1` Displays Qadim's max melee range on the first of two platforms for Phase 3.  
+• `Phase 3.2` Displays Qadim's max melee range on the second of two platforms for Phase 3.  
+**Description:** A [max melee](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#max-melee "Max Melee") trail around Qadim showing how far you can be from him and still be in melee range.  
+• *Phases 1 and 2 are toggled off by default because his positions are slightly different for P1 and P2, and their trails overlap. Pick which one you want active from the two.*  
 
 <!-- ==================== THE KEY OF AHDASHIM ========================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> The Key of Ahdashim</h2>
+## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> The Key of Ahdashim
 
-<h3>Cardinal Adina</h3>
+### Cardinal Adina
 
-**Directional Markers** showing where North and South are for 75%/50%/25% hand phases. They are toggleable as such:    
-- <u>In-Game</u> Displays 'N' and 'S' icons at both ends of Cardinal Adina's platform in-game.    
-- <u>Minimap/Map</u> Displays 'N' and 'S' icons at both ends of Cardinal Adina's platform on the minimap and world map.    
+#### Directions
+**Category:** `Hero's Pack => Cardinal Adina => Directions`  
+• `In-Game` Displays 'N' and 'S' markers at both ends of the arena.  
+• `Minimap/Map` Displays 'N' and 'S' markers above and below the arena on the minimap and world map.  
+**Description:** [Directional markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#directions "Directional Markers") showing where North and South are.  
 
-**Markers** showing an example of pillar placements when performing the Pillar Buddy Strategy. *These are the pillar placements I use when pugmanding or when my group doesn't have the DPS to Pillar Stack. They aren't that far away - easily within dodging back distance - and generally work for all 4 phases well.*    
-<u>Script:</u> On combat start, the markers disappear, and reappear on out-of-combat or on death.    
+#### Pillar Locations
+**Category:** `Hero's Pack => Cardinal Adina => Pillar Locations`  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") showing an example of pillar placements when performing the Pillar Buddy Strategy.  
+• *These are the pillar placements I use when pugmanding or when a group can't perform the Pillar Stack strategy. They aren't that far away - easily within dodging back distance - and work well for all 4 phases.*  
+• *These markers disappear when combat starts.*  
 
-A Red **Boundary** around Cardinal Adina, showing how close you can get to Adina before the encounter begins. This boundary only shows when you get relatively close to it.    
+#### Boundary
+**Category:** `Hero's Pack => Cardinal Adina => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Cardinal Adina showing the encounter's auto-start range.  
 
-<h3>Cardinal Sabir</h3>
+---
 
-A Red **Boundary** around Cardinal Sabir at their first platform, showing how close you can get to Sabir before the encounter begins. This boundary only shows when you get relatively close to it.    
+### Cardinal Sabir
 
-<h3>Qadim the Peerless</h3>
+#### Boundary
+**Category:** `Hero's Pack => Cardinal Sabir => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Cardinal Sabir showing the encounter's auto-start range.  
 
-**Markers** showing an example of fire placements at 80% and 60%.    
-- The goal for fire placements is to have 3 sets of fires placed in such a way that anomalies would go into the fire's AoE when both going to a pylon, and when going towards Qadim at the center. When looking at Qadim the Peerless's [wiki](https://wiki.guildwars2.com/wiki/The_Key_of_Ahdashim#Qadim_the_Peerless) page, if you take a look at the NW anomaly spawn, you'll see that it never goes towards the north pylon; only to the center, and to the SW pylon. As such, it makes North pylon one that can train new pylon players, or support struggling / unique pylon players and builds. It also means that catching Right is ideal, as there's no need to put a fire NNW. It also means that sorting fires for North's pylon is a bit unorthodox.    
-  Regardless, there are 3 markers provided that are towards the center, and 2 that are to the side - adjacent to a pylon. Use the markers as a guideline for where to place commander markers, and mirror the center-most markers on the other side if you want to accmodate catching Left instead.    
-<u>Script:</u> On combat start, these markers disappear, and reappear on out-of-combat or on death.    
+---
 
-**Numerical Markers** denoting the order of pylon destruction at 40%/30%/20%. They are toggleable as such:    
-- <u>In-Game</u> Numerical Markers are displayed at the center of each Pylon in-game.    
-- <u>Minimap/map</u> Numerical Markers are displayed at the center of each Pylon on the minimap and world map.    
+### Qadim the Peerless
 
-A Red **Boundary** around Qadim the Peerless, showing how close you can get to Qadim before the encounter begins. This boundary only shows when you get relatively close to it.    
-<u>Script:</u> On combat start, the trail disappears, and reappears on out-of-combat or on death.    
+#### Fire Placements
+**Category:** `Hero's Pack => Qadim the Peerless => Fire Placements`  
+• `80% Fires` Dot markers showing where to place fires at the 80% phase.  
+• `60% Fires` Dot markers showing where to place fires at the 60% phase.  
+**Description:** [Dot markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#dot-markers "Dot Markers") showing an example of fire placements at 80% and 60% phases.  
+• *These markers disappear on combat start.*  
+> [!NOTE]
+> - The goal for fire placements is to have 3 sets of fires placed in such a way that the fire's AoE overlaps an anomaly's walking path to both the center and a pylon. When looking at Qadim the Peerless's [wiki](https://wiki.guildwars2.com/wiki/The_Key_of_Ahdashim#Qadim_the_Peerless) page, if you take a look at the NW anomaly spawn, you'll see that it never goes towards the north pylon; only to the center and to the SW pylon. This means that there's no need to place a fire NNW, which makes the North pylon one that can train new pylon players, or support struggling / unique pylon players and builds. It also means that catching Right (CCW) is ideal, but makes organizing North's fire placements unorthodox.  
+> - The markers provides show 3 that are towards the center, and 2 that are to the side - adjacenet to a pylon. Use the markers as a guideline to place your commander markers accordingly. You can mirror the markers provided if you'd like to accomodate catching Left (CW) instead.  
+
+#### Pylon Destruction Order
+**Category:** `Hero's Pack => Qadim the Peerless => Pylons`  
+• `In-Game` Displays numerical markers at the center of each pylon.  
+• `Minimap/Map` Displays numerical markers on top of each pylon on the minimap and world map.  
+**Description:** [Numerical Markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#numerical-markers) at each pylon showing their order of destruction at 40%/30%/20%.  
+
+#### Boundary
+**Category:** `Hero's Pack => Qadim the Peerless => Boundary`  
+**Description:** A [boundary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#boundary "Boundary") around Qadim the Peerless showing the encounter's auto-start range.  
