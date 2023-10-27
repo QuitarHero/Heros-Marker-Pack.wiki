@@ -1,5 +1,3 @@
-# End of Dragons' Strike Tracking
-
 > ### Contents
 > 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#summary)    
 > 1.1. [Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking#requirements)    
@@ -25,7 +23,7 @@ Lua Scripts are required for all Daily tracking and informative features. If you
 
 ## Weekly Clears
 
-To the right of the area that you'd normally interact with to open Strike Missions (on the painted glass window), are several markers, using a similar format to the current Raid Tracking. All markers are grayscale (or "Incomplete") by default, and will become colorized when you either manually interact with a "Cleared" marker within each instance, or manually toggle their respective subcategories.    
+To the right of the area that you'd normally interact with to open Strike Missions (on the painted glass window), are several markers, using a similar format to the current Raid Tracking. All markers are [grayscale](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Strikes/Track/B1g.png "/markers/Assets/Strikes/Track/B1g.png") (or "incomplete") by default, and will become [colorized](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Strikes/Track/B1c.png "/markers/Assets/Strikes/Track/B1c.png") when you either manually interact with a "Cleared" marker within each instance, or manually toggle their respective subcategories.    
 All markers that you must manually interact with, if Lua Scripts are enabled, will disappear on Combat start, and reappear when you exit combat / death.    
 Once you interact with a marker in an instance (or manually toggle it to 'Complete' and toggle off 'Incomplete'), the markers will not show up again until weekly reset happens, where all the subcategory states will revert back to their "Incomplete" state.    
 Each individual Strike Mission (or the whole feature) can be toggled off in the category menu.
@@ -39,11 +37,11 @@ Each individual Strike Mission (or the whole feature) can be toggled off in the 
 
 ## Locations
 
-- Aetherblade Hideout: To the left of Mai Trin when entering the instance; past her little hideout.
-- Xunlai Jade Junkyard: On the top right corner of the final area (PoV of a static minimap)
-- Kaineng Overlook: On Minister Li's platform, to the left and right of the zipline.
-- Harvest Temple: To the left and right of where you spawn into the instance.
-- Old Lion's Court: To the right of where you spawn into the instance, around the challenge mote.
+- **Aetherblade Hideout:** To the left of Mai Trin when entering the instance; past her little hideout.
+- **Xunlai Jade Junkyard:** On the top right corner of the final area (PoV of a static minimap)
+- **Kaineng Overlook:** On Minister Li's platform, to the left and right of the zipline.
+- **Harvest Temple:** To the left and right of where you spawn into the instance.
+- **Old Lion's Court:** To the right of where you spawn into the instance, around the challenge mote.
 
 ## Dailies
 
