@@ -1,7 +1,8 @@
-- [**Home**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki)<br>
-- [**Fractals of the Mists**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)<br>
-- [**Raids**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)<br>
-- [**Raid Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking)<br>
-- [**Strike Missions**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)<br>
-- [**EoD Strike Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)<br>
-- [**Dungeons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)
+- [**Home**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki)  
+- [**Features**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features)  
+- [**Fractals of the Mists**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals)  
+- [**Raids**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)  
+- [**Raid Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking)  
+- [**Strike Missions**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)  
+- [**EoD Strike Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)  
+- [**Dungeons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)  
