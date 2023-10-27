@@ -4,5 +4,6 @@
 - [**Raids**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raids)  
 - [**Raid Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking)  
 - [**Strike Missions**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)  
+- [**IBS Strike Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking)
 - [**EoD Strike Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)  
 - [**Dungeons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)  
