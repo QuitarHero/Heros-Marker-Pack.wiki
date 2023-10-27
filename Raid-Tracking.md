@@ -1,5 +1,3 @@
-# Raid Tracking
-
 > ### Contents
 > 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#summary)    
 > 1.1. [API Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Raid-Tracking#api-requirements)    
@@ -35,8 +33,8 @@ For Progression and Instance tracking, you will need to give Blish HUD an [API k
 ## Progression
 
 When you enter Lion's Arch Aerodome, you will see grayscale and/or colorized encounter markers next to each raid's entrance.    
-- [Grayscale markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1g.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1g.png") with a dark gray border display what you *haven't* completed for the week.    
-- [Colorized markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1c.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/W1B1c.png") with a green border display what you *have* completed for the week.    
+- [Grayscale markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Raids/Track/W1B1g.png "/markers/Assets/Raids/Track/W1B1g.png") with a dark gray border display what you *haven't* completed for the week.    
+- [Colorized markers](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Raids/Track/W1B1c.png "/markers/Assets/Raids/Track/W1B1c.png") with a green border display what you *have* completed for the week.    
 
 These markers will automatically update from grayscale to colorized based on your API information.    
 
@@ -50,12 +48,12 @@ Part of knowing what you can open to others also includes Fully Cleared instance
 
 ## Chests
 
-In most raids, there are small, additional chests that you can loot. With the feature enabled, when you loot a chest, it's respective small chest icon in Lion's Arch Aerodome will update from <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/ChestC.png" width="15" height="15" alt="Closed Chest icon"/> to <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/ChestO.png" width="15" height="15" alt="Opened Chest icon"/>. These icons can be found at the top left and right of each raid's entrance.    
+In most raids, there are small, additional chests that you can loot. With the feature enabled, when you loot a chest, it's respective small chest icon in Lion's Arch Aerodome will update from <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Raids/Track/ChestC.png" width="15" height="15" alt="Closed Chest icon"/> to <img src="https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Raids/Track/ChestO.png" width="15" height="15" alt="Opened Chest icon"/>. These icons can be found at the top left and right of each raid's entrance.    
 While in a raid instance, there are minimap and map chest icons. When hovered over, it tells you which chest it corresponds to in LAA, and the markers will disappear when the respective chest is looted.
 
 ## Weekly CM's
 
-Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png "https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/Blish%20HUD/Data/Raids/Track/CmTag.png") will appear in Lion's Arch Aerodome, on top of the encounter's marker. Everything resets on weekly reset.
+Weekly CM tracking is done by manually interacting with Weekly CM markers by each relevant encounter. When interacted with, it will disappear, and a [small, yellow-gold tag](https://github.com/QuitarHero/Heros-Marker-Pack/blob/master/markers/Assets/Raids/Track/CmTag.png "/markers/Assets/Raids/Track/CmTag.png") will appear in Lion's Arch Aerodome, on top of the encounter's marker. Everything resets on weekly reset.
 
 All Weekly CM markers disappear on combat start, and reappear when getting out of combat, or on death.
 
