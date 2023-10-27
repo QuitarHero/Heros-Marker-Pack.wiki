@@ -1,9 +1,9 @@
 > ### Contents
-> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/_new#summary)  
-> 1.1. [Requirements]()  
-> 1.2. [Restrictions]()  
-> 2. [Daily Clears]()  
-> 3. [Dailies]()  
+> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking#summary)  
+> 1.1. [Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking#requirements)  
+> 1.2. [Restrictions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking#restrictions)  
+> 2. [Daily Clears](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking#daily-clears)  
+> 3. [Dailies](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking#dailies)  
 
 ## Summary
 
