@@ -6,4 +6,5 @@
 - [**Strike Missions**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)  
 - [**IBS Strike Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking)
 - [**EoD Strike Tracking**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)  
+- [**Harvest Temple Simulation**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation)  
 - [**Dungeons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)  
