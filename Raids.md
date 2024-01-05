@@ -102,6 +102,21 @@
 **Category:** `Hero's Pack => Sabetha => Max Melee`  
 **Description:** A [max melee](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#max-melee "Max Melee") trail around Sabetha showing how far you can be from her and still be in melee range.  
 
+#### Compass
+**Category:** `Hero's Pack => Sabetha => Compass`  
+**Description:** A dynamic, time-based compass displaying markers only towards the relevant direction at a time.  
+**Preview:** To the left of Sabetha's bridge, when out-of-combat, there's a preview section where the compass can be customized before the actual fight. The preview markers changes direction and marker every 10 seconds. When first arriving at the preview area, a first-use informational prompt will display, providing a explanation about the compass. The preview area only displays when out-of-combat and it's associated preview category is enabled.  
+**Compass:** When entering combat, the compass script will begin and keep track of the fight time until the player gets out-of-combat (which includes death). While the player is on Sabetha's platform, a marker will display towards the next cannon, changing direction after `XX:51` and `XX:21` on the enrage timer. When the player is away from the platform (such as being launched up to deal with a cannon) or on a launch platform, the compass will temporarily hide itself until the player returns to the main platform, where the compass will become visible again. When it becomes time to move to a launch platform, or to throw a sapper bomb, the compass marker will "brighten" up for some seconds, taking visual priority to let the player know where to go.  
+**Cannons:** The following options change how and when the compass will brighten up markers when it's time to throw a sapper bomb or move to a launch platform.  
+`All Cannons` For each cannon, the compass will brighten the marker for the last 4 seconds (or about the time a player is given a sapper bomb). This feature is toggled on by default.  
+`1/3 Cannons` For each 1/3 cannon, the compass will brighten the marker for the last 6 seconds, and will not brighten up at all for 2/4's cannons.  
+`2/4 Cannons` For each 2/4 cannon, the compass will brighten the marker for the last 6 seconds, and will not brighten up at all for 1/3's cannons.  
+**Display Options:** The following options change the icons that the compass will use for each direction.  
+`Countdown` Displays a countdown for the next cannon, starting at 38 seconds for the first cannon, then 30 seconds for the rest. This feature is toggled on by default.  
+`Directions` Displays a directional icon (S/W/N/E) for the next cannon.  
+`Numbers` Displays numerical icons (1/2/3/4) for the next cannon.  
+`Commander Markers` Displays commander markers for the next cannon. Each direction can have their icon changed, depending on how the group sets up their commander markers in-game. By default Arrow/Circle/Heart/Square are enabled.  
+
 <!-- ==================== SALVATION PASS ============================================================== -->
 ## <img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass
 
