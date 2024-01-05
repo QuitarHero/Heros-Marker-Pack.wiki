@@ -24,6 +24,7 @@ This marker pack covers instanced content, such as Fractals of the Mists, Raids,
 - [Strike Missions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes)    
 - [IBS Strike Tracking](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/IBS-Strike-Tracking)    
 - [EoD Strike Tracking](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/EoD-Strike-Tracking)    
+- [Harvest Temple Simulation](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation)    
 - [Dungeons](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Dungeons)
 
 <!-- ==================== INSTALLATION ==================== -->
@@ -45,7 +46,7 @@ Whenever I put out another release, Blish HUD will automatically update my pack 
 ### Manual - Release
 
 1. Exit Blish HUD.    
-2. Download the latest [release](https://github.com/QuitarHero/Heros-Marker-Pack/releases "https://github.com/QuitarHero/Heros-Marker-Pack/releases").    
+2. Download the latest [release](https://github.com/QuitarHero/Heros-Marker-Pack/releases "https://github.com/QuitarHero/Heros-Marker-Pack/releases/latest").    
 3. Place / Overwrite the `.zip` at: `/Documents/Guild Wars 2/addons/blishhud/markers`. *By default, there is no need to extract the `.zip`. It works as intended in it's `.zip` format.*    
 4. Relaunch / Restart Blish HUD.    
 
