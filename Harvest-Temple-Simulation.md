@@ -1,17 +1,16 @@
 > ### Contents
-> 1. [Summary]()  
-> a. [Requirements]()  
-> b. [Restrictions]()  
-> 1. [Getting Started]()  
-> 1. [Notable Features]()  
-> a. [Player States]()  
-> b. [Void Pools]()  
-> c. [Mordremoth's Wave]()  
-> d. [Dragon Orbs]()  
-> e. [Zhaitan's Reach]()  
-> f. [Expanding Orbs]()  
-> 1. [Others / Trivia]()  
-
+> 1. [Summary](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#summary)  
+> a. [Requirements](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#requirements)  
+> b. [Restrictions](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#restrictions)  
+> 1. [Getting Started](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#getting-started)  
+> 1. [Notable Features](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#notable-features)  
+> a. [Player States](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#player-states)  
+> b. [Void Pools](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#void-pools)  
+> c. [Mordremoth's Wave](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#mordremoths-shock-wave-practice)  
+> d. [Dragon Orbs](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#dragon-orbs)  
+> e. [Zhaitan's Reach](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#zhaitans-reach-wurms)  
+> f. [Expanding Orbs](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#expanding-orbs)  
+> 1. [Others / Trivia](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#others--trivia)  
 
 ## Summary
 
