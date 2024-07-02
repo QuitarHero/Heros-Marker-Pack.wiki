@@ -71,6 +71,10 @@
 **Category:** `Hero's Pack => Spirit Run => Pressure Plates` *(Toggled off by default.)*  
 **Description:** Minimap and map [markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Markers") showing the location of all 5 pressure plates at [Bandit's Rest](https://wiki.guildwars2.com/wiki/Bandit%27s_Rest "Bandit's Rest").  
 
+#### Adrenal Mushrooms
+**Category:** `Hero's Pack => Spirit Run => Adrenal Shrooms`
+**Description:** [Script markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#script-markers "Script Markers") showing the Adrenal Mushrooms' cooldown near the [River of Spirits](https://wiki.guildwars2.com/wiki/River_of_Spirits "River of Spirits").
+
 ---
 
 ### Gorseval
@@ -106,6 +110,7 @@
 **Category:** `Hero's Pack => Sabetha => Compass`  
 **Description:** A dynamic, time-based compass displaying markers only towards the relevant direction at a time.  
 **Preview:** To the left of Sabetha's bridge, when out-of-combat, there's a preview section where the compass can be customized before the actual fight. The preview markers changes direction and marker every 10 seconds. When first arriving at the preview area, a first-use informational prompt will display, providing a explanation about the compass. The preview area only displays when out-of-combat and it's associated preview category is enabled.  
+Additionally, there is a `Welcome Message` subcategory that re-displays the one-time introductory message.  
 **Compass:** When entering combat, the compass script will begin and keep track of the fight time until the player gets out-of-combat (which includes death). While the player is on Sabetha's platform, a marker will display towards the next cannon, changing direction after `XX:51` and `XX:21` on the enrage timer. When the player is away from the platform (such as being launched up to deal with a cannon) or on a launch platform, the compass will temporarily hide itself until the player returns to the main platform, where the compass will become visible again. When it becomes time to move to a launch platform, or to throw a sapper bomb, the compass marker will "brighten" up for some seconds, taking visual priority to let the player know where to go.  
 **Cannons:** The following options change how and when the compass will brighten up markers when it's time to throw a sapper bomb or move to a launch platform.  
 `All Cannons` For each cannon, the compass will brighten the marker for the last 4 seconds (or about the time a player is given a sapper bomb). This feature is toggled on by default.  
@@ -316,6 +321,7 @@
 #### Twin Largos Aide
 **Category:** `Hero's Scripts => Twin Largos Aide`  
 • `Enable Preview` To the left of the normal pre-fight stack spot is a 'Preview' section. These markers change based on the below options, allowing you to see how the markers will look like before starting the encounter.  
+Additionally, there is a `Welcome Message` subcategory that re-displays the one-time introductory message.
 • `Display Options` Changes whether Nikare, Kenut, or Geyser markers display.  
 • `Boss Icon Options` Changes how Nikare and Kenut's icons are displayed. Choices are: `Icons` (miniature icons), `Names` ('Nikare' and 'Kenut'), and `Letter` ('N' and 'K').  
 **Description:** [Script markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#script-markers "Script Markers") displaying where each geyser is on each platform and which direction to go to reach the next boss's platform.  
