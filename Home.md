@@ -59,7 +59,7 @@ This is for if you want the latest update to the marker pack inbetween releases.
 3. Go to [Actions](https://github.com/QuitarHero/Heros-Marker-Pack/actions "https://github.com/QuitarHero/Heros-Marker-Pack/actions") here or in the main repository.    
 4. Click on the top-most workflow.    
 5. Click to download the latest, "Heros-Marker-Pack-Artifact."    
-6. Extract the contents of the artifact. Inside it is: "Hero.Blish.Pack.zip`.    
+6. Extract the contents of the artifact. Inside it is: `Hero.Blish.Pack.zip`.    
 7. Place / Overwrite the `.zip` at: `/Documents/Guild Wars 2/addons/blishhud/markers`.    
 8. Relaunch / Restart Blish HUD.    
 
@@ -82,10 +82,10 @@ Many encounters have trails that are designed to be visible while your character
 Many markers and trails are designed to be present in combat and out-of-combat. With Lua Scripts enabled, the pack removes markers and trails that should not be present while in combat.    
 
 4. **Reset Marker Scale**    
-If you use other marker packs and have edited the, 'Marker Scale' option in the Pathing Module settings, resetting this value back to it's default is highly recommended. Here's how you can do so:    
+If you use other marker packs and have edited the, "Marker Scale" option in the Pathing Module settings, resetting this value back to it's default is highly recommended. Here's how you can do so:    
     **1.)** Go to, `/Documents/Guild Wars 2/addons/blishhud` and open the `settings.json` file in any text editor.    
-    **2.)** Do `Ctrl` + `F` and search for: 'PackMarkerScale'.    
-    **3.)** Once found, there should be a float 'Value'. The default value is: `1.0`. Change the number to this value. Below is what it should look like:    
+    **2.)** Do `Ctrl` + `F` and search for: "PackMarkerScale".    
+    **3.)** Once found, there should be a float "Value". The default value is: `1.0`. Change the number to this value. Below is what it should look like:    
     ```json
     {
       "T": "System.Single, mscorlib",
