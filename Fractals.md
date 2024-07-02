@@ -16,6 +16,7 @@
 > 1. [Sunqua Peak](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#sunqua-peak)  
 > 1. [Swampland](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#swampland)  
 > 1. [Thaumanova Reactor](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#thaumanova-reactor)  
+> 1. [The Lonely Tower](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#the-lonely-tower)  
 > 1. [Twilight Oasis](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#twilight-oasis)  
 > 1. [Uncategorized](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#uncategorized)  
 > 1. [Underground Facility](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Fractals#underground-facility)  
@@ -189,8 +190,8 @@
 • `Artsariiv` A slaying marker at Artsariiv/Viirastra's mistlock singularity.  
 • `Arkk` A slaying marker at Arkk's mistlock singularity.  
 **Description:** [Slaying markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Markers") throughout the fractal showing what's best to run for power builds.  
-• **Skorvald:** [Sharpening Stone](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone "Potent Superior Sharpening Stone") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
-• **Others:** [Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies "Powerful Potion of Slaying Scarlet's Armies") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
+• **Skorvald** & **Artsariiv:** [Sharpening Stone](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone "Potent Superior Sharpening Stone") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
+• **Arkk:** [Scarlet's Armies](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Slaying_Scarlet%27s_Armies "Powerful Potion of Slaying Scarlet's Armies") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
 
 <!-- ==================== SIREN'S REEF ==================== -->
 ## Siren's Reef
@@ -230,7 +231,7 @@
 #### Slaying
 **Category:** `Hero's Pack => Slaying`  
 **Description:** A [slaying marker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Marker") at the mistlock singularity showing what's best to run for power builds.  
-• [Elemental](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying "Powerful Potion of Elemental Slaying") | [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night"), [Elemental](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying "Superior Sigil of Elemental Slaying").  
+• [Elemental](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying "Powerful Potion of Elemental Slaying") |  [Elemental](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying "Superior Sigil of Elemental Slaying"), [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night").  
 
 <!-- ==================== SUNQUA PEAK ==================== -->
 ## Sunqua Peak
@@ -306,6 +307,21 @@
 **Description:** A [slaying marker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Marker") at the beginning of the fractal showing what's best to run for power builds.  
 • [Sharpening Stone](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone "Potent Superior Sharpening Stone") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
 
+<!-- ==================== THE LONELY TOWER ==================== -->
+## The Lonely Tower
+
+#### Avatar Tether Radius
+**Category:** `Hero's Pack => Avatar Tether Radius`  
+**Description:** A [marker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#markers "Marker") showing Eparch's tether radius to Avatars of Spite during the 65% and 35% split phases for Challenge Mode.  
+
+#### Slaying
+**Category:** `Hero's Pack => Slaying`  
+• `Start` A slaying marker at the start of the fractal.  
+• `Eparch` A slaying marker by Eparch's mistlock singularity.  
+**Description:** [Slaying markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Markers") throughout the fractal showing what's best to run for power builds.  
+• **Start:** [Sharpening Stone](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone "Potent Superior Sharpening Stone") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
+• **Eparch:** [Sharpening Stone](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone "Potent Superior Sharpening Stone") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Demon](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Demon_Slaying "Superior Sigil of Demon Slaying").  
+
 <!-- ==================== TWILIGHT OASIS ==================== -->
 ## Twilight Oasis
 
@@ -363,8 +379,8 @@
 • `Dredge Boss` A slaying marker after defeating Rabsovich.  
 • `Elemental Boss` A slaying marker after defeating Rabsovich.  
 **Description:** [Slaying markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Markers") throughout the fractal showing what's best to run for power builds.  
-• **Start** and **Dredge Boss:** [Dredge](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Dredge_Slaying "Powerful Potion of Dredge Slaying") | [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night"), [Sorrow](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Sorrow "Superior Sigil of Sorrow").  
-• **Elemental Boss:** [Elemental](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying "Powerful Potion of Elemental Slaying") | [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night"), [Elemental](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying "Superior Sigil of Elemental Slaying").  
+• **Start** and **Dredge Boss:** [Dredge](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Dredge_Slaying "Powerful Potion of Dredge Slaying") | [Sorrow](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Sorrow "Superior Sigil of Sorrow"), [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night").  
+• **Elemental Boss:** [Elemental](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying "Powerful Potion of Elemental Slaying") | [Elemental](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying "Superior Sigil of Elemental Slaying"), [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night").  
 
 <!-- ==================== URBAN BATTLEGROUNDS ==================== -->
 ## Urban Battlegrounds
@@ -398,5 +414,5 @@
 • `Start + Grawl Shaman` A slaying marker at the beginning of the fractal.  
 • `Imbued Shaman` A slaying marker around the Imbued Shaman's mistlock singularity.  
 **Description:** [Slaying markers](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Markers") throughout the fractal showing what's best to run for power builds.  
-• **Start + Grawl Shaman:** [Grawl](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Grawl_Slaying "Powerful Potion of Grawl Slaying") | [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night"), [Grawl](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Grawl_Slaying "Superior Sigil of Grawl Slaying").  
-• **Imbued Shaman:** [Elemental](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying "Powerful Potion of Elemental Slaying") | [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night"), [Elemental](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying "Superior Sigil of Elemental Slaying").  
+• **Start + Grawl Shaman:** [Grawl](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Grawl_Slaying "Powerful Potion of Grawl Slaying") | [Grawl](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Grawl_Slaying "Superior Sigil of Grawl Slaying"), [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night").  
+• **Imbued Shaman:** [Elemental](https://wiki.guildwars2.com/wiki/Powerful_Potion_of_Elemental_Slaying "Powerful Potion of Elemental Slaying") | [Elemental](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Elemental_Slaying "Superior Sigil of Elemental Slaying"), [Night](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_the_Night "Superior Sigil of the Night").  
