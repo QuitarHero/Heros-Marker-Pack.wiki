@@ -1,21 +1,25 @@
 > ### Contents
-> 1. [**Icebrood Saga**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-icebrood-saga-strike-missions)  
-> 1.1. [Icebrood Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-construct)  
-> 1.2. [Voice and Claw of the Fallen](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#voice-and-claw-of-the-fallen)  
-> 1.3. [Fraenir of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fraenir-of-jormag)  
-> 1.4. [Boneskinner](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#boneskinner)  
-> 1.5. [Whisper of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#whisper-of-jormag)  
-> 1.6. [Cold War](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#cold-war)  
-> 2. [**End of Dragons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-end-of-dragons-strike-missions)  
-> 2.1. [Aetherblade Hideout](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#aetherblade-hideout)  
-> 2.2. [Xunlai Jade Junkyard](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#xunlai-jade-junkyard)  
-> 2.3. [Kaineng Overlook](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#kaineng-overlook)  
-> 2.4. [Harvest Temple](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#harvest-temple)  
-> 3. [**Tyrian**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-tyrian-strike-missions)  
-> 3.1. [Old Lion's Court](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#old-lions-court)  
-> 4. [**Secrets of the Obscure**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-secrets-of-the-obscure-strike-missions)  
-> 4.1. [The Cosmic Observatory](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#the-cosmic-observatory)  
-> 4.2. [The Temple of Febe](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#the-temple-of-febe)
+> #### [**Icebrood Saga**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-icebrood-saga-strike-missions)  
+> 1. [Icebrood Construct](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#icebrood-construct)  
+> 2. [Voice and Claw of the Fallen](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#voice-and-claw-of-the-fallen)  
+> 3. [Fraenir of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#fraenir-of-jormag)  
+> 4. [Boneskinner](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#boneskinner)  
+> 5. [Whisper of Jormag](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#whisper-of-jormag)  
+> 6. [Cold War](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#cold-war)  
+> #### [**End of Dragons**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-end-of-dragons-strike-missions)  
+> 1. [Aetherblade Hideout](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#aetherblade-hideout)  
+> 2. [Xunlai Jade Junkyard](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#xunlai-jade-junkyard)  
+> 3. [Kaineng Overlook](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#kaineng-overlook)  
+> 4. [Harvest Temple](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#harvest-temple)  
+> #### [**Tyrian**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-tyrian-strike-missions)  
+> 1. [Old Lion's Court](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#old-lions-court)  
+> #### [**Secrets of the Obscure**](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#-secrets-of-the-obscure-strike-missions)  
+> 1. [The Cosmic Observatory](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#the-cosmic-observatory)  
+> 2. [The Temple of Febe](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#the-temple-of-febe)  
+> 2.1. [Despair Pool Adventure](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#despair-pool-dodging-adventure)  
+> 2.1.1. [Description](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#description)  
+> 2.1.2. [Statistics](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#statistics)  
+> 2.1.3. [Adventure Board](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Strikes#adventure-board)  
 
 <!-- ==================== ICEBROOD SAGA STRIKE MISSIONS ==================== -->
 ## <img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Icebrood Saga Strike Missions
@@ -313,6 +317,10 @@
 • **Yellow** Outside the range of Lava Slam, but not within max melee distance.  
 • **Red** Within the range of Lava Slam.  
 
+#### Revenant GS5 Range Script
+**Category:** `Hero's Pack => Scripts => Rev GS5 Range`  
+**Description:** A [script marker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#script-markers "Script Marker") changing color relative to your position from the [actual hitbox](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Harvest-Temple-Simulation#hitboxes). This marker is located to the right of the center of the Dragonvoid's hitbox and changes color from various shades of green to a sudden bright red, showing where it's best to use Revenant's GS5. More information can be found in the actual hitbox page linked earlier.  
+
 <!-- ==================== TYRIAN STRIKE MISSIONS ==================== -->
 ## <img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Tyrian Strike Missions
 
@@ -379,3 +387,72 @@
 **Category:** `Hero's Pack => Slaying`  
 **Description:** A [slaying marker](https://github.com/QuitarHero/Heros-Marker-Pack/wiki/Features#slaying-markers "Slaying Marker") at the entrance of the instance showing what's best to run for power builds against Cerus.  
 • [Sharpening Stone](https://wiki.guildwars2.com/wiki/Potent_Superior_Sharpening_Stone "Potent Superior Sharpening Stone") | [Force](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Force "Superior Sigil of Force"), [Impact](https://wiki.guildwars2.com/wiki/Superior_Sigil_of_Impact "Superior Sigil of Impact").  
+
+### Despair Pool Dodging Adventure
+
+**Category:** `Hero's Pack => Despair Pool Adventure`  
+**Summary:** An interactive tool that aides players in becoming consistent at dodging Despair Pools with multiple features.  
+
+#### Description
+
+• Behind the initial spawn point is an Adventure Board and a: "Spawn Despair Pool" marker. To begin the adventure, interact with the Spawn Despair Pool marker to spawn a despair pool on yourself.  
+• The goal is to dodge the Despair Pool before it hits you while minimizing it's movement. The reason this is the goal is because in the CM and LCM versions of the encounter, most strategies incorporate Despair Pool Formations in the later phases of the fight. The better you can keep your Despair Pool in-line with the formation / strategy, the more consistent the formation can be (since the space pools take up matters), the less chance you go down, and the less chance your pool downs other players.  
+• Performance is graded by how far away the Despair Pool moves after you dodge. The adventure does not *actually* know if you're dodging; it just assumes you are. How it works is that it takes your position at the 4 second mark, and compares your position at the 5 second mark. The distance between the 2 positions (in in-game inches) is then displayed on the "Current" and "History" tab on the Adventure Board.  
+• After the Despair Pool drops, 2 dots will be displayed on the ground alongside a white error circle, showing you the error range so you can review your performance. Interact with the "Reset Despair Pool" marker to reset the adventure.  
+
+#### Statistics
+
+**Result**  
+
+An arbitrary word-based grading system based on my own experience with the encounter. They are as such:  
+• <u>Late Dodge</u> The distance is exactly 0. This means you didn't dodge in time, and you would have taken impact damage from your Despair Pool in the fight.  
+• <u>Really Early Dodge</u> The distance is greater than 240 inches. This means you almost completed a dodge before the Despair Pool dropped. The Despair Pool is significantly out of position, you have to quickly run out of it to avoid taking damage, and it has most likely downed other players or has caused trouble for the group in a big way.  
+• <u>Early Dodge</u> The distance is between 121 inches and 240 inches. The location of the pool will catch other players off-guard, can easily result in downs, and can lead to current or future group wipes because the pool formation was not adhered to.  
+• <u>Good!</u> The distance is between 81 and 120 inches. With this distance - while not ideal - most pool formations can adapt and move forward with the pool(s) out of position. Players (including yourself) will still need to run out of the pool to avoid taking ticking damage.  
+• <u>Great!</u> The distance is between 41 and 80 inches. With this distance, all pool formations can proceed normally and players most likely don't need to run out of your pool.  
+• <u>Perfect!</u> The distance is between 0 and 40 inches. With this distance, your group will have safety and security with your pool's position, and nobody in the group needs to concern theirselves with moving out of your pool to avoid taking ticking damage. This dodge timing is also tight and potentially dangerous if not consistent.  
+
+**Distance**  
+
+The distance between your position at the 4 second mark compared to your position at the 5 second mark. The goal is to keep the distance below 120 inches (or how large an unempowered Despair Pool is).  
+
+**Pool Amount**  
+
+How many additional Despair Pools are around you. The amount can be chosen in the following subcategory: `Hero's Pack => Despair Pool Adventure => Amount of Pools` *(Make sure to only have 1 enabled at a time!)*. These pools are randomly placed in a radius of ~78 inches around you, and follow your position until the 4 second mark, at which point they stop following you and begin dropping where-ever they are (to simulate a messy clump around you).  
+
+**Direction**  
+
+The direction you dodged in. While not 100% accurate, this statistics help differentiate the type of dodges you perform (since the direction you dodge in can greatly affect consistency).  
+
+**Empowered**  
+
+The size of the Despair Pool. The empowered state of the Despair Pool can be chosen in the following subcategory: `Hero's Pack => Despair Pool Adventure => Empowered?` *(Make sure you only have 1 enabled at a time!)*.  
+
+**Ping**  
+
+How delayed the Despair Pool is.
+• How this works is that the adventure polls your player's position every 50ms starting at the 4 second mark. After 5 seconds have passed, it takes your position at: 5000ms - Ping, compares it with your position at the 4 second mark, and provides statistics accordingly. This only attempts to simulate consistent ping and not variable. By default the ping is 50ms. This can be changed in the following subcategory: `Hero's Pack => Despair Pool Adventure => Latency => Ping` *(Make sure you only have 1 enabled at a time!)*.  
+• Additionally there is a 550ms+ option. This option picks a random ping value of 550ms - 950ms. While more of an entertaining option, it aims to help illustrate how players with such large ping values (and variability) would struggle with the encounter.  
+
+**Lag Spike**  
+
+How often a 1 second Lag Spike (or freeze) can occur. This aims to simulate the, "stopping in time" effect, wherein after it ends, everything jarringly catches back up to real time.  
+• How it works is every 5ms, it does a random check to see if there should be a Lag Spike. If it's successful, it pauses the Despair Pool animation by 1 second. This is cumulative, so with either good rng or a high enough chance, the Despair Pool can stop it's animation for multiple seconds at a time. By default the chance is 0%. This can be changed in the following subcategory: `Hero's Pack => Despair Pool Adventure => Latency => Lag Spike` *(Make sure you only have 1 enabled at a time!)*.  
+• The final available option is 10% (meaning a 10% chance every 5ms for a Lag Spike). This means that it is likely to spawn a Despair Pool, but then nothing shows up; sometimes for 10 or 15 seconds, and you may feel that the adventure broke, only for the Despair Pool to *suddenly* appear on the floor without any rhyme nor reason. While this is a fun option to play with, the point is to help showcase what bad Lag Spikes can be like, and how much it affects consistency with mechanics (Despair Pools just being one of many).  
+
+#### Adventure Board
+
+The adventure board is located behind the initial spawn point within the encounter. Interacting with it switches between the 3 tabs.  
+
+**Information Tab**
+
+The information tab gives a brief overview of the description and statistics explained above.
+
+**Current Tab**
+
+The current tab gives a detailed analysis of your current Despair Pool dodge, providing a result, a description explaining what that result means, then the distance, pool amount, direction dodged, empowered (size), ping, and lag spike chance.  
+
+**History Tab**
+
+The history tab displays a brief overview of the last 9 Despair Pool dodges you've done. It displays the result, direction, distance, pool amount, empowered (size), ping, and lag spike chance of each of the last 9 Despair Pool dodges you've done.  
+• How it works is after the information is displayed on the Current Tab, I take the values and save them locally (found at: `/markers/data/kv/kv.json`). It then goes through, removes the 9th one, increments the others, adds the new dodge data in, and then displays the information on the history tab. The method to save the data is rudimentary, but it's my first time saving/loading data like this.
